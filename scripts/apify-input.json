@@ -1,0 +1,13 @@
+{
+    "autoConvertToAiSearch": true,
+    "datePosted": "anyTime",
+    "keywords": "\"Data Analyst\", \"Junior Data Analyst\", \"Entry Level Data Analyst\", \"Associate Data Analyst\", \"Business Analyst\", \"Junior Business Analyst\", \"Data Analyst Intern\", \"BI Analyst\", \"Junior BI Analyst\", \"Data Scientist Intern\", \"Junior Data Scientist\", \"Junior Software Engineer\", \"Entry Level Software Engineer\", \"Associate Software Engineer\", \"Junior Software Developer\", \"Junior Web Developer\", \"Junior Frontend Developer\", \"Junior Backend Developer\", \"Junior Full Stack Developer\", \"Software Engineer Intern\", \"Graduate Engineer Trainee\", \"Junior QA Engineer\", \"Junior Marketing Associate\", \"Marketing Coordinator\", \"Marketing Assistant\", \"Digital Marketing Executive\", \"Digital Marketing Intern\", \"SEO Executive\", \"Junior SEO Analyst\", \"Content Writer\", \"Junior Copywriter\", \"Social Media Coordinator\", \"Junior Financial Analyst\", \"Financial Analyst Intern\", \"Accounting Associate\", \"Junior Accountant\", \"Audit Associate\", \"Tax Associate\", \"Junior Operations Associate\", \"Operations Coordinator\", \"HR Assistant\", \"Junior HR Executive\", \"Business Development Associate\"",
+    "limitPerSource": 100,
+    "location": "India",
+    "scrapeCompany": true,
+    "splitByLocation": false,
+    "under10Applicants": false,
+    "urls": [
+        "https://www.linkedin.com/jobs/search/?position=1&pageNum=0"
+    ]
+}

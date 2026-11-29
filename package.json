@@ -1,0 +1,58 @@
+{
+  "name": "meritly",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Meritly: turns real job descriptions into graded work samples and an evidence passport.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "playwright test",
+    "scrape": "tsx scripts/run-scraper.ts",
+    "ingest": "tsx scripts/ingest-jds.ts",
+    "extract": "tsx scripts/extract-jds.ts",
+    "graph": "tsx scripts/build-graph.ts",
+    "seed": "tsx --conditions=react-server scripts/seed-demo.ts",
+    "market": "pnpm ingest && pnpm extract && pnpm graph",
+    "llm:stats": "tsx --conditions=react-server scripts/llm-stats.ts",
+    "scrape:apify": "tsx scripts/run-apify.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest",
+    "@monaco-editor/react": "^4.7.0",
+    "@supabase/ssr": "^0.5.2",
+    "@supabase/supabase-js": "^2.49.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "linkedin-jobs-api": "^1.0.8",
+    "lucide-react": "^0.468.0",
+    "next": "^15.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^2.15.0",
+    "server-only": "^0.0.1",
+    "sql.js": "^1.12.0",
+    "tailwind-merge": "^2.6.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/sql.js": "^1.4.9",
+    "tailwindcss": "^4.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}

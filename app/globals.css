@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+/* Meritly design tokens — peach canvas, stadium cards with solid offset shadows. */
+@theme {
+  --color-peach: #fdeee9;
+  --color-peach-deep: #f9ddd3;
+  --color-ink: #141414;
+  --color-ink-soft: #4a3f3b;
+  --color-line: #ebc9bd;
+
+  --color-orange: #ec5323;
+  --color-orange-ink: #c63c10;
+  --color-amber: #f4a41c;
+  --color-amber-ink: #9a5b00;
+  --color-teal: #078f7c;
+  --color-teal-ink: #05705f;
+  --color-purple: #8e2493;
+  --color-purple-ink: #7a1d7f;
+  --color-stale: #9c8f8a;
+
+  --font-display: var(--font-bricolage), "Arial Black", system-ui, sans-serif;
+  --font-sans: var(--font-plex), system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+}
+
+@layer base {
+  html { background: var(--color-peach); color: var(--color-ink); }
+  body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+  :focus-visible { outline: 3px solid var(--color-orange); outline-offset: 3px; border-radius: 12px; }
+  ::selection { background: var(--color-amber); color: var(--color-ink); }
+}
+
+@layer components {
+  .display { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.025em; line-height: 0.98; }
+  .eyebrow { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-ink-soft); }
+
+  /* Tone variables: --c = border/shadow colour, --ct = text colour (contrast-safe on white). */
+  .tone-ink { --c: var(--color-ink); --ct: var(--color-ink); }
+  .tone-amber { --c: var(--color-amber); --ct: var(--color-amber-ink); }
+  .tone-teal { --c: var(--color-teal); --ct: var(--color-teal-ink); }
+  .tone-orange { --c: var(--color-orange); --ct: var(--color-orange-ink); }
+  .tone-purple { --c: var(--color-purple); --ct: var(--color-purple-ink); }
+  .tone-stale { --c: var(--color-stale); --ct: #6b605c; }
+
+  .pill-card {
+    position: relative;
+    background: #fff;
+    border: 1.5px solid var(--c);
+    border-radius: 88px;
+    box-shadow: 11px 13px 0 0 var(--c);
+    transition: transform 160ms ease, box-shadow 160ms ease;
+  }
+  .pill-card.sm { border-radius: 44px; box-shadow: 7px 9px 0 0 var(--c); }
+  .pill-card.md { border-radius: 64px; }
+  a.pill-card:hover, button.pill-card:hover, .pill-card.interactive:hover { transform: translate(-2px, -2px); box-shadow: 14px 16px 0 0 var(--c); }
+  a.pill-card:active, button.pill-card:active { transform: translate(4px, 5px); box-shadow: 5px 6px 0 0 var(--c); }
+  .pill-card .card-title { color: var(--ct); }
+
+  .tag {
+    display: inline-flex; align-items: center; gap: 0.3rem;
+    border: 1px solid color-mix(in oklab, var(--c) 55%, white);
+    color: var(--ct); background: #fff;
+    border-radius: 999px; padding: 0.12rem 0.7rem; font-size: 0.82rem; line-height: 1.4; white-space: nowrap;
+  }
+  .tag.solid { background: var(--c); color: #fff; border-color: var(--c); }
+
+  .pill-input {
+    width: 100%; border: 1.5px solid var(--color-orange); border-radius: 999px; background: transparent;
+    color: var(--color-orange-ink); padding: 0.85rem 1.6rem; font-size: 1.05rem;
+  }
+  .pill-input::placeholder { color: color-mix(in oklab, var(--color-orange) 70%, white); }
+  .pill-select {
+    appearance: none; -webkit-appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10' viewBox='0 0 16 10'%3E%3Cpath d='M1 1h14L8 9z' fill='%23ec5323'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 1.5rem center; padding-right: 3.5rem; cursor: pointer;
+  }
+  .soft-input {
+    width: 100%; border: 1.5px solid var(--color-line); border-radius: 22px; background: #fff; padding: 0.8rem 1.1rem;
+  }
+  .soft-input:focus { border-color: var(--color-orange); outline: none; }
+
+  .skeleton { background: linear-gradient(90deg, #f6dfd7 25%, #fbe9e3 50%, #f6dfd7 75%); background-size: 200% 100%; animation: shimmer 1.4s infinite; border-radius: 999px; }
+  @keyframes shimmer { to { background-position: -200% 0; } }
+
+  .data-table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.86rem; }
+  .data-table th { text-align: left; font-weight: 600; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-ink-soft); padding: 0.5rem 0.75rem; border-bottom: 1.5px solid var(--color-line); }
+  .data-table td { padding: 0.5rem 0.75rem; border-bottom: 1px solid #f3dcd4; vertical-align: top; }
+  .mono { font-family: var(--font-mono); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pill-card, .skeleton { transition: none; animation: none; }
+}

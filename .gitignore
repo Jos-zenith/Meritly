@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+# Raw scraper output contains full JD text: never commit (repo is public)
+data/jd/raw/
+# Local dev store (used when Supabase env vars are absent)
+.data/
+test-results/
+playwright-report/

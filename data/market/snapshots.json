@@ -1,0 +1,4920 @@
+[
+ {
+  "id": "b9a3980b-af6c-4313-94ce-dd89fbcf9998",
+  "role": "data_analyst",
+  "built_at": "2026-11-29T12:09:00.830Z",
+  "jd_ids": [
+   "li-4405468143",
+   "li-4474624338",
+   "li-4479385078",
+   "li-4480011463",
+   "li-4483547754",
+   "li-4483584534",
+   "li-4483717355",
+   "li-4485471460",
+   "li-4485839700",
+   "li-4486884978",
+   "li-4487242800",
+   "li-4487248213",
+   "li-4487745024",
+   "li-4489019098",
+   "li-4489154506",
+   "li-4489419709",
+   "li-4489722751",
+   "li-4490233608",
+   "li-4490884520",
+   "li-4492031014",
+   "li-4492467092",
+   "li-4492536637",
+   "li-4492541445",
+   "li-4492564172",
+   "li-4492595172",
+   "li-4493440083",
+   "li-4493822158",
+   "li-4494187595",
+   "li-4494785652",
+   "li-4495279294",
+   "li-4495282914",
+   "li-4495397942"
+  ],
+  "jd_count": 32,
+  "date_range": {
+   "from": "2026-11-03",
+   "to": "2026-11-29"
+  },
+  "methods": {
+   "rules": 32
+  },
+  "weights": [
+   {
+    "skill": "sql",
+    "label": "SQL",
+    "weight": 85,
+    "band": "High",
+    "support": 29,
+    "jd_ids": [
+     "li-4405468143",
+     "li-4474624338",
+     "li-4479385078",
+     "li-4480011463",
+     "li-4483547754",
+     "li-4483584534",
+     "li-4485471460",
+     "li-4485839700",
+     "li-4486884978",
+     "li-4487242800",
+     "li-4487248213",
+     "li-4487745024",
+     "li-4489019098",
+     "li-4489154506",
+     "li-4489419709",
+     "li-4489722751",
+     "li-4490233608",
+     "li-4490884520",
+     "li-4492031014",
+     "li-4492536637",
+     "li-4492541445",
+     "li-4492564172",
+     "li-4492595172",
+     "li-4493440083",
+     "li-4494187595",
+     "li-4494785652",
+     "li-4495279294",
+     "li-4495282914",
+     "li-4495397942"
+    ],
+    "required_count": 26,
+    "preferred_count": 2
+   },
+   {
+    "skill": "data_visualization",
+    "label": "Dashboards & visualisation",
+    "weight": 69,
+    "band": "High",
+    "support": 28,
+    "jd_ids": [
+     "li-4405468143",
+     "li-4474624338",
+     "li-4479385078",
+     "li-4480011463",
+     "li-4483547754",
+     "li-4483584534",
+     "li-4483717355",
+     "li-4485471460",
+     "li-4485839700",
+     "li-4486884978",
+     "li-4487242800",
+     "li-4487248213",
+     "li-4487745024",
+     "li-4489019098",
+     "li-4489154506",
+     "li-4489419709",
+     "li-4489722751",
+     "li-4490233608",
+     "li-4492031014",
+     "li-4492536637",
+     "li-4492541445",
+     "li-4492564172",
+     "li-4492595172",
+     "li-4493440083",
+     "li-4494187595",
+     "li-4494785652",
+     "li-4495279294",
+     "li-4495282914"
+    ],
+    "required_count": 19,
+    "preferred_count": 3
+   },
+   {
+    "skill": "problem_solving",
+    "label": "Problem framing & analytical thinking",
+    "weight": 64,
+    "band": "High",
+    "support": 22,
+    "jd_ids": [
+     "li-4480011463",
+     "li-4485839700",
+     "li-4486884978",
+     "li-4487242800",
+     "li-4487745024",
+     "li-4489019098",
+     "li-4489154506",
+     "li-4489722751",
+     "li-4490233608",
+     "li-4492031014",
+     "li-4492467092",
+     "li-4492536637",
+     "li-4492541445",
+     "li-4492564172",
+     "li-4492595172",
+     "li-4493440083",
+     "li-4493822158",
+     "li-4494187595",
+     "li-4494785652",
+     "li-4495279294",
+     "li-4495282914",
+     "li-4495397942"
+    ],
+    "required_count": 19,
+    "preferred_count": 2
+   },
+   {
+    "skill": "communication",
+    "label": "Stakeholder communication",
+    "weight": 61,
+    "band": "High",
+    "support": 24,
+    "jd_ids": [
+     "li-4405468143",
+     "li-4474624338",
+     "li-4479385078",
+     "li-4483547754",
+     "li-4483584534",
+     "li-4485471460",
+     "li-4485839700",
+     "li-4486884978",
+     "li-4487242800",
+     "li-4487248213",
+     "li-4489019098",
+     "li-4489419709",
+     "li-4490884520",
+     "li-4492031014",
+     "li-4492467092",
+     "li-4492536637",
+     "li-4492541445",
+     "li-4492564172",
+     "li-4493440083",
+     "li-4494187595",
+     "li-4494785652",
+     "li-4495279294",
+     "li-4495282914",
+     "li-4495397942"
+    ],
+    "required_count": 17,
+    "preferred_count": 1
+   },
+   {
+    "skill": "python",
+    "label": "Python",
+    "weight": 58,
+    "band": "Medium",
+    "support": 23,
+    "jd_ids": [
+     "li-4405468143",
+     "li-4474624338",
+     "li-4479385078",
+     "li-4480011463",
+     "li-4483547754",
+     "li-4485839700",
+     "li-4486884978",
+     "li-4487242800",
+     "li-4487248213",
+     "li-4489019098",
+     "li-4489154506",
+     "li-4489419709",
+     "li-4489722751",
+     "li-4490233608",
+     "li-4490884520",
+     "li-4492031014",
+     "li-4492536637",
+     "li-4492541445",
+     "li-4492564172",
+     "li-4493440083",
+     "li-4495279294",
+     "li-4495282914",
+     "li-4495397942"
+    ],
+    "required_count": 15,
+    "preferred_count": 8
+   },
+   {
+    "skill": "tableau",
+    "label": "Tableau",
+    "weight": 58,
+    "band": "Medium",
+    "support": 20,
+    "jd_ids": [
+     "li-4405468143",
+     "li-4479385078",
+     "li-4480011463",
+     "li-4483547754",
+     "li-4483584534",
+     "li-4485471460",
+     "li-4485839700",
+     "li-4486884978",
+     "li-4487248213",
+     "li-4487745024",
+     "li-4489019098",
+     "li-4489154506",
+     "li-4490233608",
+     "li-4492031014",
+     "li-4492564172",
+     "li-4492595172",
+     "li-4493440083",
+     "li-4494187595",
+     "li-4495279294",
+     "li-4495282914"
+    ],
+    "required_count": 18,
+    "preferred_count": 1
+   },
+   {
+    "skill": "power_bi",
+    "label": "Power BI",
+    "weight": 57,
+    "band": "Medium",
+    "support": 20,
+    "jd_ids": [
+     "li-4479385078",
+     "li-4480011463",
+     "li-4483547754",
+     "li-4483584534",
+     "li-4485839700",
+     "li-4486884978",
+     "li-4487242800",
+     "li-4487248213",
+     "li-4487745024",
+     "li-4489154506",
+     "li-4490233608",
+     "li-4492031014",
+     "li-4492536637",
+     "li-4492564172",
+     "li-4492595172",
+     "li-4493440083",
+     "li-4494187595",
+     "li-4495279294",
+     "li-4495282914",
+     "li-4495397942"
+    ],
+    "required_count": 17,
+    "preferred_count": 2
+   },
+   {
+    "skill": "excel",
+    "label": "Excel / Spreadsheets",
+    "weight": 52,
+    "band": "Medium",
+    "support": 19,
+    "jd_ids": [
+     "li-4474624338",
+     "li-4480011463",
+     "li-4483547754",
+     "li-4485471460",
+     "li-4486884978",
+     "li-4487248213",
+     "li-4489019098",
+     "li-4489154506",
+     "li-4489419709",
+     "li-4490233608",
+     "li-4490884520",
+     "li-4492031014",
+     "li-4492536637",
+     "li-4492564172",
+     "li-4492595172",
+     "li-4493822158",
+     "li-4494187595",
+     "li-4495279294",
+     "li-4495282914"
+    ],
+    "required_count": 15,
+    "preferred_count": 2
+   },
+   {
+    "skill": "statistics",
+    "label": "Statistics",
+    "weight": 37,
+    "band": "Medium",
+    "support": 15,
+    "jd_ids": [
+     "li-4474624338",
+     "li-4480011463",
+     "li-4483547754",
+     "li-4485839700",
+     "li-4486884978",
+     "li-4487242800",
+     "li-4487248213",
+     "li-4489154506",
+     "li-4490233608",
+     "li-4490884520",
+     "li-4492031014",
+     "li-4492541445",
+     "li-4494187595",
+     "li-4495279294",
+     "li-4495397942"
+    ],
+    "required_count": 9,
+    "preferred_count": 5
+   },
+   {
+    "skill": "business_understanding",
+    "label": "Business logic & domain understanding",
+    "weight": 36,
+    "band": "Medium",
+    "support": 15,
+    "jd_ids": [
+     "li-4405468143",
+     "li-4479385078",
+     "li-4483547754",
+     "li-4483584534",
+     "li-4485471460",
+     "li-4485839700",
+     "li-4487745024",
+     "li-4489019098",
+     "li-4489419709",
+     "li-4489722751",
+     "li-4492595172",
+     "li-4494187595",
+     "li-4494785652",
+     "li-4495279294",
+     "li-4495282914"
+    ],
+    "required_count": 10,
+    "preferred_count": 0
+   },
+   {
+    "skill": "etl",
+    "label": "ETL & data pipelines",
+    "weight": 32,
+    "band": "Medium",
+    "support": 11,
+    "jd_ids": [
+     "li-4474624338",
+     "li-4479385078",
+     "li-4485471460",
+     "li-4485839700",
+     "li-4487242800",
+     "li-4489019098",
+     "li-4489419709",
+     "li-4493440083",
+     "li-4494187595",
+     "li-4495282914",
+     "li-4495397942"
+    ],
+    "required_count": 9,
+    "preferred_count": 2
+   },
+   {
+    "skill": "data_cleaning",
+    "label": "Data cleaning & validation",
+    "weight": 24,
+    "band": "Low",
+    "support": 15,
+    "jd_ids": [
+     "li-4479385078",
+     "li-4483584534",
+     "li-4485839700",
+     "li-4486884978",
+     "li-4487242800",
+     "li-4487248213",
+     "li-4487745024",
+     "li-4489019098",
+     "li-4489154506",
+     "li-4489419709",
+     "li-4489722751",
+     "li-4492536637",
+     "li-4493440083",
+     "li-4494187595",
+     "li-4495397942"
+    ],
+    "required_count": 4,
+    "preferred_count": 2
+   },
+   {
+    "skill": "r_lang",
+    "label": "R",
+    "weight": 23,
+    "band": "Low",
+    "support": 9,
+    "jd_ids": [
+     "li-4405468143",
+     "li-4474624338",
+     "li-4480011463",
+     "li-4483547754",
+     "li-4485839700",
+     "li-4486884978",
+     "li-4487248213",
+     "li-4490233608",
+     "li-4492564172"
+    ],
+    "required_count": 7,
+    "preferred_count": 2
+   },
+   {
+    "skill": "cloud",
+    "label": "Cloud (AWS/GCP/Azure)",
+    "weight": 20,
+    "band": "Low",
+    "support": 9,
+    "jd_ids": [
+     "li-4474624338",
+     "li-4479385078",
+     "li-4485471460",
+     "li-4485839700",
+     "li-4487242800",
+     "li-4489019098",
+     "li-4489419709",
+     "li-4493440083",
+     "li-4495282914"
+    ],
+    "required_count": 4,
+    "preferred_count": 5
+   },
+   {
+    "skill": "databases",
+    "label": "Database design",
+    "weight": 12,
+    "band": "Low",
+    "support": 7,
+    "jd_ids": [
+     "li-4479385078",
+     "li-4485471460",
+     "li-4487242800",
+     "li-4487745024",
+     "li-4489419709",
+     "li-4492031014",
+     "li-4492564172"
+    ],
+    "required_count": 2,
+    "preferred_count": 2
+   },
+   {
+    "skill": "machine_learning",
+    "label": "Machine learning",
+    "weight": 12,
+    "band": "Low",
+    "support": 6,
+    "jd_ids": [
+     "li-4480011463",
+     "li-4483547754",
+     "li-4487242800",
+     "li-4492031014",
+     "li-4492541445",
+     "li-4494187595"
+    ],
+    "required_count": 2,
+    "preferred_count": 3
+   },
+   {
+    "skill": "big_data",
+    "label": "Big data (Spark/Hadoop)",
+    "weight": 12,
+    "band": "Low",
+    "support": 5,
+    "jd_ids": [
+     "li-4480011463",
+     "li-4485839700",
+     "li-4487242800",
+     "li-4494187595",
+     "li-4495282914"
+    ],
+    "required_count": 3,
+    "preferred_count": 2
+   },
+   {
+    "skill": "pandas",
+    "label": "Pandas / NumPy",
+    "weight": 11,
+    "band": "Low",
+    "support": 4,
+    "jd_ids": [
+     "li-4489019098",
+     "li-4490233608",
+     "li-4492031014",
+     "li-4492541445"
+    ],
+    "required_count": 3,
+    "preferred_count": 1
+   },
+   {
+    "skill": "genai",
+    "label": "LLMs & GenAI",
+    "weight": 8,
+    "band": "Low",
+    "support": 4,
+    "jd_ids": [
+     "li-4474624338",
+     "li-4489154506",
+     "li-4492031014",
+     "li-4492536637"
+    ],
+    "required_count": 2,
+    "preferred_count": 0
+   },
+   {
+    "skill": "dsa",
+    "label": "Data structures & algorithms",
+    "weight": 8,
+    "band": "Low",
+    "support": 3,
+    "jd_ids": [
+     "li-4483717355",
+     "li-4492031014",
+     "li-4493440083"
+    ],
+    "required_count": 2,
+    "preferred_count": 1
+   },
+   {
+    "skill": "math",
+    "label": "Mathematics",
+    "weight": 8,
+    "band": "Low",
+    "support": 3,
+    "jd_ids": [
+     "li-4492031014",
+     "li-4495282914",
+     "li-4495397942"
+    ],
+    "required_count": 1,
+    "preferred_count": 2
+   },
+   {
+    "skill": "agile",
+    "label": "Agile ways of working",
+    "weight": 6,
+    "band": "Low",
+    "support": 4,
+    "jd_ids": [
+     "li-4483547754",
+     "li-4487242800",
+     "li-4489019098",
+     "li-4492031014"
+    ],
+    "required_count": 0,
+    "preferred_count": 3
+   },
+   {
+    "skill": "git",
+    "label": "Git & version control",
+    "weight": 3,
+    "band": "Low",
+    "support": 2,
+    "jd_ids": [
+     "li-4489019098",
+     "li-4489154506"
+    ],
+    "required_count": 0,
+    "preferred_count": 2
+   },
+   {
+    "skill": "javascript",
+    "label": "JavaScript",
+    "weight": 3,
+    "band": "Low",
+    "support": 2,
+    "jd_ids": [
+     "li-4479385078",
+     "li-4492541445"
+    ],
+    "required_count": 0,
+    "preferred_count": 2
+   },
+   {
+    "skill": "rest_api",
+    "label": "REST APIs & HTTP",
+    "weight": 3,
+    "band": "Low",
+    "support": 2,
+    "jd_ids": [
+     "li-4479385078",
+     "li-4494187595"
+    ],
+    "required_count": 0,
+    "preferred_count": 1
+   },
+   {
+    "skill": "backend_languages",
+    "label": "Other backend languages",
+    "weight": 3,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4489019098"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "devops",
+    "label": "Docker, CI/CD & Linux",
+    "weight": 3,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4485839700"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "sql.window_functions",
+    "label": "SQL window functions",
+    "weight": 3,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4493440083"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "html_css",
+    "label": "HTML & CSS",
+    "weight": 2,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4492541445"
+    ],
+    "required_count": 0,
+    "preferred_count": 1
+   },
+   {
+    "skill": "testing",
+    "label": "Software testing",
+    "weight": 1,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4494187595"
+    ],
+    "required_count": 0,
+    "preferred_count": 0
+   }
+  ]
+ },
+ {
+  "id": "a34a662e-a886-4e6e-a35c-91a3a9577109",
+  "role": "backend_dev",
+  "built_at": "2026-11-29T12:09:00.830Z",
+  "jd_ids": [
+   "li-4220088070",
+   "li-4411192816",
+   "li-4434639696",
+   "li-4464195721",
+   "li-4473553315",
+   "li-4475871063",
+   "li-4486979636",
+   "li-4489094735",
+   "li-4493414236",
+   "li-4494105792",
+   "li-4495381150"
+  ],
+  "jd_count": 11,
+  "date_range": {
+   "from": "2026-11-06",
+   "to": "2026-11-28"
+  },
+  "methods": {
+   "rules": 11
+  },
+  "weights": [
+   {
+    "skill": "rest_api",
+    "label": "REST APIs & HTTP",
+    "weight": 100,
+    "band": "High",
+    "support": 11,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4411192816",
+     "li-4434639696",
+     "li-4464195721",
+     "li-4473553315",
+     "li-4475871063",
+     "li-4486979636",
+     "li-4489094735",
+     "li-4493414236",
+     "li-4494105792",
+     "li-4495381150"
+    ],
+    "required_count": 11,
+    "preferred_count": 0
+   },
+   {
+    "skill": "databases",
+    "label": "Database design",
+    "weight": 86,
+    "band": "High",
+    "support": 10,
+    "jd_ids": [
+     "li-4411192816",
+     "li-4434639696",
+     "li-4464195721",
+     "li-4473553315",
+     "li-4475871063",
+     "li-4486979636",
+     "li-4489094735",
+     "li-4493414236",
+     "li-4494105792",
+     "li-4495381150"
+    ],
+    "required_count": 9,
+    "preferred_count": 1
+   },
+   {
+    "skill": "sql",
+    "label": "SQL",
+    "weight": 81,
+    "band": "High",
+    "support": 10,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4411192816",
+     "li-4464195721",
+     "li-4473553315",
+     "li-4475871063",
+     "li-4486979636",
+     "li-4489094735",
+     "li-4493414236",
+     "li-4494105792",
+     "li-4495381150"
+    ],
+    "required_count": 8,
+    "preferred_count": 1
+   },
+   {
+    "skill": "problem_solving",
+    "label": "Problem framing & analytical thinking",
+    "weight": 76,
+    "band": "High",
+    "support": 9,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4411192816",
+     "li-4434639696",
+     "li-4473553315",
+     "li-4475871063",
+     "li-4486979636",
+     "li-4493414236",
+     "li-4494105792",
+     "li-4495381150"
+    ],
+    "required_count": 8,
+    "preferred_count": 0
+   },
+   {
+    "skill": "java",
+    "label": "Java",
+    "weight": 73,
+    "band": "High",
+    "support": 8,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4411192816",
+     "li-4473553315",
+     "li-4475871063",
+     "li-4486979636",
+     "li-4489094735",
+     "li-4493414236",
+     "li-4494105792"
+    ],
+    "required_count": 8,
+    "preferred_count": 0
+   },
+   {
+    "skill": "communication",
+    "label": "Stakeholder communication",
+    "weight": 68,
+    "band": "High",
+    "support": 9,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4411192816",
+     "li-4434639696",
+     "li-4473553315",
+     "li-4475871063",
+     "li-4486979636",
+     "li-4489094735",
+     "li-4493414236",
+     "li-4494105792"
+    ],
+    "required_count": 7,
+    "preferred_count": 0
+   },
+   {
+    "skill": "oop",
+    "label": "OOP & design",
+    "weight": 65,
+    "band": "High",
+    "support": 7,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4411192816",
+     "li-4473553315",
+     "li-4475871063",
+     "li-4489094735",
+     "li-4493414236",
+     "li-4495381150"
+    ],
+    "required_count": 7,
+    "preferred_count": 0
+   },
+   {
+    "skill": "spring",
+    "label": "Spring Boot",
+    "weight": 56,
+    "band": "Medium",
+    "support": 6,
+    "jd_ids": [
+     "li-4411192816",
+     "li-4473553315",
+     "li-4475871063",
+     "li-4489094735",
+     "li-4493414236",
+     "li-4494105792"
+    ],
+    "required_count": 6,
+    "preferred_count": 0
+   },
+   {
+    "skill": "devops",
+    "label": "Docker, CI/CD & Linux",
+    "weight": 52,
+    "band": "Medium",
+    "support": 8,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4411192816",
+     "li-4434639696",
+     "li-4473553315",
+     "li-4475871063",
+     "li-4486979636",
+     "li-4493414236",
+     "li-4494105792"
+    ],
+    "required_count": 4,
+    "preferred_count": 3
+   },
+   {
+    "skill": "testing",
+    "label": "Software testing",
+    "weight": 50,
+    "band": "Medium",
+    "support": 7,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4411192816",
+     "li-4434639696",
+     "li-4464195721",
+     "li-4473553315",
+     "li-4489094735",
+     "li-4494105792"
+    ],
+    "required_count": 5,
+    "preferred_count": 0
+   },
+   {
+    "skill": "cloud",
+    "label": "Cloud (AWS/GCP/Azure)",
+    "weight": 48,
+    "band": "Medium",
+    "support": 8,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4434639696",
+     "li-4464195721",
+     "li-4473553315",
+     "li-4486979636",
+     "li-4493414236",
+     "li-4494105792",
+     "li-4495381150"
+    ],
+    "required_count": 3,
+    "preferred_count": 4
+   },
+   {
+    "skill": "git",
+    "label": "Git & version control",
+    "weight": 43,
+    "band": "Medium",
+    "support": 6,
+    "jd_ids": [
+     "li-4411192816",
+     "li-4473553315",
+     "li-4486979636",
+     "li-4489094735",
+     "li-4493414236",
+     "li-4494105792"
+    ],
+    "required_count": 4,
+    "preferred_count": 1
+   },
+   {
+    "skill": "backend_languages",
+    "label": "Other backend languages",
+    "weight": 35,
+    "band": "Medium",
+    "support": 4,
+    "jd_ids": [
+     "li-4434639696",
+     "li-4464195721",
+     "li-4486979636",
+     "li-4495381150"
+    ],
+    "required_count": 4,
+    "preferred_count": 0
+   },
+   {
+    "skill": "agile",
+    "label": "Agile ways of working",
+    "weight": 29,
+    "band": "Low",
+    "support": 5,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4411192816",
+     "li-4464195721",
+     "li-4475871063",
+     "li-4494105792"
+    ],
+    "required_count": 2,
+    "preferred_count": 1
+   },
+   {
+    "skill": "big_data",
+    "label": "Big data (Spark/Hadoop)",
+    "weight": 21,
+    "band": "Low",
+    "support": 3,
+    "jd_ids": [
+     "li-4434639696",
+     "li-4473553315",
+     "li-4494105792"
+    ],
+    "required_count": 2,
+    "preferred_count": 0
+   },
+   {
+    "skill": "dsa",
+    "label": "Data structures & algorithms",
+    "weight": 20,
+    "band": "Low",
+    "support": 2,
+    "jd_ids": [
+     "li-4493414236",
+     "li-4494105792"
+    ],
+    "required_count": 2,
+    "preferred_count": 0
+   },
+   {
+    "skill": "genai",
+    "label": "LLMs & GenAI",
+    "weight": 10,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4493414236"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "html_css",
+    "label": "HTML & CSS",
+    "weight": 10,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4495381150"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "python",
+    "label": "Python",
+    "weight": 10,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4495381150"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "etl",
+    "label": "ETL & data pipelines",
+    "weight": 9,
+    "band": "Low",
+    "support": 3,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4434639696",
+     "li-4473553315"
+    ],
+    "required_count": 0,
+    "preferred_count": 1
+   },
+   {
+    "skill": "nodejs",
+    "label": "Node.js",
+    "weight": 9,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4475871063"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "business_understanding",
+    "label": "Business logic & domain understanding",
+    "weight": 8,
+    "band": "Low",
+    "support": 3,
+    "jd_ids": [
+     "li-4434639696",
+     "li-4489094735",
+     "li-4493414236"
+    ],
+    "required_count": 0,
+    "preferred_count": 0
+   },
+   {
+    "skill": "data_visualization",
+    "label": "Dashboards & visualisation",
+    "weight": 3,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4493414236"
+    ],
+    "required_count": 0,
+    "preferred_count": 0
+   },
+   {
+    "skill": "excel",
+    "label": "Excel / Spreadsheets",
+    "weight": 3,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4473553315"
+    ],
+    "required_count": 0,
+    "preferred_count": 0
+   },
+   {
+    "skill": "data_cleaning",
+    "label": "Data cleaning & validation",
+    "weight": 2,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4486979636"
+    ],
+    "required_count": 0,
+    "preferred_count": 0
+   }
+  ]
+ },
+ {
+  "id": "1bf64be8-3746-451e-8237-6333c66d8e73",
+  "role": "ml_engineer",
+  "built_at": "2026-11-29T12:09:00.830Z",
+  "jd_ids": [
+   "li-4490869977",
+   "li-4493089624",
+   "li-4493824559",
+   "li-4495315661",
+   "li-4495849000",
+   "li-4496023713"
+  ],
+  "jd_count": 6,
+  "date_range": {
+   "from": "2026-11-18",
+   "to": "2026-11-28"
+  },
+  "methods": {
+   "rules": 6
+  },
+  "weights": [
+   {
+    "skill": "machine_learning",
+    "label": "Machine learning",
+    "weight": 80,
+    "band": "High",
+    "support": 6,
+    "jd_ids": [
+     "li-4490869977",
+     "li-4493089624",
+     "li-4493824559",
+     "li-4495315661",
+     "li-4495849000",
+     "li-4496023713"
+    ],
+    "required_count": 4,
+    "preferred_count": 1
+   },
+   {
+    "skill": "python",
+    "label": "Python",
+    "weight": 64,
+    "band": "High",
+    "support": 5,
+    "jd_ids": [
+     "li-4493089624",
+     "li-4493824559",
+     "li-4495315661",
+     "li-4495849000",
+     "li-4496023713"
+    ],
+    "required_count": 3,
+    "preferred_count": 1
+   },
+   {
+    "skill": "deep_learning",
+    "label": "Deep learning",
+    "weight": 59,
+    "band": "Medium",
+    "support": 5,
+    "jd_ids": [
+     "li-4490869977",
+     "li-4493089624",
+     "li-4493824559",
+     "li-4495849000",
+     "li-4496023713"
+    ],
+    "required_count": 2,
+    "preferred_count": 3
+   },
+   {
+    "skill": "dl_frameworks",
+    "label": "PyTorch / TensorFlow",
+    "weight": 52,
+    "band": "Medium",
+    "support": 5,
+    "jd_ids": [
+     "li-4493089624",
+     "li-4493824559",
+     "li-4495315661",
+     "li-4495849000",
+     "li-4496023713"
+    ],
+    "required_count": 2,
+    "preferred_count": 1
+   },
+   {
+    "skill": "scikit_learn",
+    "label": "scikit-learn",
+    "weight": 52,
+    "band": "Medium",
+    "support": 5,
+    "jd_ids": [
+     "li-4493089624",
+     "li-4493824559",
+     "li-4495315661",
+     "li-4495849000",
+     "li-4496023713"
+    ],
+    "required_count": 2,
+    "preferred_count": 1
+   },
+   {
+    "skill": "cloud",
+    "label": "Cloud (AWS/GCP/Azure)",
+    "weight": 47,
+    "band": "Medium",
+    "support": 5,
+    "jd_ids": [
+     "li-4490869977",
+     "li-4493089624",
+     "li-4493824559",
+     "li-4495315661",
+     "li-4495849000"
+    ],
+    "required_count": 1,
+    "preferred_count": 3
+   },
+   {
+    "skill": "communication",
+    "label": "Stakeholder communication",
+    "weight": 41,
+    "band": "Medium",
+    "support": 3,
+    "jd_ids": [
+     "li-4490869977",
+     "li-4493824559",
+     "li-4495849000"
+    ],
+    "required_count": 2,
+    "preferred_count": 1
+   },
+   {
+    "skill": "devops",
+    "label": "Docker, CI/CD & Linux",
+    "weight": 39,
+    "band": "Medium",
+    "support": 4,
+    "jd_ids": [
+     "li-4493089624",
+     "li-4493824559",
+     "li-4495315661",
+     "li-4496023713"
+    ],
+    "required_count": 1,
+    "preferred_count": 2
+   },
+   {
+    "skill": "rest_api",
+    "label": "REST APIs & HTTP",
+    "weight": 39,
+    "band": "Medium",
+    "support": 4,
+    "jd_ids": [
+     "li-4493089624",
+     "li-4493824559",
+     "li-4495849000",
+     "li-4496023713"
+    ],
+    "required_count": 1,
+    "preferred_count": 2
+   },
+   {
+    "skill": "pandas",
+    "label": "Pandas / NumPy",
+    "weight": 39,
+    "band": "Medium",
+    "support": 3,
+    "jd_ids": [
+     "li-4493824559",
+     "li-4495315661",
+     "li-4496023713"
+    ],
+    "required_count": 2,
+    "preferred_count": 0
+   },
+   {
+    "skill": "sql",
+    "label": "SQL",
+    "weight": 39,
+    "band": "Medium",
+    "support": 3,
+    "jd_ids": [
+     "li-4493089624",
+     "li-4493824559",
+     "li-4495315661"
+    ],
+    "required_count": 2,
+    "preferred_count": 0
+   },
+   {
+    "skill": "mlops",
+    "label": "MLOps & deployment",
+    "weight": 35,
+    "band": "Medium",
+    "support": 4,
+    "jd_ids": [
+     "li-4493089624",
+     "li-4493824559",
+     "li-4495315661",
+     "li-4496023713"
+    ],
+    "required_count": 1,
+    "preferred_count": 1
+   },
+   {
+    "skill": "dsa",
+    "label": "Data structures & algorithms",
+    "weight": 34,
+    "band": "Medium",
+    "support": 4,
+    "jd_ids": [
+     "li-4490869977",
+     "li-4493824559",
+     "li-4495315661",
+     "li-4495849000"
+    ],
+    "required_count": 1,
+    "preferred_count": 1
+   },
+   {
+    "skill": "etl",
+    "label": "ETL & data pipelines",
+    "weight": 32,
+    "band": "Medium",
+    "support": 4,
+    "jd_ids": [
+     "li-4493089624",
+     "li-4493824559",
+     "li-4495315661",
+     "li-4495849000"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "backend_languages",
+    "label": "Other backend languages",
+    "weight": 25,
+    "band": "Low",
+    "support": 3,
+    "jd_ids": [
+     "li-4493824559",
+     "li-4495315661",
+     "li-4495849000"
+    ],
+    "required_count": 0,
+    "preferred_count": 3
+   },
+   {
+    "skill": "big_data",
+    "label": "Big data (Spark/Hadoop)",
+    "weight": 22,
+    "band": "Low",
+    "support": 3,
+    "jd_ids": [
+     "li-4495315661",
+     "li-4495849000",
+     "li-4496023713"
+    ],
+    "required_count": 0,
+    "preferred_count": 2
+   },
+   {
+    "skill": "nlp",
+    "label": "NLP",
+    "weight": 21,
+    "band": "Low",
+    "support": 3,
+    "jd_ids": [
+     "li-4490869977",
+     "li-4495315661",
+     "li-4495849000"
+    ],
+    "required_count": 0,
+    "preferred_count": 2
+   },
+   {
+    "skill": "statistics",
+    "label": "Statistics",
+    "weight": 20,
+    "band": "Low",
+    "support": 2,
+    "jd_ids": [
+     "li-4490869977",
+     "li-4495849000"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "genai",
+    "label": "LLMs & GenAI",
+    "weight": 18,
+    "band": "Low",
+    "support": 3,
+    "jd_ids": [
+     "li-4490869977",
+     "li-4493824559",
+     "li-4496023713"
+    ],
+    "required_count": 0,
+    "preferred_count": 1
+   },
+   {
+    "skill": "git",
+    "label": "Git & version control",
+    "weight": 17,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4493089624"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "testing",
+    "label": "Software testing",
+    "weight": 17,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4493089624"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "databases",
+    "label": "Database design",
+    "weight": 10,
+    "band": "Low",
+    "support": 2,
+    "jd_ids": [
+     "li-4495315661",
+     "li-4496023713"
+    ],
+    "required_count": 0,
+    "preferred_count": 0
+   },
+   {
+    "skill": "agile",
+    "label": "Agile ways of working",
+    "weight": 8,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4495849000"
+    ],
+    "required_count": 0,
+    "preferred_count": 1
+   },
+   {
+    "skill": "data_visualization",
+    "label": "Dashboards & visualisation",
+    "weight": 8,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4490869977"
+    ],
+    "required_count": 0,
+    "preferred_count": 1
+   },
+   {
+    "skill": "java",
+    "label": "Java",
+    "weight": 8,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4495849000"
+    ],
+    "required_count": 0,
+    "preferred_count": 1
+   },
+   {
+    "skill": "business_understanding",
+    "label": "Business logic & domain understanding",
+    "weight": 5,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4493824559"
+    ],
+    "required_count": 0,
+    "preferred_count": 0
+   },
+   {
+    "skill": "math",
+    "label": "Mathematics",
+    "weight": 5,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4495849000"
+    ],
+    "required_count": 0,
+    "preferred_count": 0
+   },
+   {
+    "skill": "problem_solving",
+    "label": "Problem framing & analytical thinking",
+    "weight": 5,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4496023713"
+    ],
+    "required_count": 0,
+    "preferred_count": 0
+   },
+   {
+    "skill": "r_lang",
+    "label": "R",
+    "weight": 5,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4495315661"
+    ],
+    "required_count": 0,
+    "preferred_count": 0
+   }
+  ]
+ },
+ {
+  "id": "7ca174cf-b65b-4f0b-a357-240583a13330",
+  "role": "frontend_fullstack",
+  "built_at": "2026-11-29T12:09:00.830Z",
+  "jd_ids": [
+   "li-4484061279",
+   "li-4485897846",
+   "li-4486837789",
+   "li-4490259667",
+   "li-4490822474",
+   "li-4491489173",
+   "li-4491697786",
+   "li-4491862392",
+   "li-4492528835",
+   "li-4493714844",
+   "li-4494130057",
+   "li-4494992785",
+   "li-4495030018",
+   "li-4495073707",
+   "li-4495372442",
+   "li-4495588959",
+   "li-4495885694"
+  ],
+  "jd_count": 17,
+  "date_range": {
+   "from": "2026-11-03",
+   "to": "2026-11-28"
+  },
+  "methods": {
+   "rules": 17
+  },
+  "weights": [
+   {
+    "skill": "react",
+    "label": "React",
+    "weight": 89,
+    "band": "High",
+    "support": 16,
+    "jd_ids": [
+     "li-4484061279",
+     "li-4485897846",
+     "li-4486837789",
+     "li-4490259667",
+     "li-4490822474",
+     "li-4491489173",
+     "li-4491697786",
+     "li-4491862392",
+     "li-4492528835",
+     "li-4493714844",
+     "li-4494130057",
+     "li-4494992785",
+     "li-4495030018",
+     "li-4495073707",
+     "li-4495372442",
+     "li-4495885694"
+    ],
+    "required_count": 15,
+    "preferred_count": 0
+   },
+   {
+    "skill": "rest_api",
+    "label": "REST APIs & HTTP",
+    "weight": 64,
+    "band": "High",
+    "support": 15,
+    "jd_ids": [
+     "li-4484061279",
+     "li-4485897846",
+     "li-4486837789",
+     "li-4490259667",
+     "li-4490822474",
+     "li-4491489173",
+     "li-4491697786",
+     "li-4492528835",
+     "li-4493714844",
+     "li-4494130057",
+     "li-4494992785",
+     "li-4495030018",
+     "li-4495073707",
+     "li-4495372442",
+     "li-4495885694"
+    ],
+    "required_count": 9,
+    "preferred_count": 1
+   },
+   {
+    "skill": "databases",
+    "label": "Database design",
+    "weight": 57,
+    "band": "Medium",
+    "support": 12,
+    "jd_ids": [
+     "li-4490259667",
+     "li-4491489173",
+     "li-4491697786",
+     "li-4491862392",
+     "li-4492528835",
+     "li-4493714844",
+     "li-4494130057",
+     "li-4494992785",
+     "li-4495030018",
+     "li-4495073707",
+     "li-4495372442",
+     "li-4495885694"
+    ],
+    "required_count": 8,
+    "preferred_count": 1
+   },
+   {
+    "skill": "html_css",
+    "label": "HTML & CSS",
+    "weight": 55,
+    "band": "Medium",
+    "support": 10,
+    "jd_ids": [
+     "li-4484061279",
+     "li-4485897846",
+     "li-4486837789",
+     "li-4490259667",
+     "li-4491489173",
+     "li-4491697786",
+     "li-4493714844",
+     "li-4494130057",
+     "li-4495030018",
+     "li-4495073707"
+    ],
+    "required_count": 9,
+    "preferred_count": 1
+   },
+   {
+    "skill": "cloud",
+    "label": "Cloud (AWS/GCP/Azure)",
+    "weight": 54,
+    "band": "Medium",
+    "support": 11,
+    "jd_ids": [
+     "li-4484061279",
+     "li-4490259667",
+     "li-4491697786",
+     "li-4491862392",
+     "li-4492528835",
+     "li-4493714844",
+     "li-4494130057",
+     "li-4495030018",
+     "li-4495073707",
+     "li-4495372442",
+     "li-4495885694"
+    ],
+    "required_count": 7,
+    "preferred_count": 4
+   },
+   {
+    "skill": "sql",
+    "label": "SQL",
+    "weight": 50,
+    "band": "Medium",
+    "support": 11,
+    "jd_ids": [
+     "li-4490259667",
+     "li-4491489173",
+     "li-4491697786",
+     "li-4491862392",
+     "li-4492528835",
+     "li-4493714844",
+     "li-4494130057",
+     "li-4494992785",
+     "li-4495030018",
+     "li-4495372442",
+     "li-4495885694"
+    ],
+    "required_count": 7,
+    "preferred_count": 1
+   },
+   {
+    "skill": "devops",
+    "label": "Docker, CI/CD & Linux",
+    "weight": 49,
+    "band": "Medium",
+    "support": 12,
+    "jd_ids": [
+     "li-4484061279",
+     "li-4485897846",
+     "li-4491489173",
+     "li-4491697786",
+     "li-4491862392",
+     "li-4492528835",
+     "li-4494130057",
+     "li-4494992785",
+     "li-4495030018",
+     "li-4495073707",
+     "li-4495588959",
+     "li-4495885694"
+    ],
+    "required_count": 5,
+    "preferred_count": 6
+   },
+   {
+    "skill": "backend_languages",
+    "label": "Other backend languages",
+    "weight": 46,
+    "band": "Medium",
+    "support": 9,
+    "jd_ids": [
+     "li-4490259667",
+     "li-4491489173",
+     "li-4491862392",
+     "li-4492528835",
+     "li-4494130057",
+     "li-4494992785",
+     "li-4495030018",
+     "li-4495372442",
+     "li-4495885694"
+    ],
+    "required_count": 7,
+    "preferred_count": 0
+   },
+   {
+    "skill": "javascript",
+    "label": "JavaScript",
+    "weight": 46,
+    "band": "Medium",
+    "support": 8,
+    "jd_ids": [
+     "li-4485897846",
+     "li-4486837789",
+     "li-4490259667",
+     "li-4491697786",
+     "li-4491862392",
+     "li-4494130057",
+     "li-4494992785",
+     "li-4495073707"
+    ],
+    "required_count": 8,
+    "preferred_count": 0
+   },
+   {
+    "skill": "git",
+    "label": "Git & version control",
+    "weight": 45,
+    "band": "Medium",
+    "support": 11,
+    "jd_ids": [
+     "li-4484061279",
+     "li-4485897846",
+     "li-4486837789",
+     "li-4490259667",
+     "li-4491489173",
+     "li-4491697786",
+     "li-4491862392",
+     "li-4492528835",
+     "li-4493714844",
+     "li-4494130057",
+     "li-4495372442"
+    ],
+    "required_count": 5,
+    "preferred_count": 5
+   },
+   {
+    "skill": "problem_solving",
+    "label": "Problem framing & analytical thinking",
+    "weight": 45,
+    "band": "Medium",
+    "support": 8,
+    "jd_ids": [
+     "li-4485897846",
+     "li-4490259667",
+     "li-4491697786",
+     "li-4494130057",
+     "li-4494992785",
+     "li-4495030018",
+     "li-4495372442",
+     "li-4495588959"
+    ],
+    "required_count": 7,
+    "preferred_count": 1
+   },
+   {
+    "skill": "testing",
+    "label": "Software testing",
+    "weight": 44,
+    "band": "Medium",
+    "support": 9,
+    "jd_ids": [
+     "li-4484061279",
+     "li-4485897846",
+     "li-4486837789",
+     "li-4490259667",
+     "li-4490822474",
+     "li-4491697786",
+     "li-4492528835",
+     "li-4494130057",
+     "li-4495073707"
+    ],
+    "required_count": 7,
+    "preferred_count": 0
+   },
+   {
+    "skill": "python",
+    "label": "Python",
+    "weight": 42,
+    "band": "Medium",
+    "support": 7,
+    "jd_ids": [
+     "li-4491489173",
+     "li-4491697786",
+     "li-4491862392",
+     "li-4492528835",
+     "li-4494130057",
+     "li-4495030018",
+     "li-4495372442"
+    ],
+    "required_count": 7,
+    "preferred_count": 0
+   },
+   {
+    "skill": "frontend_frameworks",
+    "label": "Other frontend frameworks",
+    "weight": 41,
+    "band": "Medium",
+    "support": 7,
+    "jd_ids": [
+     "li-4486837789",
+     "li-4490259667",
+     "li-4491697786",
+     "li-4494130057",
+     "li-4495030018",
+     "li-4495372442",
+     "li-4495885694"
+    ],
+    "required_count": 7,
+    "preferred_count": 0
+   },
+   {
+    "skill": "communication",
+    "label": "Stakeholder communication",
+    "weight": 40,
+    "band": "Medium",
+    "support": 10,
+    "jd_ids": [
+     "li-4485897846",
+     "li-4486837789",
+     "li-4490259667",
+     "li-4491862392",
+     "li-4492528835",
+     "li-4493714844",
+     "li-4494992785",
+     "li-4495030018",
+     "li-4495372442",
+     "li-4495885694"
+    ],
+    "required_count": 5,
+    "preferred_count": 2
+   },
+   {
+    "skill": "nodejs",
+    "label": "Node.js",
+    "weight": 30,
+    "band": "Medium",
+    "support": 5,
+    "jd_ids": [
+     "li-4491489173",
+     "li-4492528835",
+     "li-4493714844",
+     "li-4494130057",
+     "li-4495372442"
+    ],
+    "required_count": 5,
+    "preferred_count": 0
+   },
+   {
+    "skill": "typescript",
+    "label": "TypeScript",
+    "weight": 29,
+    "band": "Low",
+    "support": 5,
+    "jd_ids": [
+     "li-4484061279",
+     "li-4490259667",
+     "li-4491489173",
+     "li-4491862392",
+     "li-4493714844"
+    ],
+    "required_count": 5,
+    "preferred_count": 0
+   },
+   {
+    "skill": "genai",
+    "label": "LLMs & GenAI",
+    "weight": 25,
+    "band": "Low",
+    "support": 5,
+    "jd_ids": [
+     "li-4490259667",
+     "li-4491697786",
+     "li-4492528835",
+     "li-4493714844",
+     "li-4495030018"
+    ],
+    "required_count": 4,
+    "preferred_count": 0
+   },
+   {
+    "skill": "spring",
+    "label": "Spring Boot",
+    "weight": 18,
+    "band": "Low",
+    "support": 3,
+    "jd_ids": [
+     "li-4484061279",
+     "li-4491697786",
+     "li-4495073707"
+    ],
+    "required_count": 3,
+    "preferred_count": 0
+   },
+   {
+    "skill": "java",
+    "label": "Java",
+    "weight": 12,
+    "band": "Low",
+    "support": 2,
+    "jd_ids": [
+     "li-4491697786",
+     "li-4495073707"
+    ],
+    "required_count": 2,
+    "preferred_count": 0
+   },
+   {
+    "skill": "oop",
+    "label": "OOP & design",
+    "weight": 9,
+    "band": "Low",
+    "support": 4,
+    "jd_ids": [
+     "li-4490822474",
+     "li-4495372442",
+     "li-4495588959",
+     "li-4495885694"
+    ],
+    "required_count": 0,
+    "preferred_count": 1
+   },
+   {
+    "skill": "agile",
+    "label": "Agile ways of working",
+    "weight": 7,
+    "band": "Low",
+    "support": 3,
+    "jd_ids": [
+     "li-4495073707",
+     "li-4495588959",
+     "li-4495885694"
+    ],
+    "required_count": 0,
+    "preferred_count": 1
+   },
+   {
+    "skill": "machine_learning",
+    "label": "Machine learning",
+    "weight": 6,
+    "band": "Low",
+    "support": 2,
+    "jd_ids": [
+     "li-4491862392",
+     "li-4492528835"
+    ],
+    "required_count": 0,
+    "preferred_count": 2
+   },
+   {
+    "skill": "big_data",
+    "label": "Big data (Spark/Hadoop)",
+    "weight": 6,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4495030018"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "business_understanding",
+    "label": "Business logic & domain understanding",
+    "weight": 6,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4491697786"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "data_visualization",
+    "label": "Dashboards & visualisation",
+    "weight": 6,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4495372442"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "deep_learning",
+    "label": "Deep learning",
+    "weight": 6,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4495030018"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "dl_frameworks",
+    "label": "PyTorch / TensorFlow",
+    "weight": 6,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4495030018"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "r_lang",
+    "label": "R",
+    "weight": 6,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4494130057"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "dsa",
+    "label": "Data structures & algorithms",
+    "weight": 3,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4495588959"
+    ],
+    "required_count": 0,
+    "preferred_count": 1
+   },
+   {
+    "skill": "etl",
+    "label": "ETL & data pipelines",
+    "weight": 3,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4491862392"
+    ],
+    "required_count": 0,
+    "preferred_count": 1
+   },
+   {
+    "skill": "data_cleaning",
+    "label": "Data cleaning & validation",
+    "weight": 2,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4494992785"
+    ],
+    "required_count": 0,
+    "preferred_count": 0
+   },
+   {
+    "skill": "excel",
+    "label": "Excel / Spreadsheets",
+    "weight": 2,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4495588959"
+    ],
+    "required_count": 0,
+    "preferred_count": 0
+   }
+  ]
+ },
+ {
+  "id": "add5b8c6-42ce-410b-b90d-7471a9a71c90",
+  "role": "data_analyst",
+  "built_at": "2026-11-29T12:09:06.953Z",
+  "jd_ids": [
+   "li-4405468143",
+   "li-4463365435",
+   "li-4474624338",
+   "li-4479385078",
+   "li-4480011463",
+   "li-4480273416",
+   "li-4482510546",
+   "li-4483547754",
+   "li-4483584534",
+   "li-4483717355",
+   "li-4485471460",
+   "li-4485839700",
+   "li-4486362187",
+   "li-4486839039",
+   "li-4486884978",
+   "li-4487242800",
+   "li-4487248213",
+   "li-4487354877",
+   "li-4487453835",
+   "li-4487742847",
+   "li-4487745024",
+   "li-4489019098",
+   "li-4489154506",
+   "li-4489419709",
+   "li-4489722751",
+   "li-4489798816",
+   "li-4490233608",
+   "li-4490382211",
+   "li-4490884520",
+   "li-4491291515",
+   "li-4492031014",
+   "li-4492173492",
+   "li-4492467092",
+   "li-4492536637",
+   "li-4492541445",
+   "li-4492564172",
+   "li-4492595172",
+   "li-4492789728",
+   "li-4493440083",
+   "li-4493809395",
+   "li-4493822158",
+   "li-4494187595",
+   "li-4494212372",
+   "li-4494494841",
+   "li-4494785652",
+   "li-4494790529",
+   "li-4495279294",
+   "li-4495282914",
+   "li-4495397942",
+   "li-4495836829"
+  ],
+  "jd_count": 50,
+  "date_range": {
+   "from": "2026-11-03",
+   "to": "2026-11-29"
+  },
+  "methods": {
+   "rules": 50
+  },
+  "weights": [
+   {
+    "skill": "sql",
+    "label": "SQL",
+    "weight": 73,
+    "band": "High",
+    "support": 41,
+    "jd_ids": [
+     "li-4405468143",
+     "li-4474624338",
+     "li-4479385078",
+     "li-4480011463",
+     "li-4480273416",
+     "li-4482510546",
+     "li-4483547754",
+     "li-4483584534",
+     "li-4485471460",
+     "li-4485839700",
+     "li-4486362187",
+     "li-4486839039",
+     "li-4486884978",
+     "li-4487242800",
+     "li-4487248213",
+     "li-4487742847",
+     "li-4487745024",
+     "li-4489019098",
+     "li-4489154506",
+     "li-4489419709",
+     "li-4489722751",
+     "li-4490233608",
+     "li-4490382211",
+     "li-4490884520",
+     "li-4491291515",
+     "li-4492031014",
+     "li-4492173492",
+     "li-4492536637",
+     "li-4492541445",
+     "li-4492564172",
+     "li-4492595172",
+     "li-4492789728",
+     "li-4493440083",
+     "li-4493809395",
+     "li-4494187595",
+     "li-4494494841",
+     "li-4494785652",
+     "li-4495279294",
+     "li-4495282914",
+     "li-4495397942",
+     "li-4495836829"
+    ],
+    "required_count": 33,
+    "preferred_count": 6
+   },
+   {
+    "skill": "data_visualization",
+    "label": "Dashboards & visualisation",
+    "weight": 69,
+    "band": "High",
+    "support": 44,
+    "jd_ids": [
+     "li-4405468143",
+     "li-4463365435",
+     "li-4474624338",
+     "li-4479385078",
+     "li-4480011463",
+     "li-4480273416",
+     "li-4482510546",
+     "li-4483547754",
+     "li-4483584534",
+     "li-4483717355",
+     "li-4485471460",
+     "li-4485839700",
+     "li-4486362187",
+     "li-4486839039",
+     "li-4486884978",
+     "li-4487242800",
+     "li-4487248213",
+     "li-4487354877",
+     "li-4487453835",
+     "li-4487742847",
+     "li-4487745024",
+     "li-4489019098",
+     "li-4489154506",
+     "li-4489419709",
+     "li-4489722751",
+     "li-4490233608",
+     "li-4490382211",
+     "li-4491291515",
+     "li-4492031014",
+     "li-4492536637",
+     "li-4492541445",
+     "li-4492564172",
+     "li-4492595172",
+     "li-4492789728",
+     "li-4493440083",
+     "li-4493809395",
+     "li-4494187595",
+     "li-4494212372",
+     "li-4494494841",
+     "li-4494785652",
+     "li-4494790529",
+     "li-4495279294",
+     "li-4495282914",
+     "li-4495836829"
+    ],
+    "required_count": 29,
+    "preferred_count": 6
+   },
+   {
+    "skill": "problem_solving",
+    "label": "Problem framing & analytical thinking",
+    "weight": 59,
+    "band": "Medium",
+    "support": 34,
+    "jd_ids": [
+     "li-4480011463",
+     "li-4480273416",
+     "li-4482510546",
+     "li-4485839700",
+     "li-4486839039",
+     "li-4486884978",
+     "li-4487242800",
+     "li-4487354877",
+     "li-4487453835",
+     "li-4487742847",
+     "li-4487745024",
+     "li-4489019098",
+     "li-4489154506",
+     "li-4489722751",
+     "li-4490233608",
+     "li-4490382211",
+     "li-4492031014",
+     "li-4492173492",
+     "li-4492467092",
+     "li-4492536637",
+     "li-4492541445",
+     "li-4492564172",
+     "li-4492595172",
+     "li-4493440083",
+     "li-4493809395",
+     "li-4493822158",
+     "li-4494187595",
+     "li-4494212372",
+     "li-4494494841",
+     "li-4494785652",
+     "li-4495279294",
+     "li-4495282914",
+     "li-4495397942",
+     "li-4495836829"
+    ],
+    "required_count": 26,
+    "preferred_count": 3
+   },
+   {
+    "skill": "communication",
+    "label": "Stakeholder communication",
+    "weight": 58,
+    "band": "Medium",
+    "support": 34,
+    "jd_ids": [
+     "li-4405468143",
+     "li-4474624338",
+     "li-4479385078",
+     "li-4480273416",
+     "li-4482510546",
+     "li-4483547754",
+     "li-4483584534",
+     "li-4485471460",
+     "li-4485839700",
+     "li-4486884978",
+     "li-4487242800",
+     "li-4487248213",
+     "li-4487742847",
+     "li-4489019098",
+     "li-4489419709",
+     "li-4489798816",
+     "li-4490382211",
+     "li-4490884520",
+     "li-4491291515",
+     "li-4492031014",
+     "li-4492173492",
+     "li-4492467092",
+     "li-4492536637",
+     "li-4492541445",
+     "li-4492564172",
+     "li-4493440083",
+     "li-4493809395",
+     "li-4494187595",
+     "li-4494494841",
+     "li-4494785652",
+     "li-4495279294",
+     "li-4495282914",
+     "li-4495397942",
+     "li-4495836829"
+    ],
+    "required_count": 25,
+    "preferred_count": 3
+   },
+   {
+    "skill": "power_bi",
+    "label": "Power BI",
+    "weight": 56,
+    "band": "Medium",
+    "support": 33,
+    "jd_ids": [
+     "li-4463365435",
+     "li-4479385078",
+     "li-4480011463",
+     "li-4480273416",
+     "li-4482510546",
+     "li-4483547754",
+     "li-4483584534",
+     "li-4485839700",
+     "li-4486362187",
+     "li-4486839039",
+     "li-4486884978",
+     "li-4487242800",
+     "li-4487248213",
+     "li-4487742847",
+     "li-4487745024",
+     "li-4489154506",
+     "li-4490233608",
+     "li-4491291515",
+     "li-4492031014",
+     "li-4492173492",
+     "li-4492536637",
+     "li-4492564172",
+     "li-4492595172",
+     "li-4492789728",
+     "li-4493440083",
+     "li-4493809395",
+     "li-4494187595",
+     "li-4494212372",
+     "li-4494494841",
+     "li-4495279294",
+     "li-4495282914",
+     "li-4495397942",
+     "li-4495836829"
+    ],
+    "required_count": 24,
+    "preferred_count": 6
+   },
+   {
+    "skill": "tableau",
+    "label": "Tableau",
+    "weight": 52,
+    "band": "Medium",
+    "support": 29,
+    "jd_ids": [
+     "li-4405468143",
+     "li-4479385078",
+     "li-4480011463",
+     "li-4480273416",
+     "li-4482510546",
+     "li-4483547754",
+     "li-4483584534",
+     "li-4485471460",
+     "li-4485839700",
+     "li-4486362187",
+     "li-4486884978",
+     "li-4487248213",
+     "li-4487742847",
+     "li-4487745024",
+     "li-4489019098",
+     "li-4489154506",
+     "li-4490233608",
+     "li-4491291515",
+     "li-4492031014",
+     "li-4492173492",
+     "li-4492564172",
+     "li-4492595172",
+     "li-4493440083",
+     "li-4493809395",
+     "li-4494187595",
+     "li-4494494841",
+     "li-4495279294",
+     "li-4495282914",
+     "li-4495836829"
+    ],
+    "required_count": 23,
+    "preferred_count": 5
+   },
+   {
+    "skill": "python",
+    "label": "Python",
+    "weight": 50,
+    "band": "Medium",
+    "support": 32,
+    "jd_ids": [
+     "li-4405468143",
+     "li-4474624338",
+     "li-4479385078",
+     "li-4480011463",
+     "li-4480273416",
+     "li-4483547754",
+     "li-4485839700",
+     "li-4486362187",
+     "li-4486884978",
+     "li-4487242800",
+     "li-4487248213",
+     "li-4487742847",
+     "li-4489019098",
+     "li-4489154506",
+     "li-4489419709",
+     "li-4489722751",
+     "li-4490233608",
+     "li-4490382211",
+     "li-4490884520",
+     "li-4491291515",
+     "li-4492031014",
+     "li-4492173492",
+     "li-4492536637",
+     "li-4492541445",
+     "li-4492564172",
+     "li-4492789728",
+     "li-4493440083",
+     "li-4493809395",
+     "li-4495279294",
+     "li-4495282914",
+     "li-4495397942",
+     "li-4495836829"
+    ],
+    "required_count": 19,
+    "preferred_count": 12
+   },
+   {
+    "skill": "excel",
+    "label": "Excel / Spreadsheets",
+    "weight": 48,
+    "band": "Medium",
+    "support": 28,
+    "jd_ids": [
+     "li-4474624338",
+     "li-4480011463",
+     "li-4480273416",
+     "li-4482510546",
+     "li-4483547754",
+     "li-4485471460",
+     "li-4486884978",
+     "li-4487248213",
+     "li-4487742847",
+     "li-4489019098",
+     "li-4489154506",
+     "li-4489419709",
+     "li-4489798816",
+     "li-4490233608",
+     "li-4490884520",
+     "li-4491291515",
+     "li-4492031014",
+     "li-4492173492",
+     "li-4492536637",
+     "li-4492564172",
+     "li-4492595172",
+     "li-4492789728",
+     "li-4493809395",
+     "li-4493822158",
+     "li-4494187595",
+     "li-4494790529",
+     "li-4495279294",
+     "li-4495282914"
+    ],
+    "required_count": 21,
+    "preferred_count": 3
+   },
+   {
+    "skill": "statistics",
+    "label": "Statistics",
+    "weight": 36,
+    "band": "Medium",
+    "support": 25,
+    "jd_ids": [
+     "li-4474624338",
+     "li-4480011463",
+     "li-4480273416",
+     "li-4483547754",
+     "li-4485839700",
+     "li-4486362187",
+     "li-4486839039",
+     "li-4486884978",
+     "li-4487242800",
+     "li-4487248213",
+     "li-4487354877",
+     "li-4487453835",
+     "li-4489154506",
+     "li-4490233608",
+     "li-4490382211",
+     "li-4490884520",
+     "li-4491291515",
+     "li-4492031014",
+     "li-4492173492",
+     "li-4492541445",
+     "li-4494187595",
+     "li-4494494841",
+     "li-4495279294",
+     "li-4495397942",
+     "li-4495836829"
+    ],
+    "required_count": 13,
+    "preferred_count": 6
+   },
+   {
+    "skill": "business_understanding",
+    "label": "Business logic & domain understanding",
+    "weight": 30,
+    "band": "Medium",
+    "support": 21,
+    "jd_ids": [
+     "li-4405468143",
+     "li-4479385078",
+     "li-4480273416",
+     "li-4482510546",
+     "li-4483547754",
+     "li-4483584534",
+     "li-4485471460",
+     "li-4485839700",
+     "li-4487745024",
+     "li-4489019098",
+     "li-4489419709",
+     "li-4489722751",
+     "li-4491291515",
+     "li-4492173492",
+     "li-4492595172",
+     "li-4492789728",
+     "li-4494187595",
+     "li-4494212372",
+     "li-4494785652",
+     "li-4495279294",
+     "li-4495282914"
+    ],
+    "required_count": 12,
+    "preferred_count": 1
+   },
+   {
+    "skill": "data_cleaning",
+    "label": "Data cleaning & validation",
+    "weight": 27,
+    "band": "Low",
+    "support": 22,
+    "jd_ids": [
+     "li-4463365435",
+     "li-4479385078",
+     "li-4483584534",
+     "li-4485839700",
+     "li-4486884978",
+     "li-4487242800",
+     "li-4487248213",
+     "li-4487742847",
+     "li-4487745024",
+     "li-4489019098",
+     "li-4489154506",
+     "li-4489419709",
+     "li-4489722751",
+     "li-4490382211",
+     "li-4492173492",
+     "li-4492536637",
+     "li-4493440083",
+     "li-4493809395",
+     "li-4494187595",
+     "li-4494212372",
+     "li-4495397942",
+     "li-4495836829"
+    ],
+    "required_count": 8,
+    "preferred_count": 3
+   },
+   {
+    "skill": "etl",
+    "label": "ETL & data pipelines",
+    "weight": 24,
+    "band": "Low",
+    "support": 14,
+    "jd_ids": [
+     "li-4474624338",
+     "li-4479385078",
+     "li-4485471460",
+     "li-4485839700",
+     "li-4486362187",
+     "li-4486839039",
+     "li-4487242800",
+     "li-4489019098",
+     "li-4489419709",
+     "li-4493440083",
+     "li-4494187595",
+     "li-4495282914",
+     "li-4495397942",
+     "li-4495836829"
+    ],
+    "required_count": 10,
+    "preferred_count": 4
+   },
+   {
+    "skill": "r_lang",
+    "label": "R",
+    "weight": 21,
+    "band": "Low",
+    "support": 15,
+    "jd_ids": [
+     "li-4405468143",
+     "li-4474624338",
+     "li-4480011463",
+     "li-4480273416",
+     "li-4483547754",
+     "li-4485839700",
+     "li-4486362187",
+     "li-4486884978",
+     "li-4487248213",
+     "li-4487742847",
+     "li-4490233608",
+     "li-4491291515",
+     "li-4492173492",
+     "li-4492564172",
+     "li-4495836829"
+    ],
+    "required_count": 8,
+    "preferred_count": 5
+   },
+   {
+    "skill": "machine_learning",
+    "label": "Machine learning",
+    "weight": 14,
+    "band": "Low",
+    "support": 12,
+    "jd_ids": [
+     "li-4480011463",
+     "li-4483547754",
+     "li-4486362187",
+     "li-4486839039",
+     "li-4487242800",
+     "li-4492031014",
+     "li-4492173492",
+     "li-4492541445",
+     "li-4493809395",
+     "li-4494187595",
+     "li-4494494841",
+     "li-4495836829"
+    ],
+    "required_count": 2,
+    "preferred_count": 9
+   },
+   {
+    "skill": "cloud",
+    "label": "Cloud (AWS/GCP/Azure)",
+    "weight": 14,
+    "band": "Low",
+    "support": 10,
+    "jd_ids": [
+     "li-4474624338",
+     "li-4479385078",
+     "li-4485471460",
+     "li-4485839700",
+     "li-4487242800",
+     "li-4489019098",
+     "li-4489419709",
+     "li-4493440083",
+     "li-4495282914",
+     "li-4495836829"
+    ],
+    "required_count": 4,
+    "preferred_count": 6
+   },
+   {
+    "skill": "databases",
+    "label": "Database design",
+    "weight": 12,
+    "band": "Low",
+    "support": 10,
+    "jd_ids": [
+     "li-4463365435",
+     "li-4479385078",
+     "li-4485471460",
+     "li-4487242800",
+     "li-4487745024",
+     "li-4489419709",
+     "li-4489798816",
+     "li-4492031014",
+     "li-4492564172",
+     "li-4495836829"
+    ],
+    "required_count": 4,
+    "preferred_count": 2
+   },
+   {
+    "skill": "pandas",
+    "label": "Pandas / NumPy",
+    "weight": 11,
+    "band": "Low",
+    "support": 6,
+    "jd_ids": [
+     "li-4489019098",
+     "li-4490233608",
+     "li-4490382211",
+     "li-4492031014",
+     "li-4492541445",
+     "li-4495836829"
+    ],
+    "required_count": 5,
+    "preferred_count": 1
+   },
+   {
+    "skill": "genai",
+    "label": "LLMs & GenAI",
+    "weight": 10,
+    "band": "Low",
+    "support": 8,
+    "jd_ids": [
+     "li-4474624338",
+     "li-4486839039",
+     "li-4489154506",
+     "li-4489798816",
+     "li-4492031014",
+     "li-4492536637",
+     "li-4492789728",
+     "li-4495836829"
+    ],
+    "required_count": 3,
+    "preferred_count": 2
+   },
+   {
+    "skill": "math",
+    "label": "Mathematics",
+    "weight": 10,
+    "band": "Low",
+    "support": 5,
+    "jd_ids": [
+     "li-4491291515",
+     "li-4492031014",
+     "li-4495282914",
+     "li-4495397942",
+     "li-4495836829"
+    ],
+    "required_count": 3,
+    "preferred_count": 2
+   },
+   {
+    "skill": "big_data",
+    "label": "Big data (Spark/Hadoop)",
+    "weight": 8,
+    "band": "Low",
+    "support": 5,
+    "jd_ids": [
+     "li-4480011463",
+     "li-4485839700",
+     "li-4487242800",
+     "li-4494187595",
+     "li-4495282914"
+    ],
+    "required_count": 3,
+    "preferred_count": 2
+   },
+   {
+    "skill": "dsa",
+    "label": "Data structures & algorithms",
+    "weight": 8,
+    "band": "Low",
+    "support": 5,
+    "jd_ids": [
+     "li-4480273416",
+     "li-4483717355",
+     "li-4492031014",
+     "li-4493440083",
+     "li-4495836829"
+    ],
+    "required_count": 3,
+    "preferred_count": 2
+   },
+   {
+    "skill": "agile",
+    "label": "Agile ways of working",
+    "weight": 4,
+    "band": "Low",
+    "support": 4,
+    "jd_ids": [
+     "li-4483547754",
+     "li-4487242800",
+     "li-4489019098",
+     "li-4492031014"
+    ],
+    "required_count": 0,
+    "preferred_count": 3
+   },
+   {
+    "skill": "devops",
+    "label": "Docker, CI/CD & Linux",
+    "weight": 2,
+    "band": "Low",
+    "support": 2,
+    "jd_ids": [
+     "li-4485839700",
+     "li-4486839039"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "git",
+    "label": "Git & version control",
+    "weight": 2,
+    "band": "Low",
+    "support": 2,
+    "jd_ids": [
+     "li-4489019098",
+     "li-4489154506"
+    ],
+    "required_count": 0,
+    "preferred_count": 2
+   },
+   {
+    "skill": "javascript",
+    "label": "JavaScript",
+    "weight": 2,
+    "band": "Low",
+    "support": 2,
+    "jd_ids": [
+     "li-4479385078",
+     "li-4492541445"
+    ],
+    "required_count": 0,
+    "preferred_count": 2
+   },
+   {
+    "skill": "rest_api",
+    "label": "REST APIs & HTTP",
+    "weight": 2,
+    "band": "Low",
+    "support": 2,
+    "jd_ids": [
+     "li-4479385078",
+     "li-4494187595"
+    ],
+    "required_count": 0,
+    "preferred_count": 1
+   },
+   {
+    "skill": "testing",
+    "label": "Software testing",
+    "weight": 2,
+    "band": "Low",
+    "support": 2,
+    "jd_ids": [
+     "li-4486839039",
+     "li-4494187595"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "backend_languages",
+    "label": "Other backend languages",
+    "weight": 2,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4489019098"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "scikit_learn",
+    "label": "scikit-learn",
+    "weight": 2,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4495836829"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "sql.window_functions",
+    "label": "SQL window functions",
+    "weight": 2,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4493440083"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "html_css",
+    "label": "HTML & CSS",
+    "weight": 1,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4492541445"
+    ],
+    "required_count": 0,
+    "preferred_count": 1
+   }
+  ]
+ },
+ {
+  "id": "7652a402-8476-4f04-bcc8-41ce49099919",
+  "role": "backend_dev",
+  "built_at": "2026-11-29T12:09:06.953Z",
+  "jd_ids": [
+   "li-4220088070",
+   "li-4411192816",
+   "li-4434639696",
+   "li-4441295095",
+   "li-4464195721",
+   "li-4473553315",
+   "li-4475871063",
+   "li-4486979636",
+   "li-4487346252",
+   "li-4489094735",
+   "li-4489342033",
+   "li-4490411257",
+   "li-4492656640",
+   "li-4493414236",
+   "li-4493537404",
+   "li-4494105792",
+   "li-4494221461",
+   "li-4495357712",
+   "li-4495360362",
+   "li-4495364418",
+   "li-4495381150"
+  ],
+  "jd_count": 21,
+  "date_range": {
+   "from": "2026-11-06",
+   "to": "2026-11-28"
+  },
+  "methods": {
+   "rules": 21
+  },
+  "weights": [
+   {
+    "skill": "rest_api",
+    "label": "REST APIs & HTTP",
+    "weight": 82,
+    "band": "High",
+    "support": 18,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4411192816",
+     "li-4434639696",
+     "li-4441295095",
+     "li-4464195721",
+     "li-4473553315",
+     "li-4475871063",
+     "li-4486979636",
+     "li-4487346252",
+     "li-4489094735",
+     "li-4489342033",
+     "li-4490411257",
+     "li-4492656640",
+     "li-4493414236",
+     "li-4493537404",
+     "li-4494105792",
+     "li-4495360362",
+     "li-4495381150"
+    ],
+    "required_count": 17,
+    "preferred_count": 1
+   },
+   {
+    "skill": "java",
+    "label": "Java",
+    "weight": 75,
+    "band": "High",
+    "support": 17,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4411192816",
+     "li-4441295095",
+     "li-4473553315",
+     "li-4475871063",
+     "li-4486979636",
+     "li-4487346252",
+     "li-4489094735",
+     "li-4489342033",
+     "li-4492656640",
+     "li-4493414236",
+     "li-4493537404",
+     "li-4494105792",
+     "li-4494221461",
+     "li-4495357712",
+     "li-4495360362",
+     "li-4495364418"
+    ],
+    "required_count": 15,
+    "preferred_count": 0
+   },
+   {
+    "skill": "databases",
+    "label": "Database design",
+    "weight": 70,
+    "band": "High",
+    "support": 16,
+    "jd_ids": [
+     "li-4411192816",
+     "li-4434639696",
+     "li-4464195721",
+     "li-4473553315",
+     "li-4475871063",
+     "li-4486979636",
+     "li-4489094735",
+     "li-4489342033",
+     "li-4490411257",
+     "li-4492656640",
+     "li-4493414236",
+     "li-4493537404",
+     "li-4494105792",
+     "li-4495357712",
+     "li-4495360362",
+     "li-4495381150"
+    ],
+    "required_count": 14,
+    "preferred_count": 2
+   },
+   {
+    "skill": "cloud",
+    "label": "Cloud (AWS/GCP/Azure)",
+    "weight": 61,
+    "band": "High",
+    "support": 16,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4434639696",
+     "li-4441295095",
+     "li-4464195721",
+     "li-4473553315",
+     "li-4486979636",
+     "li-4487346252",
+     "li-4489342033",
+     "li-4490411257",
+     "li-4492656640",
+     "li-4493414236",
+     "li-4493537404",
+     "li-4494105792",
+     "li-4494221461",
+     "li-4495364418",
+     "li-4495381150"
+    ],
+    "required_count": 10,
+    "preferred_count": 5
+   },
+   {
+    "skill": "oop",
+    "label": "OOP & design",
+    "weight": 57,
+    "band": "Medium",
+    "support": 12,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4411192816",
+     "li-4473553315",
+     "li-4475871063",
+     "li-4487346252",
+     "li-4489094735",
+     "li-4489342033",
+     "li-4490411257",
+     "li-4492656640",
+     "li-4493414236",
+     "li-4495360362",
+     "li-4495381150"
+    ],
+    "required_count": 12,
+    "preferred_count": 0
+   },
+   {
+    "skill": "problem_solving",
+    "label": "Problem framing & analytical thinking",
+    "weight": 55,
+    "band": "Medium",
+    "support": 13,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4411192816",
+     "li-4434639696",
+     "li-4473553315",
+     "li-4475871063",
+     "li-4486979636",
+     "li-4487346252",
+     "li-4493414236",
+     "li-4493537404",
+     "li-4494105792",
+     "li-4494221461",
+     "li-4495357712",
+     "li-4495381150"
+    ],
+    "required_count": 11,
+    "preferred_count": 0
+   },
+   {
+    "skill": "spring",
+    "label": "Spring Boot",
+    "weight": 55,
+    "band": "Medium",
+    "support": 12,
+    "jd_ids": [
+     "li-4411192816",
+     "li-4441295095",
+     "li-4473553315",
+     "li-4475871063",
+     "li-4487346252",
+     "li-4489094735",
+     "li-4489342033",
+     "li-4493414236",
+     "li-4493537404",
+     "li-4494105792",
+     "li-4494221461",
+     "li-4495360362"
+    ],
+    "required_count": 11,
+    "preferred_count": 1
+   },
+   {
+    "skill": "devops",
+    "label": "Docker, CI/CD & Linux",
+    "weight": 52,
+    "band": "Medium",
+    "support": 14,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4411192816",
+     "li-4434639696",
+     "li-4473553315",
+     "li-4475871063",
+     "li-4486979636",
+     "li-4487346252",
+     "li-4489342033",
+     "li-4493414236",
+     "li-4493537404",
+     "li-4494105792",
+     "li-4494221461",
+     "li-4495360362",
+     "li-4495364418"
+    ],
+    "required_count": 8,
+    "preferred_count": 5
+   },
+   {
+    "skill": "sql",
+    "label": "SQL",
+    "weight": 50,
+    "band": "Medium",
+    "support": 13,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4411192816",
+     "li-4464195721",
+     "li-4473553315",
+     "li-4475871063",
+     "li-4486979636",
+     "li-4489094735",
+     "li-4489342033",
+     "li-4493414236",
+     "li-4493537404",
+     "li-4494105792",
+     "li-4494221461",
+     "li-4495381150"
+    ],
+    "required_count": 9,
+    "preferred_count": 2
+   },
+   {
+    "skill": "communication",
+    "label": "Stakeholder communication",
+    "weight": 39,
+    "band": "Medium",
+    "support": 10,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4411192816",
+     "li-4434639696",
+     "li-4473553315",
+     "li-4475871063",
+     "li-4486979636",
+     "li-4489094735",
+     "li-4493414236",
+     "li-4493537404",
+     "li-4494105792"
+    ],
+    "required_count": 8,
+    "preferred_count": 0
+   },
+   {
+    "skill": "dsa",
+    "label": "Data structures & algorithms",
+    "weight": 39,
+    "band": "Medium",
+    "support": 8,
+    "jd_ids": [
+     "li-4487346252",
+     "li-4489342033",
+     "li-4490411257",
+     "li-4492656640",
+     "li-4493414236",
+     "li-4493537404",
+     "li-4494105792",
+     "li-4495360362"
+    ],
+    "required_count": 8,
+    "preferred_count": 0
+   },
+   {
+    "skill": "git",
+    "label": "Git & version control",
+    "weight": 36,
+    "band": "Medium",
+    "support": 10,
+    "jd_ids": [
+     "li-4411192816",
+     "li-4473553315",
+     "li-4486979636",
+     "li-4489094735",
+     "li-4489342033",
+     "li-4493414236",
+     "li-4493537404",
+     "li-4494105792",
+     "li-4494221461",
+     "li-4495360362"
+    ],
+    "required_count": 6,
+    "preferred_count": 3
+   },
+   {
+    "skill": "agile",
+    "label": "Agile ways of working",
+    "weight": 31,
+    "band": "Medium",
+    "support": 9,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4411192816",
+     "li-4441295095",
+     "li-4464195721",
+     "li-4475871063",
+     "li-4487346252",
+     "li-4493537404",
+     "li-4494105792",
+     "li-4494221461"
+    ],
+    "required_count": 5,
+    "preferred_count": 1
+   },
+   {
+    "skill": "testing",
+    "label": "Software testing",
+    "weight": 30,
+    "band": "Medium",
+    "support": 8,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4411192816",
+     "li-4434639696",
+     "li-4441295095",
+     "li-4464195721",
+     "li-4473553315",
+     "li-4489094735",
+     "li-4494105792"
+    ],
+    "required_count": 6,
+    "preferred_count": 0
+   },
+   {
+    "skill": "big_data",
+    "label": "Big data (Spark/Hadoop)",
+    "weight": 22,
+    "band": "Low",
+    "support": 6,
+    "jd_ids": [
+     "li-4434639696",
+     "li-4441295095",
+     "li-4473553315",
+     "li-4489342033",
+     "li-4494105792",
+     "li-4494221461"
+    ],
+    "required_count": 4,
+    "preferred_count": 0
+   },
+   {
+    "skill": "python",
+    "label": "Python",
+    "weight": 22,
+    "band": "Low",
+    "support": 5,
+    "jd_ids": [
+     "li-4489342033",
+     "li-4492656640",
+     "li-4494221461",
+     "li-4495364418",
+     "li-4495381150"
+    ],
+    "required_count": 4,
+    "preferred_count": 0
+   },
+   {
+    "skill": "nodejs",
+    "label": "Node.js",
+    "weight": 21,
+    "band": "Low",
+    "support": 5,
+    "jd_ids": [
+     "li-4475871063",
+     "li-4489342033",
+     "li-4490411257",
+     "li-4493537404",
+     "li-4495364418"
+    ],
+    "required_count": 4,
+    "preferred_count": 1
+   },
+   {
+    "skill": "frontend_frameworks",
+    "label": "Other frontend frameworks",
+    "weight": 20,
+    "band": "Low",
+    "support": 4,
+    "jd_ids": [
+     "li-4441295095",
+     "li-4493537404",
+     "li-4494221461",
+     "li-4495360362"
+    ],
+    "required_count": 4,
+    "preferred_count": 0
+   },
+   {
+    "skill": "react",
+    "label": "React",
+    "weight": 20,
+    "band": "Low",
+    "support": 4,
+    "jd_ids": [
+     "li-4441295095",
+     "li-4493537404",
+     "li-4494221461",
+     "li-4495360362"
+    ],
+    "required_count": 4,
+    "preferred_count": 0
+   },
+   {
+    "skill": "backend_languages",
+    "label": "Other backend languages",
+    "weight": 18,
+    "band": "Low",
+    "support": 4,
+    "jd_ids": [
+     "li-4434639696",
+     "li-4464195721",
+     "li-4486979636",
+     "li-4495381150"
+    ],
+    "required_count": 4,
+    "preferred_count": 0
+   },
+   {
+    "skill": "genai",
+    "label": "LLMs & GenAI",
+    "weight": 14,
+    "band": "Low",
+    "support": 4,
+    "jd_ids": [
+     "li-4489342033",
+     "li-4493414236",
+     "li-4493537404",
+     "li-4495360362"
+    ],
+    "required_count": 2,
+    "preferred_count": 1
+   },
+   {
+    "skill": "javascript",
+    "label": "JavaScript",
+    "weight": 11,
+    "band": "Low",
+    "support": 3,
+    "jd_ids": [
+     "li-4489342033",
+     "li-4493537404",
+     "li-4494221461"
+    ],
+    "required_count": 2,
+    "preferred_count": 0
+   },
+   {
+    "skill": "html_css",
+    "label": "HTML & CSS",
+    "weight": 10,
+    "band": "Low",
+    "support": 2,
+    "jd_ids": [
+     "li-4493537404",
+     "li-4495381150"
+    ],
+    "required_count": 2,
+    "preferred_count": 0
+   },
+   {
+    "skill": "business_understanding",
+    "label": "Business logic & domain understanding",
+    "weight": 7,
+    "band": "Low",
+    "support": 5,
+    "jd_ids": [
+     "li-4434639696",
+     "li-4489094735",
+     "li-4493414236",
+     "li-4493537404",
+     "li-4494221461"
+    ],
+    "required_count": 0,
+    "preferred_count": 0
+   },
+   {
+    "skill": "machine_learning",
+    "label": "Machine learning",
+    "weight": 7,
+    "band": "Low",
+    "support": 2,
+    "jd_ids": [
+     "li-4493537404",
+     "li-4495364418"
+    ],
+    "required_count": 1,
+    "preferred_count": 1
+   },
+   {
+    "skill": "typescript",
+    "label": "TypeScript",
+    "weight": 6,
+    "band": "Low",
+    "support": 2,
+    "jd_ids": [
+     "li-4489342033",
+     "li-4490411257"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "etl",
+    "label": "ETL & data pipelines",
+    "weight": 5,
+    "band": "Low",
+    "support": 3,
+    "jd_ids": [
+     "li-4220088070",
+     "li-4434639696",
+     "li-4473553315"
+    ],
+    "required_count": 0,
+    "preferred_count": 1
+   },
+   {
+    "skill": "dl_frameworks",
+    "label": "PyTorch / TensorFlow",
+    "weight": 5,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4441295095"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "mlops",
+    "label": "MLOps & deployment",
+    "weight": 5,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4493537404"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "data_visualization",
+    "label": "Dashboards & visualisation",
+    "weight": 2,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4493414236"
+    ],
+    "required_count": 0,
+    "preferred_count": 0
+   },
+   {
+    "skill": "r_lang",
+    "label": "R",
+    "weight": 2,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4494221461"
+    ],
+    "required_count": 0,
+    "preferred_count": 0
+   },
+   {
+    "skill": "data_cleaning",
+    "label": "Data cleaning & validation",
+    "weight": 1,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4486979636"
+    ],
+    "required_count": 0,
+    "preferred_count": 0
+   },
+   {
+    "skill": "excel",
+    "label": "Excel / Spreadsheets",
+    "weight": 1,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4473553315"
+    ],
+    "required_count": 0,
+    "preferred_count": 0
+   }
+  ]
+ },
+ {
+  "id": "24c54f27-4f31-4604-a750-3af04af1776d",
+  "role": "ml_engineer",
+  "built_at": "2026-11-29T12:09:06.953Z",
+  "jd_ids": [
+   "li-4383739897",
+   "li-4481275295",
+   "li-4486348390",
+   "li-4487471247",
+   "li-4489556214",
+   "li-4490869977",
+   "li-4491705669",
+   "li-4492383974",
+   "li-4492972213",
+   "li-4493089624",
+   "li-4493560864",
+   "li-4493824559",
+   "li-4493840295",
+   "li-4494249396",
+   "li-4494917042",
+   "li-4494937909",
+   "li-4495301416",
+   "li-4495315661",
+   "li-4495353994",
+   "li-4495572401",
+   "li-4495849000",
+   "li-4496023713"
+  ],
+  "jd_count": 22,
+  "date_range": {
+   "from": "2026-11-03",
+   "to": "2026-11-28"
+  },
+  "methods": {
+   "rules": 22
+  },
+  "weights": [
+   {
+    "skill": "python",
+    "label": "Python",
+    "weight": 83,
+    "band": "High",
+    "support": 20,
+    "jd_ids": [
+     "li-4383739897",
+     "li-4481275295",
+     "li-4486348390",
+     "li-4487471247",
+     "li-4489556214",
+     "li-4491705669",
+     "li-4492972213",
+     "li-4493089624",
+     "li-4493560864",
+     "li-4493824559",
+     "li-4493840295",
+     "li-4494249396",
+     "li-4494917042",
+     "li-4494937909",
+     "li-4495301416",
+     "li-4495315661",
+     "li-4495353994",
+     "li-4495572401",
+     "li-4495849000",
+     "li-4496023713"
+    ],
+    "required_count": 17,
+    "preferred_count": 2
+   },
+   {
+    "skill": "machine_learning",
+    "label": "Machine learning",
+    "weight": 69,
+    "band": "High",
+    "support": 17,
+    "jd_ids": [
+     "li-4383739897",
+     "li-4481275295",
+     "li-4487471247",
+     "li-4489556214",
+     "li-4490869977",
+     "li-4491705669",
+     "li-4492383974",
+     "li-4492972213",
+     "li-4493089624",
+     "li-4493560864",
+     "li-4493824559",
+     "li-4493840295",
+     "li-4495315661",
+     "li-4495353994",
+     "li-4495572401",
+     "li-4495849000",
+     "li-4496023713"
+    ],
+    "required_count": 14,
+    "preferred_count": 2
+   },
+   {
+    "skill": "problem_solving",
+    "label": "Problem framing & analytical thinking",
+    "weight": 56,
+    "band": "Medium",
+    "support": 13,
+    "jd_ids": [
+     "li-4486348390",
+     "li-4489556214",
+     "li-4491705669",
+     "li-4492383974",
+     "li-4492972213",
+     "li-4493560864",
+     "li-4494249396",
+     "li-4494917042",
+     "li-4494937909",
+     "li-4495301416",
+     "li-4495353994",
+     "li-4495572401",
+     "li-4496023713"
+    ],
+    "required_count": 12,
+    "preferred_count": 0
+   },
+   {
+    "skill": "communication",
+    "label": "Stakeholder communication",
+    "weight": 54,
+    "band": "Medium",
+    "support": 13,
+    "jd_ids": [
+     "li-4481275295",
+     "li-4486348390",
+     "li-4489556214",
+     "li-4490869977",
+     "li-4492972213",
+     "li-4493560864",
+     "li-4493824559",
+     "li-4493840295",
+     "li-4494249396",
+     "li-4494937909",
+     "li-4495301416",
+     "li-4495572401",
+     "li-4495849000"
+    ],
+    "required_count": 11,
+    "preferred_count": 2
+   },
+   {
+    "skill": "genai",
+    "label": "LLMs & GenAI",
+    "weight": 45,
+    "band": "Medium",
+    "support": 14,
+    "jd_ids": [
+     "li-4481275295",
+     "li-4486348390",
+     "li-4489556214",
+     "li-4490869977",
+     "li-4491705669",
+     "li-4493560864",
+     "li-4493824559",
+     "li-4493840295",
+     "li-4494249396",
+     "li-4494917042",
+     "li-4494937909",
+     "li-4495301416",
+     "li-4495572401",
+     "li-4496023713"
+    ],
+    "required_count": 7,
+    "preferred_count": 4
+   },
+   {
+    "skill": "cloud",
+    "label": "Cloud (AWS/GCP/Azure)",
+    "weight": 43,
+    "band": "Medium",
+    "support": 16,
+    "jd_ids": [
+     "li-4383739897",
+     "li-4486348390",
+     "li-4489556214",
+     "li-4490869977",
+     "li-4491705669",
+     "li-4492972213",
+     "li-4493089624",
+     "li-4493560864",
+     "li-4493824559",
+     "li-4493840295",
+     "li-4494249396",
+     "li-4494937909",
+     "li-4495301416",
+     "li-4495315661",
+     "li-4495572401",
+     "li-4495849000"
+    ],
+    "required_count": 4,
+    "preferred_count": 9
+   },
+   {
+    "skill": "sql",
+    "label": "SQL",
+    "weight": 43,
+    "band": "Medium",
+    "support": 11,
+    "jd_ids": [
+     "li-4383739897",
+     "li-4486348390",
+     "li-4489556214",
+     "li-4491705669",
+     "li-4492972213",
+     "li-4493089624",
+     "li-4493824559",
+     "li-4493840295",
+     "li-4494917042",
+     "li-4495301416",
+     "li-4495315661"
+    ],
+    "required_count": 9,
+    "preferred_count": 0
+   },
+   {
+    "skill": "rest_api",
+    "label": "REST APIs & HTTP",
+    "weight": 42,
+    "band": "Medium",
+    "support": 12,
+    "jd_ids": [
+     "li-4481275295",
+     "li-4486348390",
+     "li-4489556214",
+     "li-4491705669",
+     "li-4493089624",
+     "li-4493824559",
+     "li-4493840295",
+     "li-4494249396",
+     "li-4494937909",
+     "li-4495572401",
+     "li-4495849000",
+     "li-4496023713"
+    ],
+    "required_count": 7,
+    "preferred_count": 4
+   },
+   {
+    "skill": "dl_frameworks",
+    "label": "PyTorch / TensorFlow",
+    "weight": 39,
+    "band": "Medium",
+    "support": 12,
+    "jd_ids": [
+     "li-4383739897",
+     "li-4486348390",
+     "li-4489556214",
+     "li-4491705669",
+     "li-4492972213",
+     "li-4493089624",
+     "li-4493560864",
+     "li-4493824559",
+     "li-4495315661",
+     "li-4495353994",
+     "li-4495849000",
+     "li-4496023713"
+    ],
+    "required_count": 6,
+    "preferred_count": 4
+   },
+   {
+    "skill": "git",
+    "label": "Git & version control",
+    "weight": 33,
+    "band": "Medium",
+    "support": 10,
+    "jd_ids": [
+     "li-4383739897",
+     "li-4481275295",
+     "li-4486348390",
+     "li-4489556214",
+     "li-4491705669",
+     "li-4492972213",
+     "li-4493089624",
+     "li-4493840295",
+     "li-4495301416",
+     "li-4495572401"
+    ],
+    "required_count": 5,
+    "preferred_count": 5
+   },
+   {
+    "skill": "dsa",
+    "label": "Data structures & algorithms",
+    "weight": 32,
+    "band": "Medium",
+    "support": 11,
+    "jd_ids": [
+     "li-4383739897",
+     "li-4487471247",
+     "li-4490869977",
+     "li-4491705669",
+     "li-4492383974",
+     "li-4493824559",
+     "li-4494937909",
+     "li-4495301416",
+     "li-4495315661",
+     "li-4495572401",
+     "li-4495849000"
+    ],
+    "required_count": 5,
+    "preferred_count": 1
+   },
+   {
+    "skill": "deep_learning",
+    "label": "Deep learning",
+    "weight": 31,
+    "band": "Medium",
+    "support": 9,
+    "jd_ids": [
+     "li-4486348390",
+     "li-4487471247",
+     "li-4490869977",
+     "li-4491705669",
+     "li-4493089624",
+     "li-4493824559",
+     "li-4495353994",
+     "li-4495849000",
+     "li-4496023713"
+    ],
+    "required_count": 5,
+    "preferred_count": 4
+   },
+   {
+    "skill": "databases",
+    "label": "Database design",
+    "weight": 28,
+    "band": "Low",
+    "support": 9,
+    "jd_ids": [
+     "li-4486348390",
+     "li-4489556214",
+     "li-4491705669",
+     "li-4493840295",
+     "li-4494937909",
+     "li-4495301416",
+     "li-4495315661",
+     "li-4495572401",
+     "li-4496023713"
+    ],
+    "required_count": 4,
+    "preferred_count": 3
+   },
+   {
+    "skill": "devops",
+    "label": "Docker, CI/CD & Linux",
+    "weight": 26,
+    "band": "Low",
+    "support": 9,
+    "jd_ids": [
+     "li-4383739897",
+     "li-4486348390",
+     "li-4489556214",
+     "li-4491705669",
+     "li-4493089624",
+     "li-4493824559",
+     "li-4493840295",
+     "li-4495315661",
+     "li-4496023713"
+    ],
+    "required_count": 3,
+    "preferred_count": 5
+   },
+   {
+    "skill": "pandas",
+    "label": "Pandas / NumPy",
+    "weight": 22,
+    "band": "Low",
+    "support": 6,
+    "jd_ids": [
+     "li-4486348390",
+     "li-4489556214",
+     "li-4491705669",
+     "li-4493824559",
+     "li-4495315661",
+     "li-4496023713"
+    ],
+    "required_count": 4,
+    "preferred_count": 1
+   },
+   {
+    "skill": "backend_languages",
+    "label": "Other backend languages",
+    "weight": 21,
+    "band": "Low",
+    "support": 8,
+    "jd_ids": [
+     "li-4486348390",
+     "li-4487471247",
+     "li-4493560864",
+     "li-4493824559",
+     "li-4494249396",
+     "li-4495315661",
+     "li-4495572401",
+     "li-4495849000"
+    ],
+    "required_count": 2,
+    "preferred_count": 4
+   },
+   {
+    "skill": "scikit_learn",
+    "label": "scikit-learn",
+    "weight": 21,
+    "band": "Low",
+    "support": 8,
+    "jd_ids": [
+     "li-4489556214",
+     "li-4491705669",
+     "li-4492972213",
+     "li-4493089624",
+     "li-4493824559",
+     "li-4495315661",
+     "li-4495849000",
+     "li-4496023713"
+    ],
+    "required_count": 2,
+    "preferred_count": 3
+   },
+   {
+    "skill": "mlops",
+    "label": "MLOps & deployment",
+    "weight": 20,
+    "band": "Low",
+    "support": 8,
+    "jd_ids": [
+     "li-4383739897",
+     "li-4491705669",
+     "li-4492972213",
+     "li-4493089624",
+     "li-4493824559",
+     "li-4493840295",
+     "li-4495315661",
+     "li-4496023713"
+    ],
+    "required_count": 2,
+    "preferred_count": 3
+   },
+   {
+    "skill": "statistics",
+    "label": "Statistics",
+    "weight": 20,
+    "band": "Low",
+    "support": 6,
+    "jd_ids": [
+     "li-4383739897",
+     "li-4487471247",
+     "li-4490869977",
+     "li-4491705669",
+     "li-4492972213",
+     "li-4495849000"
+    ],
+    "required_count": 4,
+    "preferred_count": 0
+   },
+   {
+    "skill": "agile",
+    "label": "Agile ways of working",
+    "weight": 19,
+    "band": "Low",
+    "support": 5,
+    "jd_ids": [
+     "li-4489556214",
+     "li-4491705669",
+     "li-4493840295",
+     "li-4495301416",
+     "li-4495849000"
+    ],
+    "required_count": 3,
+    "preferred_count": 2
+   },
+   {
+    "skill": "nlp",
+    "label": "NLP",
+    "weight": 18,
+    "band": "Low",
+    "support": 6,
+    "jd_ids": [
+     "li-4489556214",
+     "li-4490869977",
+     "li-4491705669",
+     "li-4495315661",
+     "li-4495572401",
+     "li-4495849000"
+    ],
+    "required_count": 2,
+    "preferred_count": 3
+   },
+   {
+    "skill": "etl",
+    "label": "ETL & data pipelines",
+    "weight": 17,
+    "band": "Low",
+    "support": 7,
+    "jd_ids": [
+     "li-4489556214",
+     "li-4493089624",
+     "li-4493824559",
+     "li-4494917042",
+     "li-4495315661",
+     "li-4495353994",
+     "li-4495849000"
+    ],
+    "required_count": 2,
+    "preferred_count": 0
+   },
+   {
+    "skill": "testing",
+    "label": "Software testing",
+    "weight": 14,
+    "band": "Low",
+    "support": 5,
+    "jd_ids": [
+     "li-4383739897",
+     "li-4493089624",
+     "li-4494249396",
+     "li-4494937909",
+     "li-4495572401"
+    ],
+    "required_count": 2,
+    "preferred_count": 0
+   },
+   {
+    "skill": "math",
+    "label": "Mathematics",
+    "weight": 11,
+    "band": "Low",
+    "support": 3,
+    "jd_ids": [
+     "li-4491705669",
+     "li-4494249396",
+     "li-4495849000"
+    ],
+    "required_count": 2,
+    "preferred_count": 0
+   },
+   {
+    "skill": "business_understanding",
+    "label": "Business logic & domain understanding",
+    "weight": 10,
+    "band": "Low",
+    "support": 5,
+    "jd_ids": [
+     "li-4383739897",
+     "li-4481275295",
+     "li-4489556214",
+     "li-4493560864",
+     "li-4493824559"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "big_data",
+    "label": "Big data (Spark/Hadoop)",
+    "weight": 8,
+    "band": "Low",
+    "support": 4,
+    "jd_ids": [
+     "li-4492972213",
+     "li-4495315661",
+     "li-4495849000",
+     "li-4496023713"
+    ],
+    "required_count": 0,
+    "preferred_count": 3
+   },
+   {
+    "skill": "data_visualization",
+    "label": "Dashboards & visualisation",
+    "weight": 8,
+    "band": "Low",
+    "support": 4,
+    "jd_ids": [
+     "li-4481275295",
+     "li-4490869977",
+     "li-4491705669",
+     "li-4493840295"
+    ],
+    "required_count": 0,
+    "preferred_count": 3
+   },
+   {
+    "skill": "oop",
+    "label": "OOP & design",
+    "weight": 8,
+    "band": "Low",
+    "support": 3,
+    "jd_ids": [
+     "li-4491705669",
+     "li-4493560864",
+     "li-4495301416"
+    ],
+    "required_count": 1,
+    "preferred_count": 1
+   },
+   {
+    "skill": "data_cleaning",
+    "label": "Data cleaning & validation",
+    "weight": 7,
+    "band": "Low",
+    "support": 5,
+    "jd_ids": [
+     "li-4481275295",
+     "li-4491705669",
+     "li-4492972213",
+     "li-4494917042",
+     "li-4495353994"
+    ],
+    "required_count": 0,
+    "preferred_count": 1
+   },
+   {
+    "skill": "java",
+    "label": "Java",
+    "weight": 5,
+    "band": "Low",
+    "support": 2,
+    "jd_ids": [
+     "li-4495301416",
+     "li-4495849000"
+    ],
+    "required_count": 0,
+    "preferred_count": 2
+   },
+   {
+    "skill": "react",
+    "label": "React",
+    "weight": 5,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4494249396"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "javascript",
+    "label": "JavaScript",
+    "weight": 2,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4495301416"
+    ],
+    "required_count": 0,
+    "preferred_count": 1
+   },
+   {
+    "skill": "r_lang",
+    "label": "R",
+    "weight": 1,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4495315661"
+    ],
+    "required_count": 0,
+    "preferred_count": 0
+   }
+  ]
+ },
+ {
+  "id": "cdef2865-bf94-4fd5-a0e3-df13b4fabf96",
+  "role": "frontend_fullstack",
+  "built_at": "2026-11-29T12:09:06.953Z",
+  "jd_ids": [
+   "li-4479160192",
+   "li-4484061279",
+   "li-4485897846",
+   "li-4486837789",
+   "li-4490259667",
+   "li-4490422480",
+   "li-4490822474",
+   "li-4491489173",
+   "li-4491697786",
+   "li-4491862392",
+   "li-4492528835",
+   "li-4493714844",
+   "li-4494130057",
+   "li-4494992785",
+   "li-4495015580",
+   "li-4495030018",
+   "li-4495073707",
+   "li-4495372442",
+   "li-4495588959",
+   "li-4495885694"
+  ],
+  "jd_count": 20,
+  "date_range": {
+   "from": "2026-11-03",
+   "to": "2026-11-28"
+  },
+  "methods": {
+   "rules": 20
+  },
+  "weights": [
+   {
+    "skill": "react",
+    "label": "React",
+    "weight": 89,
+    "band": "High",
+    "support": 19,
+    "jd_ids": [
+     "li-4479160192",
+     "li-4484061279",
+     "li-4485897846",
+     "li-4486837789",
+     "li-4490259667",
+     "li-4490422480",
+     "li-4490822474",
+     "li-4491489173",
+     "li-4491697786",
+     "li-4491862392",
+     "li-4492528835",
+     "li-4493714844",
+     "li-4494130057",
+     "li-4494992785",
+     "li-4495015580",
+     "li-4495030018",
+     "li-4495073707",
+     "li-4495372442",
+     "li-4495885694"
+    ],
+    "required_count": 17,
+    "preferred_count": 1
+   },
+   {
+    "skill": "rest_api",
+    "label": "REST APIs & HTTP",
+    "weight": 62,
+    "band": "High",
+    "support": 17,
+    "jd_ids": [
+     "li-4484061279",
+     "li-4485897846",
+     "li-4486837789",
+     "li-4490259667",
+     "li-4490422480",
+     "li-4490822474",
+     "li-4491489173",
+     "li-4491697786",
+     "li-4492528835",
+     "li-4493714844",
+     "li-4494130057",
+     "li-4494992785",
+     "li-4495015580",
+     "li-4495030018",
+     "li-4495073707",
+     "li-4495372442",
+     "li-4495885694"
+    ],
+    "required_count": 10,
+    "preferred_count": 2
+   },
+   {
+    "skill": "cloud",
+    "label": "Cloud (AWS/GCP/Azure)",
+    "weight": 56,
+    "band": "Medium",
+    "support": 14,
+    "jd_ids": [
+     "li-4479160192",
+     "li-4484061279",
+     "li-4490259667",
+     "li-4490422480",
+     "li-4491697786",
+     "li-4491862392",
+     "li-4492528835",
+     "li-4493714844",
+     "li-4494130057",
+     "li-4495015580",
+     "li-4495030018",
+     "li-4495073707",
+     "li-4495372442",
+     "li-4495885694"
+    ],
+    "required_count": 8,
+    "preferred_count": 6
+   },
+   {
+    "skill": "databases",
+    "label": "Database design",
+    "weight": 53,
+    "band": "Medium",
+    "support": 13,
+    "jd_ids": [
+     "li-4479160192",
+     "li-4490259667",
+     "li-4491489173",
+     "li-4491697786",
+     "li-4491862392",
+     "li-4492528835",
+     "li-4493714844",
+     "li-4494130057",
+     "li-4494992785",
+     "li-4495030018",
+     "li-4495073707",
+     "li-4495372442",
+     "li-4495885694"
+    ],
+    "required_count": 9,
+    "preferred_count": 1
+   },
+   {
+    "skill": "sql",
+    "label": "SQL",
+    "weight": 53,
+    "band": "Medium",
+    "support": 13,
+    "jd_ids": [
+     "li-4490259667",
+     "li-4490422480",
+     "li-4491489173",
+     "li-4491697786",
+     "li-4491862392",
+     "li-4492528835",
+     "li-4493714844",
+     "li-4494130057",
+     "li-4494992785",
+     "li-4495015580",
+     "li-4495030018",
+     "li-4495372442",
+     "li-4495885694"
+    ],
+    "required_count": 9,
+    "preferred_count": 1
+   },
+   {
+    "skill": "html_css",
+    "label": "HTML & CSS",
+    "weight": 51,
+    "band": "Medium",
+    "support": 11,
+    "jd_ids": [
+     "li-4484061279",
+     "li-4485897846",
+     "li-4486837789",
+     "li-4490259667",
+     "li-4491489173",
+     "li-4491697786",
+     "li-4493714844",
+     "li-4494130057",
+     "li-4495015580",
+     "li-4495030018",
+     "li-4495073707"
+    ],
+    "required_count": 10,
+    "preferred_count": 1
+   },
+   {
+    "skill": "javascript",
+    "label": "JavaScript",
+    "weight": 47,
+    "band": "Medium",
+    "support": 10,
+    "jd_ids": [
+     "li-4479160192",
+     "li-4485897846",
+     "li-4486837789",
+     "li-4490259667",
+     "li-4491697786",
+     "li-4491862392",
+     "li-4494130057",
+     "li-4494992785",
+     "li-4495015580",
+     "li-4495073707"
+    ],
+    "required_count": 9,
+    "preferred_count": 1
+   },
+   {
+    "skill": "devops",
+    "label": "Docker, CI/CD & Linux",
+    "weight": 46,
+    "band": "Medium",
+    "support": 14,
+    "jd_ids": [
+     "li-4479160192",
+     "li-4484061279",
+     "li-4485897846",
+     "li-4490422480",
+     "li-4491489173",
+     "li-4491697786",
+     "li-4491862392",
+     "li-4492528835",
+     "li-4494130057",
+     "li-4494992785",
+     "li-4495030018",
+     "li-4495073707",
+     "li-4495588959",
+     "li-4495885694"
+    ],
+    "required_count": 5,
+    "preferred_count": 7
+   },
+   {
+    "skill": "communication",
+    "label": "Stakeholder communication",
+    "weight": 44,
+    "band": "Medium",
+    "support": 12,
+    "jd_ids": [
+     "li-4485897846",
+     "li-4486837789",
+     "li-4490259667",
+     "li-4490422480",
+     "li-4491862392",
+     "li-4492528835",
+     "li-4493714844",
+     "li-4494992785",
+     "li-4495015580",
+     "li-4495030018",
+     "li-4495372442",
+     "li-4495885694"
+    ],
+    "required_count": 7,
+    "preferred_count": 2
+   },
+   {
+    "skill": "git",
+    "label": "Git & version control",
+    "weight": 43,
+    "band": "Medium",
+    "support": 12,
+    "jd_ids": [
+     "li-4484061279",
+     "li-4485897846",
+     "li-4486837789",
+     "li-4490259667",
+     "li-4491489173",
+     "li-4491697786",
+     "li-4491862392",
+     "li-4492528835",
+     "li-4493714844",
+     "li-4494130057",
+     "li-4495015580",
+     "li-4495372442"
+    ],
+    "required_count": 6,
+    "preferred_count": 5
+   },
+   {
+    "skill": "frontend_frameworks",
+    "label": "Other frontend frameworks",
+    "weight": 43,
+    "band": "Medium",
+    "support": 9,
+    "jd_ids": [
+     "li-4479160192",
+     "li-4486837789",
+     "li-4490259667",
+     "li-4490422480",
+     "li-4491697786",
+     "li-4494130057",
+     "li-4495030018",
+     "li-4495372442",
+     "li-4495885694"
+    ],
+    "required_count": 8,
+    "preferred_count": 1
+   },
+   {
+    "skill": "problem_solving",
+    "label": "Problem framing & analytical thinking",
+    "weight": 43,
+    "band": "Medium",
+    "support": 9,
+    "jd_ids": [
+     "li-4485897846",
+     "li-4490259667",
+     "li-4491697786",
+     "li-4494130057",
+     "li-4494992785",
+     "li-4495015580",
+     "li-4495030018",
+     "li-4495372442",
+     "li-4495588959"
+    ],
+    "required_count": 8,
+    "preferred_count": 1
+   },
+   {
+    "skill": "testing",
+    "label": "Software testing",
+    "weight": 42,
+    "band": "Medium",
+    "support": 10,
+    "jd_ids": [
+     "li-4484061279",
+     "li-4485897846",
+     "li-4486837789",
+     "li-4490259667",
+     "li-4490822474",
+     "li-4491697786",
+     "li-4492528835",
+     "li-4494130057",
+     "li-4495015580",
+     "li-4495073707"
+    ],
+    "required_count": 8,
+    "preferred_count": 0
+   },
+   {
+    "skill": "python",
+    "label": "Python",
+    "weight": 40,
+    "band": "Medium",
+    "support": 9,
+    "jd_ids": [
+     "li-4490422480",
+     "li-4491489173",
+     "li-4491697786",
+     "li-4491862392",
+     "li-4492528835",
+     "li-4494130057",
+     "li-4495015580",
+     "li-4495030018",
+     "li-4495372442"
+    ],
+    "required_count": 7,
+    "preferred_count": 2
+   },
+   {
+    "skill": "backend_languages",
+    "label": "Other backend languages",
+    "weight": 39,
+    "band": "Medium",
+    "support": 9,
+    "jd_ids": [
+     "li-4490259667",
+     "li-4491489173",
+     "li-4491862392",
+     "li-4492528835",
+     "li-4494130057",
+     "li-4494992785",
+     "li-4495030018",
+     "li-4495372442",
+     "li-4495885694"
+    ],
+    "required_count": 7,
+    "preferred_count": 0
+   },
+   {
+    "skill": "typescript",
+    "label": "TypeScript",
+    "weight": 30,
+    "band": "Medium",
+    "support": 6,
+    "jd_ids": [
+     "li-4479160192",
+     "li-4484061279",
+     "li-4490259667",
+     "li-4491489173",
+     "li-4491862392",
+     "li-4493714844"
+    ],
+    "required_count": 6,
+    "preferred_count": 0
+   },
+   {
+    "skill": "nodejs",
+    "label": "Node.js",
+    "weight": 25,
+    "band": "Low",
+    "support": 5,
+    "jd_ids": [
+     "li-4491489173",
+     "li-4492528835",
+     "li-4493714844",
+     "li-4494130057",
+     "li-4495372442"
+    ],
+    "required_count": 5,
+    "preferred_count": 0
+   },
+   {
+    "skill": "genai",
+    "label": "LLMs & GenAI",
+    "weight": 24,
+    "band": "Low",
+    "support": 6,
+    "jd_ids": [
+     "li-4490259667",
+     "li-4490422480",
+     "li-4491697786",
+     "li-4492528835",
+     "li-4493714844",
+     "li-4495030018"
+    ],
+    "required_count": 4,
+    "preferred_count": 1
+   },
+   {
+    "skill": "java",
+    "label": "Java",
+    "weight": 15,
+    "band": "Low",
+    "support": 4,
+    "jd_ids": [
+     "li-4490422480",
+     "li-4491697786",
+     "li-4495015580",
+     "li-4495073707"
+    ],
+    "required_count": 2,
+    "preferred_count": 2
+   },
+   {
+    "skill": "spring",
+    "label": "Spring Boot",
+    "weight": 15,
+    "band": "Low",
+    "support": 3,
+    "jd_ids": [
+     "li-4484061279",
+     "li-4491697786",
+     "li-4495073707"
+    ],
+    "required_count": 3,
+    "preferred_count": 0
+   },
+   {
+    "skill": "agile",
+    "label": "Agile ways of working",
+    "weight": 13,
+    "band": "Low",
+    "support": 5,
+    "jd_ids": [
+     "li-4479160192",
+     "li-4495015580",
+     "li-4495073707",
+     "li-4495588959",
+     "li-4495885694"
+    ],
+    "required_count": 1,
+    "preferred_count": 1
+   },
+   {
+    "skill": "oop",
+    "label": "OOP & design",
+    "weight": 7,
+    "band": "Low",
+    "support": 4,
+    "jd_ids": [
+     "li-4490822474",
+     "li-4495372442",
+     "li-4495588959",
+     "li-4495885694"
+    ],
+    "required_count": 0,
+    "preferred_count": 1
+   },
+   {
+    "skill": "data_visualization",
+    "label": "Dashboards & visualisation",
+    "weight": 7,
+    "band": "Low",
+    "support": 2,
+    "jd_ids": [
+     "li-4490422480",
+     "li-4495372442"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "dsa",
+    "label": "Data structures & algorithms",
+    "weight": 7,
+    "band": "Low",
+    "support": 2,
+    "jd_ids": [
+     "li-4490422480",
+     "li-4495588959"
+    ],
+    "required_count": 1,
+    "preferred_count": 1
+   },
+   {
+    "skill": "machine_learning",
+    "label": "Machine learning",
+    "weight": 5,
+    "band": "Low",
+    "support": 2,
+    "jd_ids": [
+     "li-4491862392",
+     "li-4492528835"
+    ],
+    "required_count": 0,
+    "preferred_count": 2
+   },
+   {
+    "skill": "big_data",
+    "label": "Big data (Spark/Hadoop)",
+    "weight": 5,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4495030018"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "business_understanding",
+    "label": "Business logic & domain understanding",
+    "weight": 5,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4491697786"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "deep_learning",
+    "label": "Deep learning",
+    "weight": 5,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4495030018"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "dl_frameworks",
+    "label": "PyTorch / TensorFlow",
+    "weight": 5,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4495030018"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "r_lang",
+    "label": "R",
+    "weight": 5,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4494130057"
+    ],
+    "required_count": 1,
+    "preferred_count": 0
+   },
+   {
+    "skill": "data_cleaning",
+    "label": "Data cleaning & validation",
+    "weight": 2,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4494992785"
+    ],
+    "required_count": 0,
+    "preferred_count": 0
+   },
+   {
+    "skill": "etl",
+    "label": "ETL & data pipelines",
+    "weight": 2,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4491862392"
+    ],
+    "required_count": 0,
+    "preferred_count": 1
+   },
+   {
+    "skill": "excel",
+    "label": "Excel / Spreadsheets",
+    "weight": 2,
+    "band": "Low",
+    "support": 1,
+    "jd_ids": [
+     "li-4495588959"
+    ],
+    "required_count": 0,
+    "preferred_count": 0
+   }
+  ]
+ }
+]
