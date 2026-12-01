@@ -1,7 +1,7 @@
 export type Level = 0 | 1 | 2 | 3;
 export type Outcome = "claimed" | "passed" | "failed" | "verified";
 export type Confidence = "high" | "medium" | "low";
-export type SourceKind = "claim" | "quiz" | "sql" | "writing" | "audit" | "viva" | "project";
+export type SourceKind = "claim" | "quiz" | "sql" | "writing" | "audit" | "viva" | "project" | "code";
 
 /** One append-only evidence ledger row. */
 export interface EvidenceRow {
@@ -17,6 +17,8 @@ export interface EvidenceRow {
   reason: string;
   confidence: Confidence;
   assessed_at: string;
+  /** assessment id/version, suite, dataset, grading, executor, attempt (migration 0004) */
+  provenance?: Record<string, unknown> | null;
 }
 
 export type Band = "High" | "Medium" | "Low";

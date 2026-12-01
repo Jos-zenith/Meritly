@@ -15,7 +15,7 @@ export function DefendButton({ submissionId, readOnly, primary }: { submissionId
         if (!r.ok) { setBusy(false); return setErr(r.error); }
         router.push(`/viva/${submissionId}?v=${r.vivaId}`);
       }}>{busy ? "Preparing…" : "Defend this work"}</Button>
-      {err && <span className="mt-1 text-sm text-orange-ink">{err}</span>}
+      {err && <span role="alert" className="mt-1 text-sm text-orange-ink">{err}</span>}
     </span>
   );
 }

@@ -6,7 +6,8 @@ import { z } from "zod/v4";
 import { handler, ok } from "@/lib/api";
 import { extractJD } from "@/lib/market/extract";
 import { latestSnapshot, taxonomy, skillLabel } from "@/lib/services/market";
-import { allStates } from "@/lib/engine/evidence";
+import { evaluateCompetency } from "@/lib/evidence/evaluate";
+import { legacyState } from "@/lib/evidence/service";
 import { claimedCompetencies } from "@/lib/engine/graph";
 import { ROLES } from "@/lib/market/types";
 import { fromManual } from "@/lib/market/adapters/manual";
@@ -32,7 +33,11 @@ export const POST = handler(z.object({ text: z.string().min(80, "Paste the full 
     return s?.competencies?.length ? s.competencies.map((c) => c.id) : [skill];
   };
   const allComps = [...new Set(reqs.flatMap((r) => skillComps(r.skill)))];
-  const states = allStates(ledger, allComps, new Date(), claimed);
+  // Same evidence engine as the gap map and passport (one derivation of competency state).
+  const [events, subs] = viewer.userId ? await Promise.all([repo.listEvidenceEvents(viewer.userId), repo.listSubmissions(viewer.userId)]) : [[], []];
+  const taskOf = new Map(subs.map((x) => [x.id, x.task_id]));
+  const ctx = { now: new Date(), submissionAssessment: (id: string | null) => (id ? taskOf.get(id) ?? null : null) };
+  const states = new Map(allComps.map((c) => [c, legacyState(evaluateCompetency(c, ledger, events, ctx), ledger, claimed)]));
 
   const requirements = reqs.map((r) => {
     const comps = skillComps(r.skill).map((c) => ({ id: c, label: skillLabel(c), level: states.get(c)!.level, state: states.get(c)!.state, ai_verified: states.get(c)!.ai_verified, claimed: states.get(c)!.claimed }));

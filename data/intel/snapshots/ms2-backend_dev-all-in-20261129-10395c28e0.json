@@ -1,0 +1,6754 @@
+{
+ "id": "ms2-backend_dev-all-in-20261129-10395c28e0",
+ "schema": "meritly.market_snapshot/2",
+ "as_of": "2026-11-29T23:59:59Z",
+ "scope": {
+  "family": "backend_dev",
+  "segment": "all",
+  "segment_label": "all experience levels",
+  "geography": "India"
+ },
+ "window": {
+  "from": "2026-11-03",
+  "to": "2026-11-28"
+ },
+ "inputs": {
+  "batches": [
+   "linkedin_legacy:linkedin-2026-11-29-r1",
+   "linkedin_legacy:linkedin-2026-11-29-r2"
+  ],
+  "sources": {
+   "linkedin_legacy": 83
+  },
+  "licences": {
+   "unlicensed_scrape_legacy": 83
+  },
+  "text_completeness": {
+   "full": 83
+  },
+  "digest": "93ccc736a168430dbd48c3759480bfa8ffd75c36d169a6afab33421bef8d159c",
+  "posting_ids": [
+   "li-4220088070",
+   "li-4291063782",
+   "li-4311108198",
+   "li-4379405201",
+   "li-4411192816",
+   "li-4416247487",
+   "li-4424679245",
+   "li-4434634946",
+   "li-4434639696",
+   "li-4436986802",
+   "li-4440563800",
+   "li-4441295095",
+   "li-4446993670",
+   "li-4454663077",
+   "li-4459237047",
+   "li-4464195721",
+   "li-4469128466",
+   "li-4473553315",
+   "li-4473667402",
+   "li-4474851008",
+   "li-4475871063",
+   "li-4478477143",
+   "li-4478777568",
+   "li-4479160192",
+   "li-4481657178",
+   "li-4482858588",
+   "li-4483878898",
+   "li-4484061279",
+   "li-4485585480",
+   "li-4485805396",
+   "li-4486003796",
+   "li-4486576745",
+   "li-4486979636",
+   "li-4487227756",
+   "li-4487346252",
+   "li-4487481369",
+   "li-4488539374",
+   "li-4488574644",
+   "li-4488597191",
+   "li-4488935360",
+   "li-4489094735",
+   "li-4489202769",
+   "li-4489342033",
+   "li-4489453531",
+   "li-4489929784",
+   "li-4490257895",
+   "li-4490259667",
+   "li-4490411257",
+   "li-4490418609",
+   "li-4490422480",
+   "li-4490477190",
+   "li-4490589859",
+   "li-4490592301",
+   "li-4491352989",
+   "li-4491364869",
+   "li-4491647515",
+   "li-4491697786",
+   "li-4491932342",
+   "li-4492031014",
+   "li-4492528835",
+   "li-4492656640",
+   "li-4492738169",
+   "li-4493414236",
+   "li-4493434061",
+   "li-4493537404",
+   "li-4494105792",
+   "li-4494130057",
+   "li-4494311454",
+   "li-4494364945",
+   "li-4494622084",
+   "li-4494627599",
+   "li-4494707899",
+   "li-4495015580",
+   "li-4495073707",
+   "li-4495301416",
+   "li-4495357712",
+   "li-4495360362",
+   "li-4495364418",
+   "li-4495372442",
+   "li-4495381150",
+   "li-4495572401",
+   "li-4495804671",
+   "li-4495849000"
+  ]
+ },
+ "versions": {
+  "pipeline": "intel-pipeline@1.0.0",
+  "validator": "validate@1.1.0",
+  "dedupe": "dedupe@1.0.0",
+  "classifier": "family-classifier@1.0.0",
+  "experience": "experience@1.0.0",
+  "extractor": "skill-rules@2.0.0",
+  "mapping": "alias-map@1.0.0",
+  "demand": "demand-model@1.0.0",
+  "nco_extractor": "nco2015-concordance@1.0.0",
+  "competency_model": "2026.11.30-1"
+ },
+ "thresholds": {
+  "MIN_N": 20,
+  "MIN_N_CITY": 20,
+  "MIN_SUPPORT_FOR_CONFIDENT": 10,
+  "N_LOW": 50,
+  "N_MEDIUM": 100,
+  "MIN_COOC_BASE": 10,
+  "MIN_COOC_PAIR": 5
+ },
+ "n": 83,
+ "employers": 78,
+ "displayable": true,
+ "excluded": {
+  "duplicate": 11,
+  "family_low_confidence": 2
+ },
+ "experience_mix": {
+  "unknown": 12,
+  "2_5": 32,
+  "0_2": 14,
+  "senior": 21,
+  "fresher": 3,
+  "internship": 1
+ },
+ "competencies": [
+  {
+   "id": "rest_api",
+   "label": "REST APIs & HTTP",
+   "postings": 65,
+   "share": 0.783,
+   "ci95": [
+    0.683,
+    0.858
+   ],
+   "required": 53,
+   "preferred": 5,
+   "mentioned": 7,
+   "employers": 62,
+   "entry": {
+    "postings": 15,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 3.8,
+    "rest_share": 0.205,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 10
+   },
+   "extraction": {
+    "high": 56,
+    "medium": 9,
+    "context_validated": 7,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4220088070",
+     "class": "required",
+     "excerpt": "Experience building and operating microservices in production."
+    },
+    {
+     "posting_id": "li-4311108198",
+     "class": "mentioned",
+     "excerpt": "Designing, building and maintaining low-latency APIs."
+    },
+    {
+     "posting_id": "li-4411192816",
+     "class": "required",
+     "excerpt": "REST, JSON, JSON-RPC, SOAP/XML"
+    },
+    {
+     "posting_id": "li-4416247487",
+     "class": "required",
+     "excerpt": "Hands-on experience with REST APIs and microservice design patterns."
+    },
+    {
+     "posting_id": "li-4424679245",
+     "class": "required",
+     "excerpt": "Strong understanding of microservices architecture, with the ability able to design high-level service boundaries, ensure effective inter-service communication and manage data cons…"
+    }
+   ],
+   "posting_ids": [
+    "li-4220088070",
+    "li-4311108198",
+    "li-4411192816",
+    "li-4416247487",
+    "li-4424679245",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4436986802",
+    "li-4441295095",
+    "li-4446993670",
+    "li-4459237047",
+    "li-4469128466",
+    "li-4473553315",
+    "li-4474851008",
+    "li-4475871063",
+    "li-4478477143",
+    "li-4478777568",
+    "li-4481657178",
+    "li-4482858588",
+    "li-4483878898",
+    "li-4484061279",
+    "li-4485805396",
+    "li-4486003796",
+    "li-4486979636",
+    "li-4487227756",
+    "li-4487346252",
+    "li-4487481369",
+    "li-4488539374",
+    "li-4488597191",
+    "li-4488935360",
+    "li-4489094735",
+    "li-4489342033",
+    "li-4489453531",
+    "li-4489929784",
+    "li-4490257895",
+    "li-4490259667",
+    "li-4490411257",
+    "li-4490418609",
+    "li-4490422480",
+    "li-4490589859",
+    "li-4490592301",
+    "li-4491364869",
+    "li-4491647515",
+    "li-4491697786",
+    "li-4491932342",
+    "li-4492528835",
+    "li-4492656640",
+    "li-4492738169",
+    "li-4493414236",
+    "li-4493434061",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494130057",
+    "li-4494311454",
+    "li-4494364945",
+    "li-4494622084",
+    "li-4494707899",
+    "li-4495015580",
+    "li-4495073707",
+    "li-4495360362",
+    "li-4495372442",
+    "li-4495381150",
+    "li-4495572401",
+    "li-4495804671",
+    "li-4495849000"
+   ]
+  },
+  {
+   "id": "sql",
+   "label": "SQL querying",
+   "postings": 54,
+   "share": 0.651,
+   "ci95": [
+    0.543,
+    0.744
+   ],
+   "required": 45,
+   "preferred": 3,
+   "mentioned": 6,
+   "employers": 53,
+   "entry": {
+    "postings": 11,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 1.1,
+    "rest_share": 0.579,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 11.5
+   },
+   "extraction": {
+    "high": 49,
+    "medium": 5,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4220088070",
+     "class": "mentioned",
+     "excerpt": "Work with relational data stores, especially PostgreSQL, and contribute to data modelling."
+    },
+    {
+     "posting_id": "li-4291063782",
+     "class": "required",
+     "excerpt": "Mandatory Skills: Node JS SQL/NoSQL"
+    },
+    {
+     "posting_id": "li-4311108198",
+     "class": "required",
+     "excerpt": "Knowledge of distributed systems, experience in enterprise software and SQL."
+    },
+    {
+     "posting_id": "li-4379405201",
+     "class": "preferred",
+     "excerpt": "Basic experience with databases or storage systems such as SQLite or NoSQL."
+    },
+    {
+     "posting_id": "li-4411192816",
+     "class": "required",
+     "excerpt": "PL/SQL"
+    }
+   ],
+   "posting_ids": [
+    "li-4220088070",
+    "li-4291063782",
+    "li-4311108198",
+    "li-4379405201",
+    "li-4411192816",
+    "li-4424679245",
+    "li-4436986802",
+    "li-4440563800",
+    "li-4446993670",
+    "li-4454663077",
+    "li-4459237047",
+    "li-4464195721",
+    "li-4469128466",
+    "li-4473553315",
+    "li-4474851008",
+    "li-4475871063",
+    "li-4478477143",
+    "li-4481657178",
+    "li-4485585480",
+    "li-4485805396",
+    "li-4486003796",
+    "li-4486576745",
+    "li-4486979636",
+    "li-4487227756",
+    "li-4487481369",
+    "li-4488574644",
+    "li-4488597191",
+    "li-4488935360",
+    "li-4489094735",
+    "li-4489342033",
+    "li-4489453531",
+    "li-4490259667",
+    "li-4490418609",
+    "li-4490422480",
+    "li-4490589859",
+    "li-4490592301",
+    "li-4491364869",
+    "li-4491697786",
+    "li-4491932342",
+    "li-4492031014",
+    "li-4492528835",
+    "li-4492738169",
+    "li-4493414236",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494130057",
+    "li-4494364945",
+    "li-4494622084",
+    "li-4494707899",
+    "li-4495015580",
+    "li-4495301416",
+    "li-4495372442",
+    "li-4495381150",
+    "li-4495804671"
+   ]
+  },
+  {
+   "id": "cloud",
+   "label": "Cloud (AWS/GCP/Azure)",
+   "postings": 53,
+   "share": 0.639,
+   "ci95": [
+    0.531,
+    0.734
+   ],
+   "required": 36,
+   "preferred": 14,
+   "mentioned": 3,
+   "employers": 51,
+   "entry": {
+    "postings": 15,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 1.7,
+    "rest_share": 0.369,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 10
+   },
+   "extraction": {
+    "high": 43,
+    "medium": 10,
+    "context_validated": 25,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4220088070",
+     "class": "mentioned",
+     "excerpt": "Use and improve deployment pipelines and operational tooling (Docker, Kubernetes, CI/CD, AWS services)."
+    },
+    {
+     "posting_id": "li-4311108198",
+     "class": "required",
+     "excerpt": "Experience in cloud technologies"
+    },
+    {
+     "posting_id": "li-4416247487",
+     "class": "preferred",
+     "excerpt": "Familiarity with AWS services (EC2, S3, RDS, Lambda, etc.)."
+    },
+    {
+     "posting_id": "li-4424679245",
+     "class": "required",
+     "excerpt": "Experience implementing security and cloud-native patterns using Spring Security and Spring Cloud (e.g. authentication/ authorization, configuration and resiliency)"
+    },
+    {
+     "posting_id": "li-4434634946",
+     "class": "required",
+     "excerpt": "Experience building and operating cloud-native services on Microsoft Azure."
+    }
+   ],
+   "posting_ids": [
+    "li-4220088070",
+    "li-4311108198",
+    "li-4416247487",
+    "li-4424679245",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4436986802",
+    "li-4441295095",
+    "li-4454663077",
+    "li-4459237047",
+    "li-4469128466",
+    "li-4473553315",
+    "li-4473667402",
+    "li-4474851008",
+    "li-4478477143",
+    "li-4479160192",
+    "li-4481657178",
+    "li-4484061279",
+    "li-4485585480",
+    "li-4486003796",
+    "li-4486979636",
+    "li-4487227756",
+    "li-4487346252",
+    "li-4487481369",
+    "li-4488539374",
+    "li-4488597191",
+    "li-4488935360",
+    "li-4489342033",
+    "li-4489453531",
+    "li-4490257895",
+    "li-4490259667",
+    "li-4490411257",
+    "li-4490418609",
+    "li-4490422480",
+    "li-4490589859",
+    "li-4491364869",
+    "li-4491697786",
+    "li-4492528835",
+    "li-4492656640",
+    "li-4492738169",
+    "li-4493414236",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494130057",
+    "li-4494364945",
+    "li-4494707899",
+    "li-4495015580",
+    "li-4495073707",
+    "li-4495364418",
+    "li-4495372442",
+    "li-4495572401",
+    "li-4495804671",
+    "li-4495849000"
+   ]
+  },
+  {
+   "id": "devops",
+   "label": "Docker, CI/CD & Linux",
+   "postings": 51,
+   "share": 0.614,
+   "ci95": [
+    0.507,
+    0.712
+   ],
+   "required": 35,
+   "preferred": 9,
+   "mentioned": 7,
+   "employers": 48,
+   "entry": {
+    "postings": 12,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 2.6,
+    "rest_share": 0.236,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 11
+   },
+   "extraction": {
+    "high": 44,
+    "medium": 7,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4220088070",
+     "class": "mentioned",
+     "excerpt": "DevOps, Cloud & Tooling"
+    },
+    {
+     "posting_id": "li-4291063782",
+     "class": "required",
+     "excerpt": "…Computer Science, Continuous Integration/Continuous Delivery (CI/CD), Debugging, Emotional Regulation, Empathy, Engineering Software, Enterprise Application Integration {+ 25 more}"
+    },
+    {
+     "posting_id": "li-4379405201",
+     "class": "preferred",
+     "excerpt": "Exposure to Windows and/or Linux development environments."
+    },
+    {
+     "posting_id": "li-4411192816",
+     "class": "required",
+     "excerpt": "Unix and Shell scripting"
+    },
+    {
+     "posting_id": "li-4416247487",
+     "class": "required",
+     "excerpt": "Good experience with Git, Maven/Gradle, and CI/CD pipelines."
+    }
+   ],
+   "posting_ids": [
+    "li-4220088070",
+    "li-4291063782",
+    "li-4379405201",
+    "li-4411192816",
+    "li-4416247487",
+    "li-4424679245",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4436986802",
+    "li-4446993670",
+    "li-4459237047",
+    "li-4469128466",
+    "li-4473553315",
+    "li-4474851008",
+    "li-4475871063",
+    "li-4478477143",
+    "li-4479160192",
+    "li-4481657178",
+    "li-4482858588",
+    "li-4483878898",
+    "li-4484061279",
+    "li-4486003796",
+    "li-4487227756",
+    "li-4487346252",
+    "li-4488539374",
+    "li-4488597191",
+    "li-4488935360",
+    "li-4489342033",
+    "li-4489453531",
+    "li-4489929784",
+    "li-4490257895",
+    "li-4490418609",
+    "li-4490422480",
+    "li-4490477190",
+    "li-4490589859",
+    "li-4491364869",
+    "li-4491697786",
+    "li-4492528835",
+    "li-4492738169",
+    "li-4493414236",
+    "li-4493434061",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494130057",
+    "li-4494311454",
+    "li-4494364945",
+    "li-4494707899",
+    "li-4495073707",
+    "li-4495360362",
+    "li-4495364418",
+    "li-4495804671"
+   ]
+  },
+  {
+   "id": "databases",
+   "label": "Database & schema design",
+   "postings": 50,
+   "share": 0.602,
+   "ci95": [
+    0.495,
+    0.701
+   ],
+   "required": 38,
+   "preferred": 4,
+   "mentioned": 8,
+   "employers": 48,
+   "entry": {
+    "postings": 10,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 2.9,
+    "rest_share": 0.205,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 10.5
+   },
+   "extraction": {
+    "high": 46,
+    "medium": 4,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4291063782",
+     "class": "mentioned",
+     "excerpt": "In depth understanding of SQL/NoSQL Databases"
+    },
+    {
+     "posting_id": "li-4311108198",
+     "class": "required",
+     "excerpt": "Experience with database systems, RDBMS, Mongo, and Elastic Search."
+    },
+    {
+     "posting_id": "li-4379405201",
+     "class": "preferred",
+     "excerpt": "Basic experience with databases or storage systems such as SQLite or NoSQL."
+    },
+    {
+     "posting_id": "li-4411192816",
+     "class": "required",
+     "excerpt": "Expert in Java/J2EE design patterns and ORM/persistence technologies"
+    },
+    {
+     "posting_id": "li-4424679245",
+     "class": "required",
+     "excerpt": "Hands-on experience building and maintaining RESTful APIs using Spring Boot, applying API design best practices and integrating with external services, data sources and databases"
+    }
+   ],
+   "posting_ids": [
+    "li-4291063782",
+    "li-4311108198",
+    "li-4379405201",
+    "li-4411192816",
+    "li-4424679245",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4436986802",
+    "li-4446993670",
+    "li-4464195721",
+    "li-4469128466",
+    "li-4473553315",
+    "li-4475871063",
+    "li-4478477143",
+    "li-4481657178",
+    "li-4485585480",
+    "li-4485805396",
+    "li-4486003796",
+    "li-4486979636",
+    "li-4487227756",
+    "li-4487481369",
+    "li-4488597191",
+    "li-4489094735",
+    "li-4489342033",
+    "li-4489453531",
+    "li-4490257895",
+    "li-4490259667",
+    "li-4490418609",
+    "li-4490589859",
+    "li-4491364869",
+    "li-4491697786",
+    "li-4491932342",
+    "li-4492031014",
+    "li-4492528835",
+    "li-4492656640",
+    "li-4492738169",
+    "li-4493414236",
+    "li-4494105792",
+    "li-4494130057",
+    "li-4494364945",
+    "li-4494622084",
+    "li-4494707899",
+    "li-4495073707",
+    "li-4495301416",
+    "li-4495357712",
+    "li-4495360362",
+    "li-4495372442",
+    "li-4495381150",
+    "li-4495572401",
+    "li-4495804671"
+   ]
+  },
+  {
+   "id": "problem_solving",
+   "label": "Problem framing & analytical thinking",
+   "postings": 47,
+   "share": 0.566,
+   "ci95": [
+    0.459,
+    0.668
+   ],
+   "required": 40,
+   "preferred": 1,
+   "mentioned": 6,
+   "employers": 43,
+   "entry": {
+    "postings": 12,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 1.1,
+    "rest_share": 0.518,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 11
+   },
+   "extraction": {
+    "high": 40,
+    "medium": 7,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4220088070",
+     "class": "required",
+     "excerpt": "Strong analytical and problem-solving skills supported by sound engineering judgement."
+    },
+    {
+     "posting_id": "li-4311108198",
+     "class": "required",
+     "excerpt": "Strong data structure, algorithm design, and problem-solving skills."
+    },
+    {
+     "posting_id": "li-4379405201",
+     "class": "required",
+     "excerpt": "Good problem-solving skills and willingness to learn in a fast-paced environment."
+    },
+    {
+     "posting_id": "li-4411192816",
+     "class": "required",
+     "excerpt": "Strong problem-solving and analytical skills"
+    },
+    {
+     "posting_id": "li-4416247487",
+     "class": "required",
+     "excerpt": "Strong problem-solving and analytical skills."
+    }
+   ],
+   "posting_ids": [
+    "li-4220088070",
+    "li-4311108198",
+    "li-4379405201",
+    "li-4411192816",
+    "li-4416247487",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4436986802",
+    "li-4440563800",
+    "li-4446993670",
+    "li-4454663077",
+    "li-4473553315",
+    "li-4474851008",
+    "li-4475871063",
+    "li-4478477143",
+    "li-4478777568",
+    "li-4481657178",
+    "li-4482858588",
+    "li-4483878898",
+    "li-4485805396",
+    "li-4486003796",
+    "li-4486979636",
+    "li-4487227756",
+    "li-4487346252",
+    "li-4489202769",
+    "li-4489453531",
+    "li-4490259667",
+    "li-4490418609",
+    "li-4490589859",
+    "li-4490592301",
+    "li-4491364869",
+    "li-4491697786",
+    "li-4492031014",
+    "li-4493414236",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494130057",
+    "li-4494622084",
+    "li-4494627599",
+    "li-4494707899",
+    "li-4495015580",
+    "li-4495301416",
+    "li-4495357712",
+    "li-4495372442",
+    "li-4495381150",
+    "li-4495572401",
+    "li-4495804671"
+   ]
+  },
+  {
+   "id": "communication",
+   "label": "Stakeholder communication",
+   "postings": 43,
+   "share": 0.518,
+   "ci95": [
+    0.412,
+    0.622
+   ],
+   "required": 33,
+   "preferred": 4,
+   "mentioned": 6,
+   "employers": 41,
+   "entry": {
+    "postings": 8,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.9,
+    "rest_share": 0.585,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 11
+   },
+   "extraction": {
+    "high": 39,
+    "medium": 4,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4220088070",
+     "class": "required",
+     "excerpt": "Clear, proactive communication and a collaborative, team-first mindset."
+    },
+    {
+     "posting_id": "li-4291063782",
+     "class": "required",
+     "excerpt": "…Language, Client Management, Code Review, Coding Standards, Communication, Computer Engineering, Computer Science, Continuous Integration/Continuous Delivery (CI/CD), Debugging, Em…"
+    },
+    {
+     "posting_id": "li-4379405201",
+     "class": "required",
+     "excerpt": "Effective verbal and written communication skills."
+    },
+    {
+     "posting_id": "li-4411192816",
+     "class": "required",
+     "excerpt": "Excellent communication skills"
+    },
+    {
+     "posting_id": "li-4416247487",
+     "class": "required",
+     "excerpt": "Excellent collaboration and communication skills."
+    }
+   ],
+   "posting_ids": [
+    "li-4220088070",
+    "li-4291063782",
+    "li-4379405201",
+    "li-4411192816",
+    "li-4416247487",
+    "li-4424679245",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4459237047",
+    "li-4473553315",
+    "li-4475871063",
+    "li-4478477143",
+    "li-4478777568",
+    "li-4486003796",
+    "li-4486979636",
+    "li-4487227756",
+    "li-4488597191",
+    "li-4489094735",
+    "li-4489202769",
+    "li-4489453531",
+    "li-4489929784",
+    "li-4490257895",
+    "li-4490259667",
+    "li-4490418609",
+    "li-4490422480",
+    "li-4490592301",
+    "li-4491352989",
+    "li-4491364869",
+    "li-4491932342",
+    "li-4492031014",
+    "li-4492528835",
+    "li-4492738169",
+    "li-4493414236",
+    "li-4493434061",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494622084",
+    "li-4495015580",
+    "li-4495301416",
+    "li-4495372442",
+    "li-4495572401",
+    "li-4495804671",
+    "li-4495849000"
+   ]
+  },
+  {
+   "id": "java",
+   "label": "Java",
+   "postings": 43,
+   "share": 0.518,
+   "ci95": [
+    0.412,
+    0.622
+   ],
+   "required": 33,
+   "preferred": 6,
+   "mentioned": 4,
+   "employers": 41,
+   "entry": {
+    "postings": 15,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 16.8,
+    "rest_share": 0.031,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 8
+   },
+   "extraction": {
+    "high": 34,
+    "medium": 9,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4220088070",
+     "class": "required",
+     "excerpt": "Expertise in Java or another OO language with willingness to work in Java."
+    },
+    {
+     "posting_id": "li-4311108198",
+     "class": "required",
+     "excerpt": "4-8 years of experience in JVM (Java, Scala, Kotlin)"
+    },
+    {
+     "posting_id": "li-4379405201",
+     "class": "preferred",
+     "excerpt": "Experience with Python and/or Java for scripting, testing, or tooling."
+    },
+    {
+     "posting_id": "li-4411192816",
+     "class": "required",
+     "excerpt": "Excellent Advanced Java programming skills"
+    },
+    {
+     "posting_id": "li-4416247487",
+     "class": "required",
+     "excerpt": "6–9 years of experience in Java backend development."
+    }
+   ],
+   "posting_ids": [
+    "li-4220088070",
+    "li-4311108198",
+    "li-4379405201",
+    "li-4411192816",
+    "li-4416247487",
+    "li-4424679245",
+    "li-4441295095",
+    "li-4446993670",
+    "li-4459237047",
+    "li-4473553315",
+    "li-4473667402",
+    "li-4474851008",
+    "li-4475871063",
+    "li-4478477143",
+    "li-4485805396",
+    "li-4486979636",
+    "li-4487227756",
+    "li-4487346252",
+    "li-4487481369",
+    "li-4488574644",
+    "li-4489094735",
+    "li-4489342033",
+    "li-4490418609",
+    "li-4490422480",
+    "li-4490589859",
+    "li-4491364869",
+    "li-4491697786",
+    "li-4492656640",
+    "li-4492738169",
+    "li-4493414236",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494311454",
+    "li-4494622084",
+    "li-4494627599",
+    "li-4494707899",
+    "li-4495015580",
+    "li-4495073707",
+    "li-4495301416",
+    "li-4495357712",
+    "li-4495360362",
+    "li-4495364418",
+    "li-4495849000"
+   ]
+  },
+  {
+   "id": "nosql",
+   "label": "NoSQL databases",
+   "postings": 36,
+   "share": 0.434,
+   "ci95": [
+    0.332,
+    0.541
+   ],
+   "required": 28,
+   "preferred": 5,
+   "mentioned": 3,
+   "employers": 35,
+   "entry": {
+    "postings": 6,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 10.6,
+    "rest_share": 0.041,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 13.5
+   },
+   "extraction": {
+    "high": 35,
+    "medium": 1,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4291063782",
+     "class": "required",
+     "excerpt": "Mandatory Skills: Node JS SQL/NoSQL"
+    },
+    {
+     "posting_id": "li-4379405201",
+     "class": "preferred",
+     "excerpt": "Basic experience with databases or storage systems such as SQLite or NoSQL."
+    },
+    {
+     "posting_id": "li-4424679245",
+     "class": "required",
+     "excerpt": "…nderstanding of data persistence, including RDBMS & SQL (or NOSQL), normalization, complex query troubleshooting and ORM/ JPA (e.g., Hibernate) for performant and transactional dat…"
+    },
+    {
+     "posting_id": "li-4434634946",
+     "class": "required",
+     "excerpt": "Experience working with relational or NoSQL databases."
+    },
+    {
+     "posting_id": "li-4434639696",
+     "class": "required",
+     "excerpt": "Experience working with relational or NoSQL databases."
+    }
+   ],
+   "posting_ids": [
+    "li-4291063782",
+    "li-4379405201",
+    "li-4424679245",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4446993670",
+    "li-4459237047",
+    "li-4469128466",
+    "li-4473553315",
+    "li-4473667402",
+    "li-4474851008",
+    "li-4478477143",
+    "li-4479160192",
+    "li-4485805396",
+    "li-4486003796",
+    "li-4486979636",
+    "li-4487227756",
+    "li-4487481369",
+    "li-4488597191",
+    "li-4488935360",
+    "li-4489202769",
+    "li-4489342033",
+    "li-4489453531",
+    "li-4490259667",
+    "li-4490411257",
+    "li-4490418609",
+    "li-4490589859",
+    "li-4490592301",
+    "li-4491932342",
+    "li-4492656640",
+    "li-4492738169",
+    "li-4494105792",
+    "li-4494130057",
+    "li-4494364945",
+    "li-4495381150",
+    "li-4495804671"
+   ]
+  },
+  {
+   "id": "backend_languages",
+   "label": "Other backend languages",
+   "postings": 34,
+   "share": 0.41,
+   "ci95": [
+    0.31,
+    0.517
+   ],
+   "required": 28,
+   "preferred": 3,
+   "mentioned": 3,
+   "employers": 33,
+   "entry": {
+    "postings": 8,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 3.8,
+    "rest_share": 0.108,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 10
+   },
+   "extraction": {
+    "high": 27,
+    "medium": 7,
+    "context_validated": 4,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4291063782",
+     "class": "required",
+     "excerpt": "…s Process Management (BPM), Business Requirements Analysis, C++ Programming Language, Client Management, Code Review, Coding Standards, Communication, Computer Engineering, Compute…"
+    },
+    {
+     "posting_id": "li-4311108198",
+     "class": "required",
+     "excerpt": "4-8 years of experience in JVM (Java, Scala, Kotlin)"
+    },
+    {
+     "posting_id": "li-4379405201",
+     "class": "required",
+     "excerpt": "Programming experience in C and/or C++."
+    },
+    {
+     "posting_id": "li-4434634946",
+     "class": "required",
+     "excerpt": "Strong hands-on programming experience with C# and .NET/.NET Core."
+    },
+    {
+     "posting_id": "li-4434639696",
+     "class": "required",
+     "excerpt": "Hands-on programming experience with C# and .NET/.NET Core."
+    }
+   ],
+   "posting_ids": [
+    "li-4291063782",
+    "li-4311108198",
+    "li-4379405201",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4436986802",
+    "li-4459237047",
+    "li-4464195721",
+    "li-4473667402",
+    "li-4474851008",
+    "li-4478477143",
+    "li-4478777568",
+    "li-4481657178",
+    "li-4486003796",
+    "li-4486576745",
+    "li-4486979636",
+    "li-4488574644",
+    "li-4488597191",
+    "li-4489342033",
+    "li-4490257895",
+    "li-4490259667",
+    "li-4490592301",
+    "li-4491647515",
+    "li-4492528835",
+    "li-4493434061",
+    "li-4494130057",
+    "li-4494627599",
+    "li-4495301416",
+    "li-4495364418",
+    "li-4495372442",
+    "li-4495381150",
+    "li-4495572401",
+    "li-4495804671",
+    "li-4495849000"
+   ]
+  },
+  {
+   "id": "agile",
+   "label": "Agile ways of working",
+   "postings": 33,
+   "share": 0.398,
+   "ci95": [
+    0.299,
+    0.505
+   ],
+   "required": 15,
+   "preferred": 7,
+   "mentioned": 11,
+   "employers": 31,
+   "entry": {
+    "postings": 9,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 2.4,
+    "rest_share": 0.164,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 10
+   },
+   "extraction": {
+    "high": 28,
+    "medium": 5,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4220088070",
+     "class": "mentioned",
+     "excerpt": "Work in an agile environment, contributing to planning, design discussions, and iterative delivery."
+    },
+    {
+     "posting_id": "li-4411192816",
+     "class": "required",
+     "excerpt": "Working experience of JIRA and Confluence"
+    },
+    {
+     "posting_id": "li-4416247487",
+     "class": "preferred",
+     "excerpt": "Exposure to Agile methodologies and product lifecycle development."
+    },
+    {
+     "posting_id": "li-4424679245",
+     "class": "preferred",
+     "excerpt": "Experience working in Agile, Scrum, or Scaled Agile Framework (SAFe) delivery environments"
+    },
+    {
+     "posting_id": "li-4436986802",
+     "class": "required",
+     "excerpt": "Experience working with cloud platforms (AWS or Azure), Docker, Kubernetes, Git, CI/CD pipelines, and Agile/Scrum methodologies."
+    }
+   ],
+   "posting_ids": [
+    "li-4220088070",
+    "li-4411192816",
+    "li-4416247487",
+    "li-4424679245",
+    "li-4436986802",
+    "li-4441295095",
+    "li-4459237047",
+    "li-4464195721",
+    "li-4469128466",
+    "li-4473667402",
+    "li-4474851008",
+    "li-4475871063",
+    "li-4479160192",
+    "li-4481657178",
+    "li-4482858588",
+    "li-4486003796",
+    "li-4487346252",
+    "li-4488935360",
+    "li-4489453531",
+    "li-4490418609",
+    "li-4490589859",
+    "li-4491364869",
+    "li-4491932342",
+    "li-4492031014",
+    "li-4493434061",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494627599",
+    "li-4494707899",
+    "li-4495015580",
+    "li-4495301416",
+    "li-4495804671",
+    "li-4495849000"
+   ]
+  },
+  {
+   "id": "git",
+   "label": "Git & version control",
+   "postings": 31,
+   "share": 0.373,
+   "ci95": [
+    0.277,
+    0.481
+   ],
+   "required": 22,
+   "preferred": 8,
+   "mentioned": 1,
+   "employers": 30,
+   "entry": {
+    "postings": 9,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 2,
+    "rest_share": 0.19,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 13
+   },
+   "extraction": {
+    "high": 28,
+    "medium": 3,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4379405201",
+     "class": "preferred",
+     "excerpt": "Exposure to version control systems (Git)."
+    },
+    {
+     "posting_id": "li-4411192816",
+     "class": "required",
+     "excerpt": "Proficient understanding of code versioning tool - Git"
+    },
+    {
+     "posting_id": "li-4416247487",
+     "class": "required",
+     "excerpt": "Good experience with Git, Maven/Gradle, and CI/CD pipelines."
+    },
+    {
+     "posting_id": "li-4436986802",
+     "class": "required",
+     "excerpt": "Experience working with cloud platforms (AWS or Azure), Docker, Kubernetes, Git, CI/CD pipelines, and Agile/Scrum methodologies."
+    },
+    {
+     "posting_id": "li-4446993670",
+     "class": "preferred",
+     "excerpt": "Familiarity with JUnit, Mockito, Git, Maven/Gradle, and Linux environments."
+    }
+   ],
+   "posting_ids": [
+    "li-4379405201",
+    "li-4411192816",
+    "li-4416247487",
+    "li-4436986802",
+    "li-4446993670",
+    "li-4473553315",
+    "li-4473667402",
+    "li-4478477143",
+    "li-4482858588",
+    "li-4484061279",
+    "li-4486003796",
+    "li-4486979636",
+    "li-4487481369",
+    "li-4488597191",
+    "li-4489094735",
+    "li-4489342033",
+    "li-4489929784",
+    "li-4490257895",
+    "li-4490259667",
+    "li-4490418609",
+    "li-4491364869",
+    "li-4491697786",
+    "li-4491932342",
+    "li-4492738169",
+    "li-4493414236",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494130057",
+    "li-4495015580",
+    "li-4495372442",
+    "li-4495572401"
+   ]
+  },
+  {
+   "id": "python",
+   "label": "Python",
+   "postings": 29,
+   "share": 0.349,
+   "ci95": [
+    0.256,
+    0.457
+   ],
+   "required": 21,
+   "preferred": 6,
+   "mentioned": 2,
+   "employers": 29,
+   "entry": {
+    "postings": 11,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.7,
+    "rest_share": 0.528,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 10
+   },
+   "extraction": {
+    "high": 26,
+    "medium": 3,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4379405201",
+     "class": "preferred",
+     "excerpt": "Experience with Python and/or Java for scripting, testing, or tooling."
+    },
+    {
+     "posting_id": "li-4440563800",
+     "class": "mentioned",
+     "excerpt": "…ies through Snowflake, Sisense and Microstrategy as main infrastructure solutions. Other technologies including Python, R, Airflow are also used in ETL, QA and data visualizations."
+    },
+    {
+     "posting_id": "li-4454663077",
+     "class": "required",
+     "excerpt": "Proficiency in Python and experience with ML libraries such as TensorFlow or PyTorch."
+    },
+    {
+     "posting_id": "li-4469128466",
+     "class": "required",
+     "excerpt": "Strong proficiency in Python and SQL database (Postgres/Oracle) development"
+    },
+    {
+     "posting_id": "li-4473667402",
+     "class": "required",
+     "excerpt": "Strong programming skills in Python, Java, C++, or JavaScript."
+    }
+   ],
+   "posting_ids": [
+    "li-4379405201",
+    "li-4440563800",
+    "li-4454663077",
+    "li-4469128466",
+    "li-4473667402",
+    "li-4474851008",
+    "li-4478777568",
+    "li-4483878898",
+    "li-4485585480",
+    "li-4486576745",
+    "li-4488574644",
+    "li-4488597191",
+    "li-4489342033",
+    "li-4490257895",
+    "li-4490422480",
+    "li-4491697786",
+    "li-4492031014",
+    "li-4492528835",
+    "li-4492656640",
+    "li-4492738169",
+    "li-4494130057",
+    "li-4494627599",
+    "li-4495015580",
+    "li-4495301416",
+    "li-4495364418",
+    "li-4495372442",
+    "li-4495381150",
+    "li-4495572401",
+    "li-4495849000"
+   ]
+  },
+  {
+   "id": "spring",
+   "label": "Spring Boot",
+   "postings": 25,
+   "share": 0.301,
+   "ci95": [
+    0.213,
+    0.407
+   ],
+   "required": 22,
+   "preferred": 2,
+   "mentioned": 1,
+   "employers": 24,
+   "entry": {
+    "postings": 8,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 58.7,
+    "rest_share": 0.005,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 8
+   },
+   "extraction": {
+    "high": 22,
+    "medium": 3,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4411192816",
+     "class": "required",
+     "excerpt": "MVC frameworks – Spring MVC, Spring-boot"
+    },
+    {
+     "posting_id": "li-4416247487",
+     "class": "required",
+     "excerpt": "Deep experience with Spring, Spring Boot, JPA/Hibernate."
+    },
+    {
+     "posting_id": "li-4424679245",
+     "class": "required",
+     "excerpt": "Spring & Enterprise Frameworks:"
+    },
+    {
+     "posting_id": "li-4441295095",
+     "class": "required",
+     "excerpt": "0-1 Years of Software Development experience in the following: Java, Spring Boot, and developing in a microservices architecture."
+    },
+    {
+     "posting_id": "li-4446993670",
+     "class": "required",
+     "excerpt": "Strong experience with Spring Boot, REST APIs, and backend service development."
+    }
+   ],
+   "posting_ids": [
+    "li-4411192816",
+    "li-4416247487",
+    "li-4424679245",
+    "li-4441295095",
+    "li-4446993670",
+    "li-4459237047",
+    "li-4473553315",
+    "li-4475871063",
+    "li-4484061279",
+    "li-4485805396",
+    "li-4487346252",
+    "li-4487481369",
+    "li-4489094735",
+    "li-4489342033",
+    "li-4490418609",
+    "li-4491364869",
+    "li-4491697786",
+    "li-4492738169",
+    "li-4493414236",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494622084",
+    "li-4494707899",
+    "li-4495073707",
+    "li-4495360362"
+   ]
+  },
+  {
+   "id": "testing",
+   "label": "Software testing",
+   "postings": 25,
+   "share": 0.301,
+   "ci95": [
+    0.213,
+    0.407
+   ],
+   "required": 16,
+   "preferred": 3,
+   "mentioned": 6,
+   "employers": 24,
+   "entry": {
+    "postings": 5,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 5.3,
+    "rest_share": 0.056,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 10
+   },
+   "extraction": {
+    "high": 21,
+    "medium": 4,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4220088070",
+     "class": "mentioned",
+     "excerpt": "Develop comprehensive automated tests using frameworks such as JUnit, Mockito, Cucumber."
+    },
+    {
+     "posting_id": "li-4291063782",
+     "class": "required",
+     "excerpt": "Acceptance Test Driven Development (ATDD), Acceptance Test Driven Development (ATDD), Accepting Feedback, Active Listening, API Management, Application Development, Application Fra…"
+    },
+    {
+     "posting_id": "li-4379405201",
+     "class": "mentioned",
+     "excerpt": "Follow established software engineering practices, including code reviews, documentation, and unit testing."
+    },
+    {
+     "posting_id": "li-4411192816",
+     "class": "mentioned",
+     "excerpt": "Conducting unit testing and automated unit test frameworks"
+    },
+    {
+     "posting_id": "li-4416247487",
+     "class": "required",
+     "excerpt": "Experience with unit testing frameworks like JUnit and Mockito."
+    }
+   ],
+   "posting_ids": [
+    "li-4220088070",
+    "li-4291063782",
+    "li-4379405201",
+    "li-4411192816",
+    "li-4416247487",
+    "li-4424679245",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4441295095",
+    "li-4446993670",
+    "li-4474851008",
+    "li-4481657178",
+    "li-4482858588",
+    "li-4484061279",
+    "li-4489094735",
+    "li-4489453531",
+    "li-4489929784",
+    "li-4490592301",
+    "li-4491697786",
+    "li-4491932342",
+    "li-4492738169",
+    "li-4493434061",
+    "li-4494130057",
+    "li-4495015580",
+    "li-4495073707"
+   ]
+  },
+  {
+   "id": "oop",
+   "label": "OOP & design",
+   "postings": 24,
+   "share": 0.289,
+   "ci95": [
+    0.203,
+    0.394
+   ],
+   "required": 23,
+   "preferred": 0,
+   "mentioned": 1,
+   "employers": 24,
+   "entry": {
+    "postings": 6,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 9.4,
+    "rest_share": 0.031,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 12.5
+   },
+   "extraction": {
+    "high": 19,
+    "medium": 5,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4220088070",
+     "class": "required",
+     "excerpt": "Strong understanding of OOP, design patterns, and distributed systems fundamentals."
+    },
+    {
+     "posting_id": "li-4291063782",
+     "class": "required",
+     "excerpt": "…gh understanding of React and its core principles, widgets, hooks and Plugin Development Expertise Typescript with a strong understanding of object-oriented programming principles."
+    },
+    {
+     "posting_id": "li-4379405201",
+     "class": "required",
+     "excerpt": "Object-oriented programming and software design principles"
+    },
+    {
+     "posting_id": "li-4411192816",
+     "class": "required",
+     "excerpt": "Expert in Java/J2EE design patterns and ORM/persistence technologies"
+    },
+    {
+     "posting_id": "li-4416247487",
+     "class": "required",
+     "excerpt": "Strong understanding of Core Java (OOPs, Collections, Streams, Exception Handling, Multi-threading)."
+    }
+   ],
+   "posting_ids": [
+    "li-4220088070",
+    "li-4291063782",
+    "li-4379405201",
+    "li-4411192816",
+    "li-4416247487",
+    "li-4446993670",
+    "li-4473553315",
+    "li-4475871063",
+    "li-4478777568",
+    "li-4481657178",
+    "li-4485805396",
+    "li-4486003796",
+    "li-4487346252",
+    "li-4487481369",
+    "li-4489094735",
+    "li-4489342033",
+    "li-4489929784",
+    "li-4490418609",
+    "li-4491364869",
+    "li-4492656640",
+    "li-4493414236",
+    "li-4494622084",
+    "li-4495301416",
+    "li-4495360362"
+   ]
+  },
+  {
+   "id": "react",
+   "label": "React",
+   "postings": 24,
+   "share": 0.289,
+   "ci95": [
+    0.203,
+    0.394
+   ],
+   "required": 19,
+   "preferred": 4,
+   "mentioned": 1,
+   "employers": 24,
+   "entry": {
+    "postings": 7,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 2.2,
+    "rest_share": 0.133,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 9
+   },
+   "extraction": {
+    "high": 21,
+    "medium": 3,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4291063782",
+     "class": "required",
+     "excerpt": "Through understanding of React and its core principles, widgets, hooks and Plugin Development Expertise Typescript with a strong understanding of object-oriented programming princi…"
+    },
+    {
+     "posting_id": "li-4416247487",
+     "class": "preferred",
+     "excerpt": "Familiarity with frontend frameworks like reactjs, Javascript, HTML, CSS"
+    },
+    {
+     "posting_id": "li-4436986802",
+     "class": "required",
+     "excerpt": "Strong experience with React, TypeScript/JavaScript, RESTful API development, Microservices Architecture, Entity Framework Core, and SQL Server."
+    },
+    {
+     "posting_id": "li-4441295095",
+     "class": "required",
+     "excerpt": "…n experience with one or more of the following technologies (Elasticsearch, Kafka, Apache Spark, Logstash, Hadoop/hive, Tensorflow, Kibana, Athena/Presto/BigTable, Angular, React)."
+    },
+    {
+     "posting_id": "li-4469128466",
+     "class": "preferred",
+     "excerpt": "Familiarity with front-end technologies (React, Angular, Vue.js)"
+    }
+   ],
+   "posting_ids": [
+    "li-4291063782",
+    "li-4416247487",
+    "li-4436986802",
+    "li-4441295095",
+    "li-4469128466",
+    "li-4479160192",
+    "li-4481657178",
+    "li-4482858588",
+    "li-4484061279",
+    "li-4486003796",
+    "li-4489929784",
+    "li-4490259667",
+    "li-4490422480",
+    "li-4491647515",
+    "li-4491697786",
+    "li-4492528835",
+    "li-4493434061",
+    "li-4493537404",
+    "li-4494130057",
+    "li-4495015580",
+    "li-4495073707",
+    "li-4495360362",
+    "li-4495372442",
+    "li-4495804671"
+   ]
+  },
+  {
+   "id": "system_design",
+   "label": "System design",
+   "postings": 23,
+   "share": 0.277,
+   "ci95": [
+    0.192,
+    0.382
+   ],
+   "required": 16,
+   "preferred": 3,
+   "mentioned": 4,
+   "employers": 22,
+   "entry": {
+    "postings": 5,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 9,
+    "rest_share": 0.031,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 10
+   },
+   "extraction": {
+    "high": 18,
+    "medium": 5,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4220088070",
+     "class": "required",
+     "excerpt": "Strong understanding of OOP, design patterns, and distributed systems fundamentals."
+    },
+    {
+     "posting_id": "li-4311108198",
+     "class": "required",
+     "excerpt": "Knowledge of distributed systems, experience in enterprise software and SQL."
+    },
+    {
+     "posting_id": "li-4424679245",
+     "class": "required",
+     "excerpt": "Collaborate on system design, estimation, and delivery planning; produce technical documentation"
+    },
+    {
+     "posting_id": "li-4434634946",
+     "class": "required",
+     "excerpt": "Experience troubleshooting complex issues across services, infrastructure, data stores, and distributed systems."
+    },
+    {
+     "posting_id": "li-4434639696",
+     "class": "preferred",
+     "excerpt": "Experience with distributed systems, event-driven architectures, queues, messaging, or data pipelines."
+    }
+   ],
+   "posting_ids": [
+    "li-4220088070",
+    "li-4311108198",
+    "li-4424679245",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4459237047",
+    "li-4469128466",
+    "li-4473553315",
+    "li-4473667402",
+    "li-4474851008",
+    "li-4478777568",
+    "li-4486003796",
+    "li-4488935360",
+    "li-4490411257",
+    "li-4491932342",
+    "li-4492656640",
+    "li-4492738169",
+    "li-4494364945",
+    "li-4494622084",
+    "li-4494627599",
+    "li-4495364418",
+    "li-4495372442",
+    "li-4495381150"
+   ]
+  },
+  {
+   "id": "dsa",
+   "label": "Data structures & algorithms",
+   "postings": 22,
+   "share": 0.265,
+   "ci95": [
+    0.182,
+    0.369
+   ],
+   "required": 18,
+   "preferred": 2,
+   "mentioned": 2,
+   "employers": 22,
+   "entry": {
+    "postings": 11,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 1.6,
+    "rest_share": 0.164,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 11
+   },
+   "extraction": {
+    "high": 19,
+    "medium": 3,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4379405201",
+     "class": "required",
+     "excerpt": "Data structures and algorithms"
+    },
+    {
+     "posting_id": "li-4446993670",
+     "class": "mentioned",
+     "excerpt": "Our campaign-results-driven matching decision engines and optimization algorithms are built from over 20 years and billions of dollars of online media experience."
+    },
+    {
+     "posting_id": "li-4454663077",
+     "class": "required",
+     "excerpt": "Implement advanced machine learning algorithms, such as Transformer-based models, reinforcement learning, ensemble learning, and agent-based systems to continually improve the perf…"
+    },
+    {
+     "posting_id": "li-4473667402",
+     "class": "required",
+     "excerpt": "Solid understanding of data structures, algorithms, and system design."
+    },
+    {
+     "posting_id": "li-4474851008",
+     "class": "required",
+     "excerpt": "Some expertise of data structures, algorithms, and software design with strong analytical and debugging skills."
+    }
+   ],
+   "posting_ids": [
+    "li-4379405201",
+    "li-4446993670",
+    "li-4454663077",
+    "li-4473667402",
+    "li-4474851008",
+    "li-4485805396",
+    "li-4487346252",
+    "li-4488574644",
+    "li-4489342033",
+    "li-4489453531",
+    "li-4490411257",
+    "li-4490422480",
+    "li-4492031014",
+    "li-4492656640",
+    "li-4493414236",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494627599",
+    "li-4495301416",
+    "li-4495360362",
+    "li-4495572401",
+    "li-4495849000"
+   ]
+  },
+  {
+   "id": "javascript",
+   "label": "JavaScript",
+   "postings": 22,
+   "share": 0.265,
+   "ci95": [
+    0.182,
+    0.369
+   ],
+   "required": 17,
+   "preferred": 4,
+   "mentioned": 1,
+   "employers": 22,
+   "entry": {
+    "postings": 5,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 2.3,
+    "rest_share": 0.113,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 10
+   },
+   "extraction": {
+    "high": 17,
+    "medium": 5,
+    "context_validated": 2,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4416247487",
+     "class": "preferred",
+     "excerpt": "Familiarity with frontend frameworks like reactjs, Javascript, HTML, CSS"
+    },
+    {
+     "posting_id": "li-4436986802",
+     "class": "required",
+     "excerpt": "Strong experience with React, TypeScript/JavaScript, RESTful API development, Microservices Architecture, Entity Framework Core, and SQL Server."
+    },
+    {
+     "posting_id": "li-4473667402",
+     "class": "required",
+     "excerpt": "Strong programming skills in Python, Java, C++, or JavaScript."
+    },
+    {
+     "posting_id": "li-4474851008",
+     "class": "required",
+     "excerpt": "Developing subject matter expert in programming languages such as C/C++, C#, Java, JavaScript, Python, Node.js, libraries and frameworks."
+    },
+    {
+     "posting_id": "li-4479160192",
+     "class": "required",
+     "excerpt": "2+ years of experience with JavaScript/TypeScript"
+    }
+   ],
+   "posting_ids": [
+    "li-4416247487",
+    "li-4436986802",
+    "li-4473667402",
+    "li-4474851008",
+    "li-4479160192",
+    "li-4481657178",
+    "li-4482858588",
+    "li-4488935360",
+    "li-4489202769",
+    "li-4489342033",
+    "li-4489929784",
+    "li-4490259667",
+    "li-4491647515",
+    "li-4491697786",
+    "li-4491932342",
+    "li-4493434061",
+    "li-4493537404",
+    "li-4494130057",
+    "li-4494364945",
+    "li-4495015580",
+    "li-4495073707",
+    "li-4495301416"
+   ]
+  },
+  {
+   "id": "nodejs",
+   "label": "Node.js",
+   "postings": 22,
+   "share": 0.265,
+   "ci95": [
+    0.182,
+    0.369
+   ],
+   "required": 21,
+   "preferred": 1,
+   "mentioned": 0,
+   "employers": 21,
+   "entry": {
+    "postings": 6,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 10.3,
+    "rest_share": 0.026,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 10.5
+   },
+   "extraction": {
+    "high": 22,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4291063782",
+     "class": "required",
+     "excerpt": "Develop and maintain MERN applications. Strong expertise in NodeJS."
+    },
+    {
+     "posting_id": "li-4424679245",
+     "class": "required",
+     "excerpt": "NodeJS"
+    },
+    {
+     "posting_id": "li-4474851008",
+     "class": "required",
+     "excerpt": "Developing subject matter expert in programming languages such as C/C++, C#, Java, JavaScript, Python, Node.js, libraries and frameworks."
+    },
+    {
+     "posting_id": "li-4475871063",
+     "class": "required",
+     "excerpt": "Experience in asynchronous programming and use of libraries in node.js"
+    },
+    {
+     "posting_id": "li-4478477143",
+     "class": "required",
+     "excerpt": "…und in PHP and Java, with optional experience in Golang and Node.js. You should be well-versed in working with databases such as MongoDB, Redis, and Postgres, and have a solid unde…"
+    }
+   ],
+   "posting_ids": [
+    "li-4291063782",
+    "li-4424679245",
+    "li-4474851008",
+    "li-4475871063",
+    "li-4478477143",
+    "li-4487227756",
+    "li-4488539374",
+    "li-4488935360",
+    "li-4489202769",
+    "li-4489342033",
+    "li-4489453531",
+    "li-4490411257",
+    "li-4490477190",
+    "li-4490592301",
+    "li-4491647515",
+    "li-4491932342",
+    "li-4492528835",
+    "li-4493537404",
+    "li-4494130057",
+    "li-4494364945",
+    "li-4495364418",
+    "li-4495372442"
+   ]
+  },
+  {
+   "id": "databases.relational",
+   "label": "Relational database fundamentals",
+   "postings": 21,
+   "share": 0.253,
+   "ci95": [
+    0.172,
+    0.356
+   ],
+   "required": 15,
+   "preferred": 3,
+   "mentioned": 3,
+   "employers": 21,
+   "entry": {
+    "postings": 4,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 6.2,
+    "rest_share": 0.041,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 10
+   },
+   "extraction": {
+    "high": 21,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 15
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4291063782",
+     "class": "mentioned",
+     "excerpt": "Develop multiple applications using Node.js, Express, and MongoDB/RDBMS(MySQL/Oracle/PostgreSQL)"
+    },
+    {
+     "posting_id": "li-4311108198",
+     "class": "required",
+     "excerpt": "Experience with database systems, RDBMS, Mongo, and Elastic Search."
+    },
+    {
+     "posting_id": "li-4416247487",
+     "class": "mentioned",
+     "excerpt": "Work with relational databases (MySǪL, PostgreSǪL) — design schemas, optimize queries, and ensure data consistency."
+    },
+    {
+     "posting_id": "li-4424679245",
+     "class": "required",
+     "excerpt": "Strong understanding of data persistence, including RDBMS & SQL (or NOSQL), normalization, complex query troubleshooting and ORM/ JPA (e.g., Hibernate) for performant and transacti…"
+    },
+    {
+     "posting_id": "li-4446993670",
+     "class": "required",
+     "excerpt": "Experience with SQL and relational databases (MySQL, Oracle, etc.)."
+    }
+   ],
+   "posting_ids": [
+    "li-4291063782",
+    "li-4311108198",
+    "li-4416247487",
+    "li-4424679245",
+    "li-4446993670",
+    "li-4464195721",
+    "li-4485585480",
+    "li-4486003796",
+    "li-4487227756",
+    "li-4488574644",
+    "li-4488597191",
+    "li-4489094735",
+    "li-4490259667",
+    "li-4491697786",
+    "li-4492528835",
+    "li-4492738169",
+    "li-4493537404",
+    "li-4494622084",
+    "li-4494627599",
+    "li-4495015580",
+    "li-4495372442"
+   ]
+  },
+  {
+   "id": "sql.query_optimisation",
+   "label": "Query optimisation & performance",
+   "postings": 21,
+   "share": 0.253,
+   "ci95": [
+    0.172,
+    0.356
+   ],
+   "required": 15,
+   "preferred": 3,
+   "mentioned": 3,
+   "employers": 21,
+   "entry": {
+    "postings": 1,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 4.1,
+    "rest_share": 0.062,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 13
+   },
+   "extraction": {
+    "high": 21,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 10
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4416247487",
+     "class": "required",
+     "excerpt": "Proficiency in MySǪL or PostgreSǪL, including performance tuning and query optimization."
+    },
+    {
+     "posting_id": "li-4436986802",
+     "class": "required",
+     "excerpt": "Strong analytical and debugging skills with proven experience in production support, performance optimization, API troubleshooting, and database query optimization."
+    },
+    {
+     "posting_id": "li-4446993670",
+     "class": "mentioned",
+     "excerpt": "Develop and optimize database interactions using MySQL and SQL."
+    },
+    {
+     "posting_id": "li-4464195721",
+     "class": "required",
+     "excerpt": "Hands-on knowledge of SQL and writing optimized queries with any relational database"
+    },
+    {
+     "posting_id": "li-4469128466",
+     "class": "preferred",
+     "excerpt": "Manage databases and data systems — Design schemas, write efficient queries, manage data integrity, and optimize database performance"
+    }
+   ],
+   "posting_ids": [
+    "li-4416247487",
+    "li-4436986802",
+    "li-4446993670",
+    "li-4464195721",
+    "li-4469128466",
+    "li-4473553315",
+    "li-4478477143",
+    "li-4485585480",
+    "li-4485805396",
+    "li-4486003796",
+    "li-4488597191",
+    "li-4488935360",
+    "li-4489453531",
+    "li-4490259667",
+    "li-4490418609",
+    "li-4491932342",
+    "li-4492031014",
+    "li-4492738169",
+    "li-4494622084",
+    "li-4495073707",
+    "li-4495372442"
+   ]
+  },
+  {
+   "id": "big_data",
+   "label": "Big data (Spark/Hadoop)",
+   "postings": 18,
+   "share": 0.217,
+   "ci95": [
+    0.142,
+    0.317
+   ],
+   "required": 9,
+   "preferred": 7,
+   "mentioned": 2,
+   "employers": 18,
+   "entry": {
+    "postings": 3,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 1.4,
+    "rest_share": 0.154,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 16.5
+   },
+   "extraction": {
+    "high": 17,
+    "medium": 1,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4311108198",
+     "class": "required",
+     "excerpt": "Experience in Spark / Kafka."
+    },
+    {
+     "posting_id": "li-4434634946",
+     "class": "preferred",
+     "excerpt": "Experience with large-scale data processing frameworks such as Apache Spark."
+    },
+    {
+     "posting_id": "li-4436986802",
+     "class": "preferred",
+     "excerpt": "Hands-on experience with messaging technologies such as MQTT, Kafka, RabbitMQ, or other event-driven architectures."
+    },
+    {
+     "posting_id": "li-4441295095",
+     "class": "required",
+     "excerpt": "…n experience with one or more of the following technologies (Elasticsearch, Kafka, Apache Spark, Logstash, Hadoop/hive, Tensorflow, Kibana, Athena/Presto/BigTable, Angular, React)."
+    },
+    {
+     "posting_id": "li-4446993670",
+     "class": "preferred",
+     "excerpt": "Experience with Kafka, event-driven architectures, and asynchronous processing."
+    }
+   ],
+   "posting_ids": [
+    "li-4311108198",
+    "li-4434634946",
+    "li-4436986802",
+    "li-4441295095",
+    "li-4446993670",
+    "li-4473553315",
+    "li-4473667402",
+    "li-4485585480",
+    "li-4487227756",
+    "li-4487481369",
+    "li-4488597191",
+    "li-4489202769",
+    "li-4489342033",
+    "li-4489453531",
+    "li-4490418609",
+    "li-4492738169",
+    "li-4494105792",
+    "li-4495849000"
+   ]
+  },
+  {
+   "id": "genai",
+   "label": "LLM application development",
+   "postings": 16,
+   "share": 0.193,
+   "ci95": [
+    0.122,
+    0.29
+   ],
+   "required": 6,
+   "preferred": 4,
+   "mentioned": 6,
+   "employers": 15,
+   "entry": {
+    "postings": 6,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.8,
+    "rest_share": 0.256,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 10
+   },
+   "extraction": {
+    "high": 11,
+    "medium": 5,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4379405201",
+     "class": "preferred",
+     "excerpt": "Interest in Generative AI and agentic AI systems."
+    },
+    {
+     "posting_id": "li-4454663077",
+     "class": "required",
+     "excerpt": "Deep understanding and practical experience with NLP techniques and frameworks, including training and inference of large language models."
+    },
+    {
+     "posting_id": "li-4478777568",
+     "class": "mentioned",
+     "excerpt": "Forged a strategic partnership with Google to equip retailers with cutting-edge generative AI tools."
+    },
+    {
+     "posting_id": "li-4482858588",
+     "class": "mentioned",
+     "excerpt": "Forged a strategic partnership with Google to equip retailers with cutting-edge generative AI tools."
+    },
+    {
+     "posting_id": "li-4488574644",
+     "class": "mentioned",
+     "excerpt": "…lems into data-driven solutions, build and evaluate models, and contribute to next-generation risk prevention systems, including applications of Generative AI and LLM technologies."
+    }
+   ],
+   "posting_ids": [
+    "li-4379405201",
+    "li-4454663077",
+    "li-4478777568",
+    "li-4482858588",
+    "li-4488574644",
+    "li-4489342033",
+    "li-4490422480",
+    "li-4491697786",
+    "li-4491932342",
+    "li-4492031014",
+    "li-4492528835",
+    "li-4493414236",
+    "li-4493537404",
+    "li-4495301416",
+    "li-4495360362",
+    "li-4495572401"
+   ]
+  },
+  {
+   "id": "html_css",
+   "label": "HTML & CSS",
+   "postings": 15,
+   "share": 0.181,
+   "ci95": [
+    0.113,
+    0.277
+   ],
+   "required": 12,
+   "preferred": 3,
+   "mentioned": 0,
+   "employers": 15,
+   "entry": {
+    "postings": 4,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 2.1,
+    "rest_share": 0.087,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 8
+   },
+   "extraction": {
+    "high": 12,
+    "medium": 3,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4416247487",
+     "class": "preferred",
+     "excerpt": "Familiarity with frontend frameworks like reactjs, Javascript, HTML, CSS"
+    },
+    {
+     "posting_id": "li-4481657178",
+     "class": "required",
+     "excerpt": "Good direct experience working with HTML, CSS, JavaScript, jQuery"
+    },
+    {
+     "posting_id": "li-4482858588",
+     "class": "required",
+     "excerpt": "Strong proficiency in JavaScript (ES6+), HTML5, CSS3, and modern UI development practices"
+    },
+    {
+     "posting_id": "li-4484061279",
+     "class": "required",
+     "excerpt": "…ls React 19, Vite 7, React Router 7. oidc-client-ts / react-oidc-context. AG Grid Enterprise. Bootstrap 5 / react-bootstrap. Azure, Docker. Spring Boot API integrations. SCSS/Sass."
+    },
+    {
+     "posting_id": "li-4489929784",
+     "class": "required",
+     "excerpt": "Strong proficiency in HTML5, CSS3, responsive layouts, and modern browser technologies."
+    }
+   ],
+   "posting_ids": [
+    "li-4416247487",
+    "li-4481657178",
+    "li-4482858588",
+    "li-4484061279",
+    "li-4489929784",
+    "li-4490259667",
+    "li-4491647515",
+    "li-4491697786",
+    "li-4493434061",
+    "li-4493537404",
+    "li-4494130057",
+    "li-4494707899",
+    "li-4495015580",
+    "li-4495073707",
+    "li-4495381150"
+   ]
+  },
+  {
+   "id": "frontend_frameworks",
+   "label": "Other frontend frameworks",
+   "postings": 14,
+   "share": 0.169,
+   "ci95": [
+    0.103,
+    0.263
+   ],
+   "required": 10,
+   "preferred": 3,
+   "mentioned": 1,
+   "employers": 14,
+   "entry": {
+    "postings": 7,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 4.1,
+    "rest_share": 0.041,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 7.5
+   },
+   "extraction": {
+    "high": 12,
+    "medium": 2,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4291063782",
+     "class": "preferred",
+     "excerpt": "Preferred Skills: Reactjs or Angularjs"
+    },
+    {
+     "posting_id": "li-4441295095",
+     "class": "required",
+     "excerpt": "…n experience with one or more of the following technologies (Elasticsearch, Kafka, Apache Spark, Logstash, Hadoop/hive, Tensorflow, Kibana, Athena/Presto/BigTable, Angular, React)."
+    },
+    {
+     "posting_id": "li-4469128466",
+     "class": "preferred",
+     "excerpt": "Familiarity with front-end technologies (React, Angular, Vue.js)"
+    },
+    {
+     "posting_id": "li-4479160192",
+     "class": "required",
+     "excerpt": "Experience with Angular"
+    },
+    {
+     "posting_id": "li-4490259667",
+     "class": "required",
+     "excerpt": "…back-end layers. The role requires hands-on experience with Angular, .NET technologies, MS SQL Server, and Microsoft Azure, with responsibility for building reliable applications,…"
+    }
+   ],
+   "posting_ids": [
+    "li-4291063782",
+    "li-4441295095",
+    "li-4469128466",
+    "li-4479160192",
+    "li-4490259667",
+    "li-4490422480",
+    "li-4491647515",
+    "li-4491697786",
+    "li-4493537404",
+    "li-4494130057",
+    "li-4494622084",
+    "li-4494707899",
+    "li-4495360362",
+    "li-4495372442"
+   ]
+  },
+  {
+   "id": "machine_learning",
+   "label": "Machine learning",
+   "postings": 14,
+   "share": 0.169,
+   "ci95": [
+    0.103,
+    0.263
+   ],
+   "required": 5,
+   "preferred": 7,
+   "mentioned": 2,
+   "employers": 14,
+   "entry": {
+    "postings": 5,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.5,
+    "rest_share": 0.333,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 10
+   },
+   "extraction": {
+    "high": 7,
+    "medium": 7,
+    "context_validated": 9,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4291063782",
+     "class": "preferred",
+     "excerpt": "…ferred skill sets:Experience implementing solutions using more advanced iOS platform features including the use Apple Core ML, Augmented reality solutions and voice-based solutions"
+    },
+    {
+     "posting_id": "li-4379405201",
+     "class": "preferred",
+     "excerpt": "Machine Learning & AI"
+    },
+    {
+     "posting_id": "li-4440563800",
+     "class": "required",
+     "excerpt": "Experience with descriptive analytics and a working understanding of machine learning concepts and their practical use."
+    },
+    {
+     "posting_id": "li-4454663077",
+     "class": "required",
+     "excerpt": "Conceptualize, develop, and deploy machine learning models that underpin our NLP, retrieval, ranking, reasoning, dialog and code-generation systems."
+    },
+    {
+     "posting_id": "li-4473667402",
+     "class": "mentioned",
+     "excerpt": "Use technologies such as Java, Hadoop, Cassandra, ERP, machine learning, and open-source frameworks."
+    }
+   ],
+   "posting_ids": [
+    "li-4291063782",
+    "li-4379405201",
+    "li-4440563800",
+    "li-4454663077",
+    "li-4473667402",
+    "li-4474851008",
+    "li-4488574644",
+    "li-4491932342",
+    "li-4492031014",
+    "li-4492528835",
+    "li-4493537404",
+    "li-4495364418",
+    "li-4495572401",
+    "li-4495849000"
+   ]
+  },
+  {
+   "id": "typescript",
+   "label": "TypeScript",
+   "postings": 13,
+   "share": 0.157,
+   "ci95": [
+    0.094,
+    0.25
+   ],
+   "required": 11,
+   "preferred": 1,
+   "mentioned": 1,
+   "employers": 13,
+   "entry": {
+    "postings": 1,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 1.7,
+    "rest_share": 0.092,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 14
+   },
+   "extraction": {
+    "high": 10,
+    "medium": 3,
+    "context_validated": 1,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4291063782",
+     "class": "required",
+     "excerpt": "…gh understanding of React and its core principles, widgets, hooks and Plugin Development Expertise Typescript with a strong understanding of object-oriented programming principles."
+    },
+    {
+     "posting_id": "li-4436986802",
+     "class": "required",
+     "excerpt": "Strong experience with React, TypeScript/JavaScript, RESTful API development, Microservices Architecture, Entity Framework Core, and SQL Server."
+    },
+    {
+     "posting_id": "li-4479160192",
+     "class": "required",
+     "excerpt": "2+ years of experience with JavaScript/TypeScript"
+    },
+    {
+     "posting_id": "li-4484061279",
+     "class": "required",
+     "excerpt": "Required Skills Strong hands-on experience developing production applications with React and TypeScript."
+    },
+    {
+     "posting_id": "li-4486003796",
+     "class": "preferred",
+     "excerpt": "Familiarity with React, TypeScript, and frontend integration concepts."
+    }
+   ],
+   "posting_ids": [
+    "li-4291063782",
+    "li-4436986802",
+    "li-4479160192",
+    "li-4484061279",
+    "li-4486003796",
+    "li-4488935360",
+    "li-4489202769",
+    "li-4489342033",
+    "li-4489929784",
+    "li-4490259667",
+    "li-4490411257",
+    "li-4493434061",
+    "li-4494364945"
+   ]
+  },
+  {
+   "id": "ai_assisted_work",
+   "label": "Working with AI assistants",
+   "postings": 12,
+   "share": 0.145,
+   "ci95": [
+    0.085,
+    0.236
+   ],
+   "required": 5,
+   "preferred": 2,
+   "mentioned": 5,
+   "employers": 11,
+   "entry": {
+    "postings": 2,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 1.3,
+    "rest_share": 0.108,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 10
+   },
+   "extraction": {
+    "high": 8,
+    "medium": 4,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4459237047",
+     "class": "preferred",
+     "excerpt": "Plus: Java / Spring Boot, AI-assisted tools (e.g., GitHub Copilot)"
+    },
+    {
+     "posting_id": "li-4469128466",
+     "class": "required",
+     "excerpt": "Must have worked with AI-assisted development tools (claude, copilot, codex, etc)"
+    },
+    {
+     "posting_id": "li-4478777568",
+     "class": "mentioned",
+     "excerpt": "Forged a strategic partnership with Google to equip retailers with cutting-edge generative AI tools."
+    },
+    {
+     "posting_id": "li-4482858588",
+     "class": "mentioned",
+     "excerpt": "Forged a strategic partnership with Google to equip retailers with cutting-edge generative AI tools."
+    },
+    {
+     "posting_id": "li-4485805396",
+     "class": "required",
+     "excerpt": "Use AI tools for code generation, refactoring, debugging, and test case creation."
+    }
+   ],
+   "posting_ids": [
+    "li-4459237047",
+    "li-4469128466",
+    "li-4478777568",
+    "li-4482858588",
+    "li-4485805396",
+    "li-4489342033",
+    "li-4490259667",
+    "li-4491697786",
+    "li-4492528835",
+    "li-4493414236",
+    "li-4493537404",
+    "li-4495301416"
+   ]
+  },
+  {
+   "id": "business_understanding",
+   "label": "Business logic & domain understanding",
+   "postings": 12,
+   "share": 0.145,
+   "ci95": [
+    0.085,
+    0.236
+   ],
+   "required": 4,
+   "preferred": 0,
+   "mentioned": 8,
+   "employers": 11,
+   "entry": {
+    "postings": 3,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.5,
+    "rest_share": 0.313,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 10.5
+   },
+   "extraction": {
+    "high": 3,
+    "medium": 9,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4291063782",
+     "class": "required",
+     "excerpt": "…ess Process Improvement, Business Process Management (BPM), Business Requirements Analysis, C++ Programming Language, Client Management, Code Review, Coding Standards, Communicatio…"
+    },
+    {
+     "posting_id": "li-4424679245",
+     "class": "mentioned",
+     "excerpt": "Shift Timings: 11 AM to 8 PM or 2 PM to 11 PM IST as per business requirements"
+    },
+    {
+     "posting_id": "li-4434634946",
+     "class": "mentioned",
+     "excerpt": "Learn and apply domain knowledge related to healthcare data, distributed systems, and large-scale cloud platforms."
+    },
+    {
+     "posting_id": "li-4434639696",
+     "class": "mentioned",
+     "excerpt": "Learn and apply domain knowledge related to healthcare data, distributed systems, and large-scale cloud platforms."
+    },
+    {
+     "posting_id": "li-4482858588",
+     "class": "mentioned",
+     "excerpt": "Translate complex business requirements into intuitive and user-friendly interfaces"
+    }
+   ],
+   "posting_ids": [
+    "li-4291063782",
+    "li-4424679245",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4482858588",
+    "li-4488574644",
+    "li-4489094735",
+    "li-4491364869",
+    "li-4491697786",
+    "li-4493414236",
+    "li-4493537404",
+    "li-4494707899"
+   ]
+  },
+  {
+   "id": "etl",
+   "label": "ETL & data pipelines",
+   "postings": 10,
+   "share": 0.12,
+   "ci95": [
+    0.067,
+    0.208
+   ],
+   "required": 3,
+   "preferred": 3,
+   "mentioned": 4,
+   "employers": 9,
+   "entry": {
+    "postings": 0,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.6,
+    "rest_share": 0.21,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 16.5
+   },
+   "extraction": {
+    "high": 9,
+    "medium": 1,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 83 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4311108198",
+     "class": "mentioned",
+     "excerpt": "…ng comprehensive insights into various key aspects of data, data pipelines and data infrastructure across various environments. Our platform empowers data teams to manage products…"
+    },
+    {
+     "posting_id": "li-4434634946",
+     "class": "preferred",
+     "excerpt": "Experience with distributed systems, event-driven architectures, queues, messaging, or data pipelines."
+    },
+    {
+     "posting_id": "li-4434639696",
+     "class": "preferred",
+     "excerpt": "Experience with distributed systems, event-driven architectures, queues, messaging, or data pipelines."
+    },
+    {
+     "posting_id": "li-4440563800",
+     "class": "mentioned",
+     "excerpt": "BI team has four sub-components as Data analysis, ETL, Data Visualization and QA. It manages deliveries through Snowflake, Sisense and Microstrategy as main infrastructure solution…"
+    },
+    {
+     "posting_id": "li-4454663077",
+     "class": "required",
+     "excerpt": "Excellent skills in data processing (SQL, ETL, data warehousing) and experience working with large-scale data systems."
+    }
+   ],
+   "posting_ids": [
+    "li-4311108198",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4440563800",
+    "li-4454663077",
+    "li-4473553315",
+    "li-4483878898",
+    "li-4485585480",
+    "li-4488574644",
+    "li-4495849000"
+   ]
+  },
+  {
+   "id": "data_visualization",
+   "label": "Dashboards & visualisation",
+   "postings": 8,
+   "share": 0.096,
+   "ci95": [
+    0.05,
+    0.179
+   ],
+   "required": 3,
+   "preferred": 2,
+   "mentioned": 3,
+   "employers": 8,
+   "entry": {
+    "postings": 2,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.2,
+    "rest_share": 0.549,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 12.5
+   },
+   "extraction": {
+    "high": 7,
+    "medium": 1,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 83 postings in scope",
+     "only 8 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4434634946",
+     "class": "mentioned",
+     "excerpt": "Improve observability through structured logging, metrics, tracing, alerting, and operational dashboards."
+    },
+    {
+     "posting_id": "li-4440563800",
+     "class": "mentioned",
+     "excerpt": "BI team has four sub-components as Data analysis, ETL, Data Visualization and QA. It manages deliveries through Snowflake, Sisense and Microstrategy as main infrastructure solution…"
+    },
+    {
+     "posting_id": "li-4485585480",
+     "class": "preferred",
+     "excerpt": "…park SQL, Delta tables).Databricks Workflows, Unity Catalog, Auto Loader, and Databricks SQL dashboards. Working experience with Python and with AWS data storage such as Amazon S3."
+    },
+    {
+     "posting_id": "li-4486003796",
+     "class": "preferred",
+     "excerpt": "Exposure to Chart.js and data visualization frameworks is desirable."
+    },
+    {
+     "posting_id": "li-4490422480",
+     "class": "mentioned",
+     "excerpt": "Add logging, metrics, and dashboards to your code, and learn to troubleshoot in production. You'll shadow on-call before taking a rotation"
+    }
+   ],
+   "posting_ids": [
+    "li-4434634946",
+    "li-4440563800",
+    "li-4485585480",
+    "li-4486003796",
+    "li-4490422480",
+    "li-4492031014",
+    "li-4492738169",
+    "li-4495372442"
+   ]
+  },
+  {
+   "id": "data_cleaning",
+   "label": "Data cleaning & validation",
+   "postings": 5,
+   "share": 0.06,
+   "ci95": [
+    0.026,
+    0.133
+   ],
+   "required": 2,
+   "preferred": 1,
+   "mentioned": 2,
+   "employers": 5,
+   "entry": {
+    "postings": 0,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.2,
+    "rest_share": 0.379,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-26",
+    "median_age_days": 10
+   },
+   "extraction": {
+    "high": 5,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 83 postings in scope",
+     "only 5 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4311108198",
+     "class": "required",
+     "excerpt": "…such as scaling and performance issues, cost overruns, and data quality problems by providing operational visibility, proactive alerts, and monitoring reliability across the vario…"
+    },
+    {
+     "posting_id": "li-4469128466",
+     "class": "preferred",
+     "excerpt": "Manage databases and data systems — Design schemas, write efficient queries, manage data integrity, and optimize database performance"
+    },
+    {
+     "posting_id": "li-4485585480",
+     "class": "mentioned",
+     "excerpt": "…g data and reporting workflows with Databricks jobs, Python, and Power Automate. Ensuring data accuracy through validation, reconciliation, and monitoring across analytics datasets"
+    },
+    {
+     "posting_id": "li-4486979636",
+     "class": "mentioned",
+     "excerpt": "Work with databases (SQL/NoSQL) to ensure data integrity, security, and performance."
+    },
+    {
+     "posting_id": "li-4487481369",
+     "class": "required",
+     "excerpt": "…ew, and troubleshoot SQL queries using Oracle SQL, ensuring data integrity and efficient data access. 6. Configure JDBC and Spring datasource for robust database connectivity and t…"
+    }
+   ],
+   "posting_ids": [
+    "li-4311108198",
+    "li-4469128466",
+    "li-4485585480",
+    "li-4486979636",
+    "li-4487481369"
+   ]
+  },
+  {
+   "id": "data_modeling",
+   "label": "Data modelling",
+   "postings": 5,
+   "share": 0.06,
+   "ci95": [
+    0.026,
+    0.133
+   ],
+   "required": 3,
+   "preferred": 0,
+   "mentioned": 2,
+   "employers": 5,
+   "entry": {
+    "postings": 0,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.5,
+    "rest_share": 0.123,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-19",
+    "median_age_days": 14
+   },
+   "extraction": {
+    "high": 4,
+    "medium": 1,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 83 postings in scope",
+     "only 5 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4220088070",
+     "class": "mentioned",
+     "excerpt": "Work with relational data stores, especially PostgreSQL, and contribute to data modelling."
+    },
+    {
+     "posting_id": "li-4485805396",
+     "class": "mentioned",
+     "excerpt": "Work with relational and NoSQL databases, ensuring efficient data modelling, query optimization, and performance."
+    },
+    {
+     "posting_id": "li-4488597191",
+     "class": "required",
+     "excerpt": "Deep understanding of CRUD operations, data modeling, and query optimization."
+    },
+    {
+     "posting_id": "li-4490257895",
+     "class": "required",
+     "excerpt": "Working knowledge of databases, data modelling, and writing efficient queries."
+    },
+    {
+     "posting_id": "li-4492738169",
+     "class": "required",
+     "excerpt": "Working knowledge of NoSQL data modeling, querying, indexing, consistency, and performance; Elasticsearch/OpenSearch experience is valuable."
+    }
+   ],
+   "posting_ids": [
+    "li-4220088070",
+    "li-4485805396",
+    "li-4488597191",
+    "li-4490257895",
+    "li-4492738169"
+   ]
+  },
+  {
+   "id": "statistics",
+   "label": "Statistics",
+   "postings": 5,
+   "share": 0.06,
+   "ci95": [
+    0.026,
+    0.133
+   ],
+   "required": 1,
+   "preferred": 1,
+   "mentioned": 3,
+   "employers": 5,
+   "entry": {
+    "postings": 0,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.2,
+    "rest_share": 0.292,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 15
+   },
+   "extraction": {
+    "high": 3,
+    "medium": 2,
+    "context_validated": 1,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 83 postings in scope",
+     "only 5 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4440563800",
+     "class": "mentioned",
+     "excerpt": "Apply statistical methods to evaluate changes and experiments, and explain the strength and limits of your findings."
+    },
+    {
+     "posting_id": "li-4454663077",
+     "class": "required",
+     "excerpt": "Implement A/B testing and other statistical methods to validate the effectiveness of models. Ensure the integrity and robustness of ML solutions by developing automated testing and…"
+    },
+    {
+     "posting_id": "li-4488574644",
+     "class": "mentioned",
+     "excerpt": "Do you want to join an innovative team applying machine learning and advanced statistical techniques to protect Amazon customers and enable a trusted eCommerce experience?"
+    },
+    {
+     "posting_id": "li-4492031014",
+     "class": "preferred",
+     "excerpt": "…eferred: Concentration in a quantitative discipline such as Statistics, Mathematics, Engineering, Computer Science, Econometrics, Business Administration, Finance, Business Analyti…"
+    },
+    {
+     "posting_id": "li-4495849000",
+     "class": "mentioned",
+     "excerpt": "Selects appropriate machine learning algorithms and techniques for specific tasks, such as classification, regression, clustering, or recommendation."
+    }
+   ],
+   "posting_ids": [
+    "li-4440563800",
+    "li-4454663077",
+    "li-4488574644",
+    "li-4492031014",
+    "li-4495849000"
+   ]
+  },
+  {
+   "id": "math",
+   "label": "Mathematics",
+   "postings": 4,
+   "share": 0.048,
+   "ci95": [
+    0.019,
+    0.117
+   ],
+   "required": 0,
+   "preferred": 2,
+   "mentioned": 2,
+   "employers": 4,
+   "entry": {
+    "postings": 1,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 1.2,
+    "rest_share": 0.041,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 8.5
+   },
+   "extraction": {
+    "high": 3,
+    "medium": 1,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 83 postings in scope",
+     "only 4 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4440563800",
+     "class": "mentioned",
+     "excerpt": "A sound foundation in mathematics and statistics, with the ability to choose and apply appropriate methods to real problems."
+    },
+    {
+     "posting_id": "li-4492031014",
+     "class": "preferred",
+     "excerpt": "…centration in a quantitative discipline such as Statistics, Mathematics, Engineering, Computer Science, Econometrics, Business Administration, Finance, Business Analytics, or Marke…"
+    },
+    {
+     "posting_id": "li-4494627599",
+     "class": "preferred",
+     "excerpt": "Experience in optimization mathematics such as linear programming and nonlinear optimization."
+    },
+    {
+     "posting_id": "li-4495849000",
+     "class": "mentioned",
+     "excerpt": "Four-year or Graduate Degree in Computer Science, Statistics, Mathematics, Data Science, or any other related discipline or commensurate work experience or demonstrated competence."
+    }
+   ],
+   "posting_ids": [
+    "li-4440563800",
+    "li-4492031014",
+    "li-4494627599",
+    "li-4495849000"
+   ]
+  },
+  {
+   "id": "dl_frameworks",
+   "label": "PyTorch / TensorFlow",
+   "postings": 3,
+   "share": 0.036,
+   "ci95": [
+    0.012,
+    0.101
+   ],
+   "required": 2,
+   "preferred": 1,
+   "mentioned": 0,
+   "employers": 3,
+   "entry": {
+    "postings": 1,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.3,
+    "rest_share": 0.138,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 8
+   },
+   "extraction": {
+    "high": 2,
+    "medium": 1,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 83 postings in scope",
+     "only 3 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4441295095",
+     "class": "required",
+     "excerpt": "…n experience with one or more of the following technologies (Elasticsearch, Kafka, Apache Spark, Logstash, Hadoop/hive, Tensorflow, Kibana, Athena/Presto/BigTable, Angular, React)."
+    },
+    {
+     "posting_id": "li-4454663077",
+     "class": "required",
+     "excerpt": "Proficiency in Python and experience with ML libraries such as TensorFlow or PyTorch."
+    },
+    {
+     "posting_id": "li-4495849000",
+     "class": "preferred",
+     "excerpt": "PyTorch (Machine Learning Library)"
+    }
+   ],
+   "posting_ids": [
+    "li-4441295095",
+    "li-4454663077",
+    "li-4495849000"
+   ]
+  },
+  {
+   "id": "nlp",
+   "label": "NLP",
+   "postings": 3,
+   "share": 0.036,
+   "ci95": [
+    0.012,
+    0.101
+   ],
+   "required": 2,
+   "preferred": 1,
+   "mentioned": 0,
+   "employers": 3,
+   "entry": {
+    "postings": 1,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.4,
+    "rest_share": 0.082,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 3
+   },
+   "extraction": {
+    "high": 3,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 83 postings in scope",
+     "only 3 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4454663077",
+     "class": "required",
+     "excerpt": "Conceptualize, develop, and deploy machine learning models that underpin our NLP, retrieval, ranking, reasoning, dialog and code-generation systems."
+    },
+    {
+     "posting_id": "li-4495572401",
+     "class": "required",
+     "excerpt": "Basic understanding of Generative AI, LLMs, NLP, and machine learning concepts"
+    },
+    {
+     "posting_id": "li-4495849000",
+     "class": "preferred",
+     "excerpt": "Natural Language Processing"
+    }
+   ],
+   "posting_ids": [
+    "li-4454663077",
+    "li-4495572401",
+    "li-4495849000"
+   ]
+  },
+  {
+   "id": "excel",
+   "label": "Excel / Spreadsheets",
+   "postings": 2,
+   "share": 0.024,
+   "ci95": [
+    0.007,
+    0.084
+   ],
+   "required": 0,
+   "preferred": 1,
+   "mentioned": 1,
+   "employers": 2,
+   "entry": {
+    "postings": 0,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.1,
+    "rest_share": 0.272,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-26",
+    "median_age_days": 8
+   },
+   "extraction": {
+    "high": 1,
+    "medium": 1,
+    "context_validated": 2,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 83 postings in scope",
+     "only 2 supporting postings",
+     "most mentions come from patterns or context-validated ambiguous aliases",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4485585480",
+     "class": "mentioned",
+     "excerpt": "…Supporting data pipelines and ETL/ELT processes that feed analytics and reporting, including data on Amazon S3. Developing dashboards and reports using Power BI, Tableau, and Excel"
+    },
+    {
+     "posting_id": "li-4492031014",
+     "class": "preferred",
+     "excerpt": "…0-3 years (post-graduates) of relevant experience in data analytics, business intelligence, and reporting solutions, with exposure to tools like Excel, Alteryx, Tableau and Python"
+    }
+   ],
+   "posting_ids": [
+    "li-4485585480",
+    "li-4492031014"
+   ]
+  },
+  {
+   "id": "ml.feature_engineering",
+   "label": "Feature engineering",
+   "postings": 2,
+   "share": 0.024,
+   "ci95": [
+    0.007,
+    0.084
+   ],
+   "required": 1,
+   "preferred": 0,
+   "mentioned": 1,
+   "employers": 2,
+   "entry": {
+    "postings": 0,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.3,
+    "rest_share": 0.082,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 9
+   },
+   "extraction": {
+    "high": 2,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 83 postings in scope",
+     "only 2 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4454663077",
+     "class": "required",
+     "excerpt": "Work across the complete lifecycle of ML model development, including problem definition, data exploration, feature engineering, model training, validation, and deployment."
+    },
+    {
+     "posting_id": "li-4495849000",
+     "class": "mentioned",
+     "excerpt": "Performs feature engineering to extract relevant information from raw data, improving model performance."
+    }
+   ],
+   "posting_ids": [
+    "li-4454663077",
+    "li-4495849000"
+   ]
+  },
+  {
+   "id": "mlops",
+   "label": "MLOps & deployment",
+   "postings": 2,
+   "share": 0.024,
+   "ci95": [
+    0.007,
+    0.084
+   ],
+   "required": 2,
+   "preferred": 0,
+   "mentioned": 0,
+   "employers": 2,
+   "entry": {
+    "postings": 1,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.2,
+    "rest_share": 0.144,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-22",
+    "median_age_days": 11.5
+   },
+   "extraction": {
+    "high": 2,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 83 postings in scope",
+     "only 2 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4454663077",
+     "class": "required",
+     "excerpt": "Experience with machine learning model lifecycle management tools, and an understanding of MLOps principles and best practices."
+    },
+    {
+     "posting_id": "li-4493537404",
+     "class": "required",
+     "excerpt": "…nstrated experience using AWS AI/ML services such as Amazon SageMaker, Amazon Bedrock, and AgentCore through academic projects, internships, hackathons, or professional experience."
+    }
+   ],
+   "posting_ids": [
+    "li-4454663077",
+    "li-4493537404"
+   ]
+  },
+  {
+   "id": "power_bi",
+   "label": "Power BI",
+   "postings": 2,
+   "share": 0.024,
+   "ci95": [
+    0.007,
+    0.084
+   ],
+   "required": 1,
+   "preferred": 1,
+   "mentioned": 0,
+   "employers": 2,
+   "entry": {
+    "postings": 0,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.1,
+    "rest_share": 0.349,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-26",
+    "median_age_days": 8
+   },
+   "extraction": {
+    "high": 2,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 83 postings in scope",
+     "only 2 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4485585480",
+     "class": "preferred",
+     "excerpt": "…Databricks Certified Data Analyst Associate, Databricks Certified Data Engineer Associate, AWS Certified Cloud Practitioner, Microsoft Power BI Data Analyst certification (PL-300),"
+    },
+    {
+     "posting_id": "li-4492031014",
+     "class": "required",
+     "excerpt": "Applies and builds technical expertise of Data Visualization and Data Analysis (EDA) tools like Alteryx, Python, SQL ,Tableau, Power BI etc."
+    }
+   ],
+   "posting_ids": [
+    "li-4485585480",
+    "li-4492031014"
+   ]
+  },
+  {
+   "id": "tableau",
+   "label": "Tableau",
+   "postings": 2,
+   "share": 0.024,
+   "ci95": [
+    0.007,
+    0.084
+   ],
+   "required": 1,
+   "preferred": 0,
+   "mentioned": 1,
+   "employers": 2,
+   "entry": {
+    "postings": 0,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.1,
+    "rest_share": 0.277,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-26",
+    "median_age_days": 8
+   },
+   "extraction": {
+    "high": 2,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 83 postings in scope",
+     "only 2 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4485585480",
+     "class": "mentioned",
+     "excerpt": "…Supporting data pipelines and ETL/ELT processes that feed analytics and reporting, including data on Amazon S3. Developing dashboards and reports using Power BI, Tableau, and Excel"
+    },
+    {
+     "posting_id": "li-4492031014",
+     "class": "required",
+     "excerpt": "Applies and builds technical expertise of Data Visualization and Data Analysis (EDA) tools like Alteryx, Python, SQL ,Tableau, Power BI etc."
+    }
+   ],
+   "posting_ids": [
+    "li-4485585480",
+    "li-4492031014"
+   ]
+  },
+  {
+   "id": "deep_learning",
+   "label": "Deep learning",
+   "postings": 1,
+   "share": 0.012,
+   "ci95": [
+    0.002,
+    0.065
+   ],
+   "required": 0,
+   "preferred": 1,
+   "mentioned": 0,
+   "employers": 1,
+   "entry": {
+    "postings": 0,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.1,
+    "rest_share": 0.133,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 3
+   },
+   "extraction": {
+    "high": 1,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 83 postings in scope",
+     "only 1 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4495849000",
+     "class": "preferred",
+     "excerpt": "Deep Learning"
+    }
+   ],
+   "posting_ids": [
+    "li-4495849000"
+   ]
+  },
+  {
+   "id": "pandas",
+   "label": "Pandas / NumPy",
+   "postings": 1,
+   "share": 0.012,
+   "ci95": [
+    0.002,
+    0.065
+   ],
+   "required": 0,
+   "preferred": 1,
+   "mentioned": 0,
+   "employers": 1,
+   "entry": {
+    "postings": 0,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.1,
+    "rest_share": 0.092,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-18",
+    "median_age_days": 12
+   },
+   "extraction": {
+    "high": 1,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 83 postings in scope",
+     "only 1 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4492031014",
+     "class": "preferred",
+     "excerpt": "Familiarity with basic features of data visualization tools (e.g., Tableau, Power BI) and analytics frameworks (e.g., Pandas, NumPy), with a focus on learning and development."
+    }
+   ],
+   "posting_ids": [
+    "li-4492031014"
+   ]
+  },
+  {
+   "id": "r_lang",
+   "label": "R",
+   "postings": 1,
+   "share": 0.012,
+   "ci95": [
+    0.002,
+    0.065
+   ],
+   "required": 0,
+   "preferred": 0,
+   "mentioned": 1,
+   "employers": 1,
+   "entry": {
+    "postings": 0,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.1,
+    "rest_share": 0.128,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-12",
+    "median_age_days": 18
+   },
+   "extraction": {
+    "high": 0,
+    "medium": 1,
+    "context_validated": 2,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 83 postings in scope",
+     "only 1 supporting postings",
+     "most mentions come from patterns or context-validated ambiguous aliases",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4440563800",
+     "class": "mentioned",
+     "excerpt": "…ies through Snowflake, Sisense and Microstrategy as main infrastructure solutions. Other technologies including Python, R, Airflow are also used in ETL, QA and data visualizations."
+    }
+   ],
+   "posting_ids": [
+    "li-4440563800"
+   ]
+  },
+  {
+   "id": "scikit_learn",
+   "label": "scikit-learn",
+   "postings": 1,
+   "share": 0.012,
+   "ci95": [
+    0.002,
+    0.065
+   ],
+   "required": 0,
+   "preferred": 1,
+   "mentioned": 0,
+   "employers": 1,
+   "entry": {
+    "postings": 0,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.1,
+    "rest_share": 0.097,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 3
+   },
+   "extraction": {
+    "high": 1,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 83 postings in scope",
+     "only 1 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4495849000",
+     "class": "preferred",
+     "excerpt": "Scikit-learn (Machine Learning Library)"
+    }
+   ],
+   "posting_ids": [
+    "li-4495849000"
+   ]
+  },
+  {
+   "id": "sql.window_functions",
+   "label": "SQL window functions",
+   "postings": 1,
+   "share": 0.012,
+   "ci95": [
+    0.002,
+    0.065
+   ],
+   "required": 0,
+   "preferred": 1,
+   "mentioned": 0,
+   "employers": 1,
+   "entry": {
+    "postings": 0,
+    "n": 18,
+    "share": null
+   },
+   "lift": {
+    "value": 0.6,
+    "rest_share": 0.021,
+    "rest_n": 195,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-26",
+    "median_age_days": 4
+   },
+   "extraction": {
+    "high": 1,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 83 postings in scope",
+     "only 1 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4485585480",
+     "class": "preferred",
+     "excerpt": "Strong SQL: joins, subqueries, CTEs, window functions, aggregations, and query optimization, on SQL Server or another relational database. Hands-on Databricks experience: notebooks…"
+    }
+   ],
+   "posting_ids": [
+    "li-4485585480"
+   ]
+  }
+ ],
+ "cooccurrence": [
+  {
+   "a": "rest_api",
+   "b": "cloud",
+   "both": 48,
+   "a_postings": 65,
+   "p_b_given_a": 0.738
+  },
+  {
+   "a": "rest_api",
+   "b": "devops",
+   "both": 46,
+   "a_postings": 65,
+   "p_b_given_a": 0.708
+  },
+  {
+   "a": "rest_api",
+   "b": "sql",
+   "both": 44,
+   "a_postings": 65,
+   "p_b_given_a": 0.677
+  },
+  {
+   "a": "sql",
+   "b": "rest_api",
+   "both": 44,
+   "a_postings": 54,
+   "p_b_given_a": 0.815
+  },
+  {
+   "a": "sql",
+   "b": "databases",
+   "both": 42,
+   "a_postings": 54,
+   "p_b_given_a": 0.778
+  },
+  {
+   "a": "sql",
+   "b": "cloud",
+   "both": 37,
+   "a_postings": 54,
+   "p_b_given_a": 0.685
+  },
+  {
+   "a": "cloud",
+   "b": "rest_api",
+   "both": 48,
+   "a_postings": 53,
+   "p_b_given_a": 0.906
+  },
+  {
+   "a": "cloud",
+   "b": "devops",
+   "both": 39,
+   "a_postings": 53,
+   "p_b_given_a": 0.736
+  },
+  {
+   "a": "cloud",
+   "b": "sql",
+   "both": 37,
+   "a_postings": 53,
+   "p_b_given_a": 0.698
+  },
+  {
+   "a": "devops",
+   "b": "rest_api",
+   "both": 46,
+   "a_postings": 51,
+   "p_b_given_a": 0.902
+  },
+  {
+   "a": "devops",
+   "b": "cloud",
+   "both": 39,
+   "a_postings": 51,
+   "p_b_given_a": 0.765
+  },
+  {
+   "a": "devops",
+   "b": "sql",
+   "both": 34,
+   "a_postings": 51,
+   "p_b_given_a": 0.667
+  },
+  {
+   "a": "databases",
+   "b": "rest_api",
+   "both": 43,
+   "a_postings": 50,
+   "p_b_given_a": 0.86
+  },
+  {
+   "a": "databases",
+   "b": "sql",
+   "both": 42,
+   "a_postings": 50,
+   "p_b_given_a": 0.84
+  },
+  {
+   "a": "databases",
+   "b": "cloud",
+   "both": 35,
+   "a_postings": 50,
+   "p_b_given_a": 0.7
+  },
+  {
+   "a": "problem_solving",
+   "b": "rest_api",
+   "both": 39,
+   "a_postings": 47,
+   "p_b_given_a": 0.83
+  },
+  {
+   "a": "problem_solving",
+   "b": "sql",
+   "both": 36,
+   "a_postings": 47,
+   "p_b_given_a": 0.766
+  },
+  {
+   "a": "problem_solving",
+   "b": "databases",
+   "both": 33,
+   "a_postings": 47,
+   "p_b_given_a": 0.702
+  },
+  {
+   "a": "communication",
+   "b": "rest_api",
+   "both": 37,
+   "a_postings": 43,
+   "p_b_given_a": 0.86
+  },
+  {
+   "a": "communication",
+   "b": "sql",
+   "both": 32,
+   "a_postings": 43,
+   "p_b_given_a": 0.744
+  },
+  {
+   "a": "communication",
+   "b": "databases",
+   "both": 30,
+   "a_postings": 43,
+   "p_b_given_a": 0.698
+  },
+  {
+   "a": "java",
+   "b": "rest_api",
+   "both": 36,
+   "a_postings": 43,
+   "p_b_given_a": 0.837
+  },
+  {
+   "a": "java",
+   "b": "sql",
+   "both": 31,
+   "a_postings": 43,
+   "p_b_given_a": 0.721
+  },
+  {
+   "a": "java",
+   "b": "cloud",
+   "both": 30,
+   "a_postings": 43,
+   "p_b_given_a": 0.698
+  },
+  {
+   "a": "nosql",
+   "b": "rest_api",
+   "both": 31,
+   "a_postings": 36,
+   "p_b_given_a": 0.861
+  },
+  {
+   "a": "nosql",
+   "b": "sql",
+   "both": 29,
+   "a_postings": 36,
+   "p_b_given_a": 0.806
+  },
+  {
+   "a": "nosql",
+   "b": "cloud",
+   "both": 28,
+   "a_postings": 36,
+   "p_b_given_a": 0.778
+  },
+  {
+   "a": "backend_languages",
+   "b": "rest_api",
+   "both": 25,
+   "a_postings": 34,
+   "p_b_given_a": 0.735
+  },
+  {
+   "a": "backend_languages",
+   "b": "sql",
+   "both": 23,
+   "a_postings": 34,
+   "p_b_given_a": 0.676
+  },
+  {
+   "a": "backend_languages",
+   "b": "cloud",
+   "both": 22,
+   "a_postings": 34,
+   "p_b_given_a": 0.647
+  },
+  {
+   "a": "agile",
+   "b": "rest_api",
+   "both": 27,
+   "a_postings": 33,
+   "p_b_given_a": 0.818
+  },
+  {
+   "a": "agile",
+   "b": "cloud",
+   "both": 24,
+   "a_postings": 33,
+   "p_b_given_a": 0.727
+  },
+  {
+   "a": "agile",
+   "b": "devops",
+   "both": 24,
+   "a_postings": 33,
+   "p_b_given_a": 0.727
+  },
+  {
+   "a": "git",
+   "b": "rest_api",
+   "both": 29,
+   "a_postings": 31,
+   "p_b_given_a": 0.935
+  },
+  {
+   "a": "git",
+   "b": "cloud",
+   "both": 24,
+   "a_postings": 31,
+   "p_b_given_a": 0.774
+  },
+  {
+   "a": "git",
+   "b": "databases",
+   "both": 24,
+   "a_postings": 31,
+   "p_b_given_a": 0.774
+  },
+  {
+   "a": "python",
+   "b": "sql",
+   "both": 20,
+   "a_postings": 29,
+   "p_b_given_a": 0.69
+  },
+  {
+   "a": "python",
+   "b": "cloud",
+   "both": 19,
+   "a_postings": 29,
+   "p_b_given_a": 0.655
+  },
+  {
+   "a": "python",
+   "b": "backend_languages",
+   "both": 18,
+   "a_postings": 29,
+   "p_b_given_a": 0.621
+  },
+  {
+   "a": "spring",
+   "b": "rest_api",
+   "both": 25,
+   "a_postings": 25,
+   "p_b_given_a": 1
+  },
+  {
+   "a": "spring",
+   "b": "java",
+   "both": 24,
+   "a_postings": 25,
+   "p_b_given_a": 0.96
+  },
+  {
+   "a": "spring",
+   "b": "devops",
+   "both": 20,
+   "a_postings": 25,
+   "p_b_given_a": 0.8
+  },
+  {
+   "a": "testing",
+   "b": "rest_api",
+   "both": 23,
+   "a_postings": 25,
+   "p_b_given_a": 0.92
+  },
+  {
+   "a": "testing",
+   "b": "devops",
+   "both": 20,
+   "a_postings": 25,
+   "p_b_given_a": 0.8
+  },
+  {
+   "a": "testing",
+   "b": "communication",
+   "both": 16,
+   "a_postings": 25,
+   "p_b_given_a": 0.64
+  },
+  {
+   "a": "oop",
+   "b": "rest_api",
+   "both": 21,
+   "a_postings": 24,
+   "p_b_given_a": 0.875
+  },
+  {
+   "a": "oop",
+   "b": "databases",
+   "both": 19,
+   "a_postings": 24,
+   "p_b_given_a": 0.792
+  },
+  {
+   "a": "oop",
+   "b": "java",
+   "both": 19,
+   "a_postings": 24,
+   "p_b_given_a": 0.792
+  },
+  {
+   "a": "react",
+   "b": "rest_api",
+   "both": 22,
+   "a_postings": 24,
+   "p_b_given_a": 0.917
+  },
+  {
+   "a": "react",
+   "b": "devops",
+   "both": 19,
+   "a_postings": 24,
+   "p_b_given_a": 0.792
+  },
+  {
+   "a": "react",
+   "b": "cloud",
+   "both": 18,
+   "a_postings": 24,
+   "p_b_given_a": 0.75
+  },
+  {
+   "a": "system_design",
+   "b": "rest_api",
+   "both": 20,
+   "a_postings": 23,
+   "p_b_given_a": 0.87
+  },
+  {
+   "a": "system_design",
+   "b": "cloud",
+   "both": 18,
+   "a_postings": 23,
+   "p_b_given_a": 0.783
+  },
+  {
+   "a": "system_design",
+   "b": "nosql",
+   "both": 16,
+   "a_postings": 23,
+   "p_b_given_a": 0.696
+  },
+  {
+   "a": "dsa",
+   "b": "java",
+   "both": 17,
+   "a_postings": 22,
+   "p_b_given_a": 0.773
+  },
+  {
+   "a": "dsa",
+   "b": "rest_api",
+   "both": 15,
+   "a_postings": 22,
+   "p_b_given_a": 0.682
+  },
+  {
+   "a": "dsa",
+   "b": "cloud",
+   "both": 14,
+   "a_postings": 22,
+   "p_b_given_a": 0.636
+  },
+  {
+   "a": "javascript",
+   "b": "rest_api",
+   "both": 18,
+   "a_postings": 22,
+   "p_b_given_a": 0.818
+  },
+  {
+   "a": "javascript",
+   "b": "cloud",
+   "both": 15,
+   "a_postings": 22,
+   "p_b_given_a": 0.682
+  },
+  {
+   "a": "javascript",
+   "b": "devops",
+   "both": 15,
+   "a_postings": 22,
+   "p_b_given_a": 0.682
+  },
+  {
+   "a": "nodejs",
+   "b": "rest_api",
+   "both": 18,
+   "a_postings": 22,
+   "p_b_given_a": 0.818
+  },
+  {
+   "a": "nodejs",
+   "b": "devops",
+   "both": 16,
+   "a_postings": 22,
+   "p_b_given_a": 0.727
+  },
+  {
+   "a": "nodejs",
+   "b": "sql",
+   "both": 16,
+   "a_postings": 22,
+   "p_b_given_a": 0.727
+  },
+  {
+   "a": "databases.relational",
+   "b": "sql",
+   "both": 19,
+   "a_postings": 21,
+   "p_b_given_a": 0.905
+  },
+  {
+   "a": "databases.relational",
+   "b": "databases",
+   "both": 16,
+   "a_postings": 21,
+   "p_b_given_a": 0.762
+  },
+  {
+   "a": "databases.relational",
+   "b": "rest_api",
+   "both": 16,
+   "a_postings": 21,
+   "p_b_given_a": 0.762
+  },
+  {
+   "a": "sql.query_optimisation",
+   "b": "databases",
+   "both": 19,
+   "a_postings": 21,
+   "p_b_given_a": 0.905
+  },
+  {
+   "a": "sql.query_optimisation",
+   "b": "sql",
+   "both": 19,
+   "a_postings": 21,
+   "p_b_given_a": 0.905
+  },
+  {
+   "a": "sql.query_optimisation",
+   "b": "rest_api",
+   "both": 18,
+   "a_postings": 21,
+   "p_b_given_a": 0.857
+  },
+  {
+   "a": "big_data",
+   "b": "cloud",
+   "both": 16,
+   "a_postings": 18,
+   "p_b_given_a": 0.889
+  },
+  {
+   "a": "big_data",
+   "b": "rest_api",
+   "both": 15,
+   "a_postings": 18,
+   "p_b_given_a": 0.833
+  },
+  {
+   "a": "big_data",
+   "b": "databases",
+   "both": 14,
+   "a_postings": 18,
+   "p_b_given_a": 0.778
+  },
+  {
+   "a": "genai",
+   "b": "sql",
+   "both": 12,
+   "a_postings": 16,
+   "p_b_given_a": 0.75
+  },
+  {
+   "a": "genai",
+   "b": "dsa",
+   "both": 11,
+   "a_postings": 16,
+   "p_b_given_a": 0.688
+  },
+  {
+   "a": "genai",
+   "b": "python",
+   "both": 11,
+   "a_postings": 16,
+   "p_b_given_a": 0.688
+  },
+  {
+   "a": "html_css",
+   "b": "rest_api",
+   "both": 15,
+   "a_postings": 15,
+   "p_b_given_a": 1
+  },
+  {
+   "a": "html_css",
+   "b": "react",
+   "both": 13,
+   "a_postings": 15,
+   "p_b_given_a": 0.867
+  },
+  {
+   "a": "html_css",
+   "b": "javascript",
+   "both": 12,
+   "a_postings": 15,
+   "p_b_given_a": 0.8
+  },
+  {
+   "a": "frontend_frameworks",
+   "b": "react",
+   "both": 12,
+   "a_postings": 14,
+   "p_b_given_a": 0.857
+  },
+  {
+   "a": "frontend_frameworks",
+   "b": "rest_api",
+   "both": 12,
+   "a_postings": 14,
+   "p_b_given_a": 0.857
+  },
+  {
+   "a": "frontend_frameworks",
+   "b": "cloud",
+   "both": 10,
+   "a_postings": 14,
+   "p_b_given_a": 0.714
+  },
+  {
+   "a": "machine_learning",
+   "b": "python",
+   "both": 11,
+   "a_postings": 14,
+   "p_b_given_a": 0.786
+  },
+  {
+   "a": "machine_learning",
+   "b": "sql",
+   "both": 10,
+   "a_postings": 14,
+   "p_b_given_a": 0.714
+  },
+  {
+   "a": "machine_learning",
+   "b": "backend_languages",
+   "both": 9,
+   "a_postings": 14,
+   "p_b_given_a": 0.643
+  },
+  {
+   "a": "typescript",
+   "b": "devops",
+   "both": 10,
+   "a_postings": 13,
+   "p_b_given_a": 0.769
+  },
+  {
+   "a": "typescript",
+   "b": "rest_api",
+   "both": 10,
+   "a_postings": 13,
+   "p_b_given_a": 0.769
+  },
+  {
+   "a": "typescript",
+   "b": "cloud",
+   "both": 9,
+   "a_postings": 13,
+   "p_b_given_a": 0.692
+  },
+  {
+   "a": "ai_assisted_work",
+   "b": "rest_api",
+   "both": 11,
+   "a_postings": 12,
+   "p_b_given_a": 0.917
+  },
+  {
+   "a": "ai_assisted_work",
+   "b": "sql",
+   "both": 10,
+   "a_postings": 12,
+   "p_b_given_a": 0.833
+  },
+  {
+   "a": "ai_assisted_work",
+   "b": "cloud",
+   "both": 8,
+   "a_postings": 12,
+   "p_b_given_a": 0.667
+  },
+  {
+   "a": "business_understanding",
+   "b": "devops",
+   "both": 10,
+   "a_postings": 12,
+   "p_b_given_a": 0.833
+  },
+  {
+   "a": "business_understanding",
+   "b": "rest_api",
+   "both": 10,
+   "a_postings": 12,
+   "p_b_given_a": 0.833
+  },
+  {
+   "a": "business_understanding",
+   "b": "databases",
+   "both": 9,
+   "a_postings": 12,
+   "p_b_given_a": 0.75
+  },
+  {
+   "a": "etl",
+   "b": "cloud",
+   "both": 7,
+   "a_postings": 10,
+   "p_b_given_a": 0.7
+  },
+  {
+   "a": "etl",
+   "b": "problem_solving",
+   "both": 7,
+   "a_postings": 10,
+   "p_b_given_a": 0.7
+  },
+  {
+   "a": "etl",
+   "b": "python",
+   "both": 6,
+   "a_postings": 10,
+   "p_b_given_a": 0.6
+  }
+ ],
+ "cities": [
+  {
+   "city": "Bengaluru",
+   "n": 22,
+   "displayable": true,
+   "top": [
+    {
+     "id": "rest_api",
+     "postings": 14,
+     "share": 0.636
+    },
+    {
+     "id": "sql",
+     "postings": 13,
+     "share": 0.591
+    },
+    {
+     "id": "cloud",
+     "postings": 12,
+     "share": 0.545
+    },
+    {
+     "id": "devops",
+     "postings": 12,
+     "share": 0.545
+    },
+    {
+     "id": "databases",
+     "postings": 12,
+     "share": 0.545
+    },
+    {
+     "id": "communication",
+     "postings": 12,
+     "share": 0.545
+    },
+    {
+     "id": "backend_languages",
+     "postings": 12,
+     "share": 0.545
+    },
+    {
+     "id": "java",
+     "postings": 11,
+     "share": 0.5
+    },
+    {
+     "id": "python",
+     "postings": 11,
+     "share": 0.5
+    },
+    {
+     "id": "problem_solving",
+     "postings": 10,
+     "share": 0.455
+    }
+   ]
+  },
+  {
+   "city": "Chennai",
+   "n": 13,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Pune",
+   "n": 13,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Hyderabad",
+   "n": 6,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Gurugram",
+   "n": 5,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Mumbai",
+   "n": 4,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Noida",
+   "n": 4,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Jaipur",
+   "n": 3,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Kochi",
+   "n": 3,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Delhi",
+   "n": 2,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Indore",
+   "n": 2,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Ahmedabad",
+   "n": 1,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Bhopal",
+   "n": 1,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Coimbatore",
+   "n": 1,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Faridabad",
+   "n": 1,
+   "displayable": false,
+   "top": []
+  }
+ ],
+ "priority_weights": [
+  {
+   "skill": "rest_api",
+   "label": "REST APIs & HTTP",
+   "weight": 69,
+   "band": "High",
+   "support": 65,
+   "jd_ids": [
+    "li-4220088070",
+    "li-4311108198",
+    "li-4411192816",
+    "li-4416247487",
+    "li-4424679245",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4436986802",
+    "li-4441295095",
+    "li-4446993670",
+    "li-4459237047",
+    "li-4469128466",
+    "li-4473553315",
+    "li-4474851008",
+    "li-4475871063",
+    "li-4478477143",
+    "li-4478777568",
+    "li-4481657178",
+    "li-4482858588",
+    "li-4483878898",
+    "li-4484061279",
+    "li-4485805396",
+    "li-4486003796",
+    "li-4486979636",
+    "li-4487227756",
+    "li-4487346252",
+    "li-4487481369",
+    "li-4488539374",
+    "li-4488597191",
+    "li-4488935360",
+    "li-4489094735",
+    "li-4489342033",
+    "li-4489453531",
+    "li-4489929784",
+    "li-4490257895",
+    "li-4490259667",
+    "li-4490411257",
+    "li-4490418609",
+    "li-4490422480",
+    "li-4490589859",
+    "li-4490592301",
+    "li-4491364869",
+    "li-4491647515",
+    "li-4491697786",
+    "li-4491932342",
+    "li-4492528835",
+    "li-4492656640",
+    "li-4492738169",
+    "li-4493414236",
+    "li-4493434061",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494130057",
+    "li-4494311454",
+    "li-4494364945",
+    "li-4494622084",
+    "li-4494707899",
+    "li-4495015580",
+    "li-4495073707",
+    "li-4495360362",
+    "li-4495372442",
+    "li-4495381150",
+    "li-4495572401",
+    "li-4495804671",
+    "li-4495849000"
+   ],
+   "required_count": 53,
+   "preferred_count": 5
+  },
+  {
+   "skill": "sql",
+   "label": "SQL querying",
+   "weight": 57,
+   "band": "Medium",
+   "support": 54,
+   "jd_ids": [
+    "li-4220088070",
+    "li-4291063782",
+    "li-4311108198",
+    "li-4379405201",
+    "li-4411192816",
+    "li-4424679245",
+    "li-4436986802",
+    "li-4440563800",
+    "li-4446993670",
+    "li-4454663077",
+    "li-4459237047",
+    "li-4464195721",
+    "li-4469128466",
+    "li-4473553315",
+    "li-4474851008",
+    "li-4475871063",
+    "li-4478477143",
+    "li-4481657178",
+    "li-4485585480",
+    "li-4485805396",
+    "li-4486003796",
+    "li-4486576745",
+    "li-4486979636",
+    "li-4487227756",
+    "li-4487481369",
+    "li-4488574644",
+    "li-4488597191",
+    "li-4488935360",
+    "li-4489094735",
+    "li-4489342033",
+    "li-4489453531",
+    "li-4490259667",
+    "li-4490418609",
+    "li-4490422480",
+    "li-4490589859",
+    "li-4490592301",
+    "li-4491364869",
+    "li-4491697786",
+    "li-4491932342",
+    "li-4492031014",
+    "li-4492528835",
+    "li-4492738169",
+    "li-4493414236",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494130057",
+    "li-4494364945",
+    "li-4494622084",
+    "li-4494707899",
+    "li-4495015580",
+    "li-4495301416",
+    "li-4495372442",
+    "li-4495381150",
+    "li-4495804671"
+   ],
+   "required_count": 45,
+   "preferred_count": 3
+  },
+  {
+   "skill": "cloud",
+   "label": "Cloud (AWS/GCP/Azure)",
+   "weight": 53,
+   "band": "Medium",
+   "support": 53,
+   "jd_ids": [
+    "li-4220088070",
+    "li-4311108198",
+    "li-4416247487",
+    "li-4424679245",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4436986802",
+    "li-4441295095",
+    "li-4454663077",
+    "li-4459237047",
+    "li-4469128466",
+    "li-4473553315",
+    "li-4473667402",
+    "li-4474851008",
+    "li-4478477143",
+    "li-4479160192",
+    "li-4481657178",
+    "li-4484061279",
+    "li-4485585480",
+    "li-4486003796",
+    "li-4486979636",
+    "li-4487227756",
+    "li-4487346252",
+    "li-4487481369",
+    "li-4488539374",
+    "li-4488597191",
+    "li-4488935360",
+    "li-4489342033",
+    "li-4489453531",
+    "li-4490257895",
+    "li-4490259667",
+    "li-4490411257",
+    "li-4490418609",
+    "li-4490422480",
+    "li-4490589859",
+    "li-4491364869",
+    "li-4491697786",
+    "li-4492528835",
+    "li-4492656640",
+    "li-4492738169",
+    "li-4493414236",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494130057",
+    "li-4494364945",
+    "li-4494707899",
+    "li-4495015580",
+    "li-4495073707",
+    "li-4495364418",
+    "li-4495372442",
+    "li-4495572401",
+    "li-4495804671",
+    "li-4495849000"
+   ],
+   "required_count": 36,
+   "preferred_count": 14
+  },
+  {
+   "skill": "databases",
+   "label": "Database & schema design",
+   "weight": 51,
+   "band": "Medium",
+   "support": 50,
+   "jd_ids": [
+    "li-4291063782",
+    "li-4311108198",
+    "li-4379405201",
+    "li-4411192816",
+    "li-4424679245",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4436986802",
+    "li-4446993670",
+    "li-4464195721",
+    "li-4469128466",
+    "li-4473553315",
+    "li-4475871063",
+    "li-4478477143",
+    "li-4481657178",
+    "li-4485585480",
+    "li-4485805396",
+    "li-4486003796",
+    "li-4486979636",
+    "li-4487227756",
+    "li-4487481369",
+    "li-4488597191",
+    "li-4489094735",
+    "li-4489342033",
+    "li-4489453531",
+    "li-4490257895",
+    "li-4490259667",
+    "li-4490418609",
+    "li-4490589859",
+    "li-4491364869",
+    "li-4491697786",
+    "li-4491932342",
+    "li-4492031014",
+    "li-4492528835",
+    "li-4492656640",
+    "li-4492738169",
+    "li-4493414236",
+    "li-4494105792",
+    "li-4494130057",
+    "li-4494364945",
+    "li-4494622084",
+    "li-4494707899",
+    "li-4495073707",
+    "li-4495301416",
+    "li-4495357712",
+    "li-4495360362",
+    "li-4495372442",
+    "li-4495381150",
+    "li-4495572401",
+    "li-4495804671"
+   ],
+   "required_count": 38,
+   "preferred_count": 4
+  },
+  {
+   "skill": "devops",
+   "label": "Docker, CI/CD & Linux",
+   "weight": 50,
+   "band": "Medium",
+   "support": 51,
+   "jd_ids": [
+    "li-4220088070",
+    "li-4291063782",
+    "li-4379405201",
+    "li-4411192816",
+    "li-4416247487",
+    "li-4424679245",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4436986802",
+    "li-4446993670",
+    "li-4459237047",
+    "li-4469128466",
+    "li-4473553315",
+    "li-4474851008",
+    "li-4475871063",
+    "li-4478477143",
+    "li-4479160192",
+    "li-4481657178",
+    "li-4482858588",
+    "li-4483878898",
+    "li-4484061279",
+    "li-4486003796",
+    "li-4487227756",
+    "li-4487346252",
+    "li-4488539374",
+    "li-4488597191",
+    "li-4488935360",
+    "li-4489342033",
+    "li-4489453531",
+    "li-4489929784",
+    "li-4490257895",
+    "li-4490418609",
+    "li-4490422480",
+    "li-4490477190",
+    "li-4490589859",
+    "li-4491364869",
+    "li-4491697786",
+    "li-4492528835",
+    "li-4492738169",
+    "li-4493414236",
+    "li-4493434061",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494130057",
+    "li-4494311454",
+    "li-4494364945",
+    "li-4494707899",
+    "li-4495073707",
+    "li-4495360362",
+    "li-4495364418",
+    "li-4495804671"
+   ],
+   "required_count": 35,
+   "preferred_count": 9
+  },
+  {
+   "skill": "problem_solving",
+   "label": "Problem framing & analytical thinking",
+   "weight": 50,
+   "band": "Medium",
+   "support": 47,
+   "jd_ids": [
+    "li-4220088070",
+    "li-4311108198",
+    "li-4379405201",
+    "li-4411192816",
+    "li-4416247487",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4436986802",
+    "li-4440563800",
+    "li-4446993670",
+    "li-4454663077",
+    "li-4473553315",
+    "li-4474851008",
+    "li-4475871063",
+    "li-4478477143",
+    "li-4478777568",
+    "li-4481657178",
+    "li-4482858588",
+    "li-4483878898",
+    "li-4485805396",
+    "li-4486003796",
+    "li-4486979636",
+    "li-4487227756",
+    "li-4487346252",
+    "li-4489202769",
+    "li-4489453531",
+    "li-4490259667",
+    "li-4490418609",
+    "li-4490589859",
+    "li-4490592301",
+    "li-4491364869",
+    "li-4491697786",
+    "li-4492031014",
+    "li-4493414236",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494130057",
+    "li-4494622084",
+    "li-4494627599",
+    "li-4494707899",
+    "li-4495015580",
+    "li-4495301416",
+    "li-4495357712",
+    "li-4495372442",
+    "li-4495381150",
+    "li-4495572401",
+    "li-4495804671"
+   ],
+   "required_count": 40,
+   "preferred_count": 1
+  },
+  {
+   "skill": "java",
+   "label": "Java",
+   "weight": 45,
+   "band": "Medium",
+   "support": 43,
+   "jd_ids": [
+    "li-4220088070",
+    "li-4311108198",
+    "li-4379405201",
+    "li-4411192816",
+    "li-4416247487",
+    "li-4424679245",
+    "li-4441295095",
+    "li-4446993670",
+    "li-4459237047",
+    "li-4473553315",
+    "li-4473667402",
+    "li-4474851008",
+    "li-4475871063",
+    "li-4478477143",
+    "li-4485805396",
+    "li-4486979636",
+    "li-4487227756",
+    "li-4487346252",
+    "li-4487481369",
+    "li-4488574644",
+    "li-4489094735",
+    "li-4489342033",
+    "li-4490418609",
+    "li-4490422480",
+    "li-4490589859",
+    "li-4491364869",
+    "li-4491697786",
+    "li-4492656640",
+    "li-4492738169",
+    "li-4493414236",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494311454",
+    "li-4494622084",
+    "li-4494627599",
+    "li-4494707899",
+    "li-4495015580",
+    "li-4495073707",
+    "li-4495301416",
+    "li-4495357712",
+    "li-4495360362",
+    "li-4495364418",
+    "li-4495849000"
+   ],
+   "required_count": 33,
+   "preferred_count": 6
+  },
+  {
+   "skill": "communication",
+   "label": "Stakeholder communication",
+   "weight": 44,
+   "band": "Medium",
+   "support": 43,
+   "jd_ids": [
+    "li-4220088070",
+    "li-4291063782",
+    "li-4379405201",
+    "li-4411192816",
+    "li-4416247487",
+    "li-4424679245",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4459237047",
+    "li-4473553315",
+    "li-4475871063",
+    "li-4478477143",
+    "li-4478777568",
+    "li-4486003796",
+    "li-4486979636",
+    "li-4487227756",
+    "li-4488597191",
+    "li-4489094735",
+    "li-4489202769",
+    "li-4489453531",
+    "li-4489929784",
+    "li-4490257895",
+    "li-4490259667",
+    "li-4490418609",
+    "li-4490422480",
+    "li-4490592301",
+    "li-4491352989",
+    "li-4491364869",
+    "li-4491932342",
+    "li-4492031014",
+    "li-4492528835",
+    "li-4492738169",
+    "li-4493414236",
+    "li-4493434061",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494622084",
+    "li-4495015580",
+    "li-4495301416",
+    "li-4495372442",
+    "li-4495572401",
+    "li-4495804671",
+    "li-4495849000"
+   ],
+   "required_count": 33,
+   "preferred_count": 4
+  },
+  {
+   "skill": "nosql",
+   "label": "NoSQL databases",
+   "weight": 37,
+   "band": "Medium",
+   "support": 36,
+   "jd_ids": [
+    "li-4291063782",
+    "li-4379405201",
+    "li-4424679245",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4446993670",
+    "li-4459237047",
+    "li-4469128466",
+    "li-4473553315",
+    "li-4473667402",
+    "li-4474851008",
+    "li-4478477143",
+    "li-4479160192",
+    "li-4485805396",
+    "li-4486003796",
+    "li-4486979636",
+    "li-4487227756",
+    "li-4487481369",
+    "li-4488597191",
+    "li-4488935360",
+    "li-4489202769",
+    "li-4489342033",
+    "li-4489453531",
+    "li-4490259667",
+    "li-4490411257",
+    "li-4490418609",
+    "li-4490589859",
+    "li-4490592301",
+    "li-4491932342",
+    "li-4492656640",
+    "li-4492738169",
+    "li-4494105792",
+    "li-4494130057",
+    "li-4494364945",
+    "li-4495381150",
+    "li-4495804671"
+   ],
+   "required_count": 28,
+   "preferred_count": 5
+  },
+  {
+   "skill": "backend_languages",
+   "label": "Other backend languages",
+   "weight": 37,
+   "band": "Medium",
+   "support": 34,
+   "jd_ids": [
+    "li-4291063782",
+    "li-4311108198",
+    "li-4379405201",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4436986802",
+    "li-4459237047",
+    "li-4464195721",
+    "li-4473667402",
+    "li-4474851008",
+    "li-4478477143",
+    "li-4478777568",
+    "li-4481657178",
+    "li-4486003796",
+    "li-4486576745",
+    "li-4486979636",
+    "li-4488574644",
+    "li-4488597191",
+    "li-4489342033",
+    "li-4490257895",
+    "li-4490259667",
+    "li-4490592301",
+    "li-4491647515",
+    "li-4492528835",
+    "li-4493434061",
+    "li-4494130057",
+    "li-4494627599",
+    "li-4495301416",
+    "li-4495364418",
+    "li-4495372442",
+    "li-4495381150",
+    "li-4495572401",
+    "li-4495804671",
+    "li-4495849000"
+   ],
+   "required_count": 28,
+   "preferred_count": 3
+  },
+  {
+   "skill": "git",
+   "label": "Git & version control",
+   "weight": 31,
+   "band": "Medium",
+   "support": 31,
+   "jd_ids": [
+    "li-4379405201",
+    "li-4411192816",
+    "li-4416247487",
+    "li-4436986802",
+    "li-4446993670",
+    "li-4473553315",
+    "li-4473667402",
+    "li-4478477143",
+    "li-4482858588",
+    "li-4484061279",
+    "li-4486003796",
+    "li-4486979636",
+    "li-4487481369",
+    "li-4488597191",
+    "li-4489094735",
+    "li-4489342033",
+    "li-4489929784",
+    "li-4490257895",
+    "li-4490259667",
+    "li-4490418609",
+    "li-4491364869",
+    "li-4491697786",
+    "li-4491932342",
+    "li-4492738169",
+    "li-4493414236",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494130057",
+    "li-4495015580",
+    "li-4495372442",
+    "li-4495572401"
+   ],
+   "required_count": 22,
+   "preferred_count": 8
+  },
+  {
+   "skill": "python",
+   "label": "Python",
+   "weight": 30,
+   "band": "Medium",
+   "support": 29,
+   "jd_ids": [
+    "li-4379405201",
+    "li-4440563800",
+    "li-4454663077",
+    "li-4469128466",
+    "li-4473667402",
+    "li-4474851008",
+    "li-4478777568",
+    "li-4483878898",
+    "li-4485585480",
+    "li-4486576745",
+    "li-4488574644",
+    "li-4488597191",
+    "li-4489342033",
+    "li-4490257895",
+    "li-4490422480",
+    "li-4491697786",
+    "li-4492031014",
+    "li-4492528835",
+    "li-4492656640",
+    "li-4492738169",
+    "li-4494130057",
+    "li-4494627599",
+    "li-4495015580",
+    "li-4495301416",
+    "li-4495364418",
+    "li-4495372442",
+    "li-4495381150",
+    "li-4495572401",
+    "li-4495849000"
+   ],
+   "required_count": 21,
+   "preferred_count": 6
+  },
+  {
+   "skill": "spring",
+   "label": "Spring Boot",
+   "weight": 28,
+   "band": "Low",
+   "support": 25,
+   "jd_ids": [
+    "li-4411192816",
+    "li-4416247487",
+    "li-4424679245",
+    "li-4441295095",
+    "li-4446993670",
+    "li-4459237047",
+    "li-4473553315",
+    "li-4475871063",
+    "li-4484061279",
+    "li-4485805396",
+    "li-4487346252",
+    "li-4487481369",
+    "li-4489094735",
+    "li-4489342033",
+    "li-4490418609",
+    "li-4491364869",
+    "li-4491697786",
+    "li-4492738169",
+    "li-4493414236",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494622084",
+    "li-4494707899",
+    "li-4495073707",
+    "li-4495360362"
+   ],
+   "required_count": 22,
+   "preferred_count": 2
+  },
+  {
+   "skill": "oop",
+   "label": "OOP & design",
+   "weight": 28,
+   "band": "Low",
+   "support": 24,
+   "jd_ids": [
+    "li-4220088070",
+    "li-4291063782",
+    "li-4379405201",
+    "li-4411192816",
+    "li-4416247487",
+    "li-4446993670",
+    "li-4473553315",
+    "li-4475871063",
+    "li-4478777568",
+    "li-4481657178",
+    "li-4485805396",
+    "li-4486003796",
+    "li-4487346252",
+    "li-4487481369",
+    "li-4489094735",
+    "li-4489342033",
+    "li-4489929784",
+    "li-4490418609",
+    "li-4491364869",
+    "li-4492656640",
+    "li-4493414236",
+    "li-4494622084",
+    "li-4495301416",
+    "li-4495360362"
+   ],
+   "required_count": 23,
+   "preferred_count": 0
+  },
+  {
+   "skill": "agile",
+   "label": "Agile ways of working",
+   "weight": 27,
+   "band": "Low",
+   "support": 33,
+   "jd_ids": [
+    "li-4220088070",
+    "li-4411192816",
+    "li-4416247487",
+    "li-4424679245",
+    "li-4436986802",
+    "li-4441295095",
+    "li-4459237047",
+    "li-4464195721",
+    "li-4469128466",
+    "li-4473667402",
+    "li-4474851008",
+    "li-4475871063",
+    "li-4479160192",
+    "li-4481657178",
+    "li-4482858588",
+    "li-4486003796",
+    "li-4487346252",
+    "li-4488935360",
+    "li-4489453531",
+    "li-4490418609",
+    "li-4490589859",
+    "li-4491364869",
+    "li-4491932342",
+    "li-4492031014",
+    "li-4493434061",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494627599",
+    "li-4494707899",
+    "li-4495015580",
+    "li-4495301416",
+    "li-4495804671",
+    "li-4495849000"
+   ],
+   "required_count": 15,
+   "preferred_count": 7
+  },
+  {
+   "skill": "react",
+   "label": "React",
+   "weight": 26,
+   "band": "Low",
+   "support": 24,
+   "jd_ids": [
+    "li-4291063782",
+    "li-4416247487",
+    "li-4436986802",
+    "li-4441295095",
+    "li-4469128466",
+    "li-4479160192",
+    "li-4481657178",
+    "li-4482858588",
+    "li-4484061279",
+    "li-4486003796",
+    "li-4489929784",
+    "li-4490259667",
+    "li-4490422480",
+    "li-4491647515",
+    "li-4491697786",
+    "li-4492528835",
+    "li-4493434061",
+    "li-4493537404",
+    "li-4494130057",
+    "li-4495015580",
+    "li-4495073707",
+    "li-4495360362",
+    "li-4495372442",
+    "li-4495804671"
+   ],
+   "required_count": 19,
+   "preferred_count": 4
+  },
+  {
+   "skill": "nodejs",
+   "label": "Node.js",
+   "weight": 26,
+   "band": "Low",
+   "support": 22,
+   "jd_ids": [
+    "li-4291063782",
+    "li-4424679245",
+    "li-4474851008",
+    "li-4475871063",
+    "li-4478477143",
+    "li-4487227756",
+    "li-4488539374",
+    "li-4488935360",
+    "li-4489202769",
+    "li-4489342033",
+    "li-4489453531",
+    "li-4490411257",
+    "li-4490477190",
+    "li-4490592301",
+    "li-4491647515",
+    "li-4491932342",
+    "li-4492528835",
+    "li-4493537404",
+    "li-4494130057",
+    "li-4494364945",
+    "li-4495364418",
+    "li-4495372442"
+   ],
+   "required_count": 21,
+   "preferred_count": 1
+  },
+  {
+   "skill": "dsa",
+   "label": "Data structures & algorithms",
+   "weight": 24,
+   "band": "Low",
+   "support": 22,
+   "jd_ids": [
+    "li-4379405201",
+    "li-4446993670",
+    "li-4454663077",
+    "li-4473667402",
+    "li-4474851008",
+    "li-4485805396",
+    "li-4487346252",
+    "li-4488574644",
+    "li-4489342033",
+    "li-4489453531",
+    "li-4490411257",
+    "li-4490422480",
+    "li-4492031014",
+    "li-4492656640",
+    "li-4493414236",
+    "li-4493537404",
+    "li-4494105792",
+    "li-4494627599",
+    "li-4495301416",
+    "li-4495360362",
+    "li-4495572401",
+    "li-4495849000"
+   ],
+   "required_count": 18,
+   "preferred_count": 2
+  },
+  {
+   "skill": "testing",
+   "label": "Software testing",
+   "weight": 23,
+   "band": "Low",
+   "support": 25,
+   "jd_ids": [
+    "li-4220088070",
+    "li-4291063782",
+    "li-4379405201",
+    "li-4411192816",
+    "li-4416247487",
+    "li-4424679245",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4441295095",
+    "li-4446993670",
+    "li-4474851008",
+    "li-4481657178",
+    "li-4482858588",
+    "li-4484061279",
+    "li-4489094735",
+    "li-4489453531",
+    "li-4489929784",
+    "li-4490592301",
+    "li-4491697786",
+    "li-4491932342",
+    "li-4492738169",
+    "li-4493434061",
+    "li-4494130057",
+    "li-4495015580",
+    "li-4495073707"
+   ],
+   "required_count": 16,
+   "preferred_count": 3
+  },
+  {
+   "skill": "system_design",
+   "label": "System design",
+   "weight": 23,
+   "band": "Low",
+   "support": 23,
+   "jd_ids": [
+    "li-4220088070",
+    "li-4311108198",
+    "li-4424679245",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4459237047",
+    "li-4469128466",
+    "li-4473553315",
+    "li-4473667402",
+    "li-4474851008",
+    "li-4478777568",
+    "li-4486003796",
+    "li-4488935360",
+    "li-4490411257",
+    "li-4491932342",
+    "li-4492656640",
+    "li-4492738169",
+    "li-4494364945",
+    "li-4494622084",
+    "li-4494627599",
+    "li-4495364418",
+    "li-4495372442",
+    "li-4495381150"
+   ],
+   "required_count": 16,
+   "preferred_count": 3
+  },
+  {
+   "skill": "javascript",
+   "label": "JavaScript",
+   "weight": 23,
+   "band": "Low",
+   "support": 22,
+   "jd_ids": [
+    "li-4416247487",
+    "li-4436986802",
+    "li-4473667402",
+    "li-4474851008",
+    "li-4479160192",
+    "li-4481657178",
+    "li-4482858588",
+    "li-4488935360",
+    "li-4489202769",
+    "li-4489342033",
+    "li-4489929784",
+    "li-4490259667",
+    "li-4491647515",
+    "li-4491697786",
+    "li-4491932342",
+    "li-4493434061",
+    "li-4493537404",
+    "li-4494130057",
+    "li-4494364945",
+    "li-4495015580",
+    "li-4495073707",
+    "li-4495301416"
+   ],
+   "required_count": 17,
+   "preferred_count": 4
+  },
+  {
+   "skill": "databases.relational",
+   "label": "Relational database fundamentals",
+   "weight": 21,
+   "band": "Low",
+   "support": 21,
+   "jd_ids": [
+    "li-4291063782",
+    "li-4311108198",
+    "li-4416247487",
+    "li-4424679245",
+    "li-4446993670",
+    "li-4464195721",
+    "li-4485585480",
+    "li-4486003796",
+    "li-4487227756",
+    "li-4488574644",
+    "li-4488597191",
+    "li-4489094735",
+    "li-4490259667",
+    "li-4491697786",
+    "li-4492528835",
+    "li-4492738169",
+    "li-4493537404",
+    "li-4494622084",
+    "li-4494627599",
+    "li-4495015580",
+    "li-4495372442"
+   ],
+   "required_count": 15,
+   "preferred_count": 3
+  },
+  {
+   "skill": "sql.query_optimisation",
+   "label": "Query optimisation & performance",
+   "weight": 20,
+   "band": "Low",
+   "support": 21,
+   "jd_ids": [
+    "li-4416247487",
+    "li-4436986802",
+    "li-4446993670",
+    "li-4464195721",
+    "li-4469128466",
+    "li-4473553315",
+    "li-4478477143",
+    "li-4485585480",
+    "li-4485805396",
+    "li-4486003796",
+    "li-4488597191",
+    "li-4488935360",
+    "li-4489453531",
+    "li-4490259667",
+    "li-4490418609",
+    "li-4491932342",
+    "li-4492031014",
+    "li-4492738169",
+    "li-4494622084",
+    "li-4495073707",
+    "li-4495372442"
+   ],
+   "required_count": 15,
+   "preferred_count": 3
+  },
+  {
+   "skill": "html_css",
+   "label": "HTML & CSS",
+   "weight": 17,
+   "band": "Low",
+   "support": 15,
+   "jd_ids": [
+    "li-4416247487",
+    "li-4481657178",
+    "li-4482858588",
+    "li-4484061279",
+    "li-4489929784",
+    "li-4490259667",
+    "li-4491647515",
+    "li-4491697786",
+    "li-4493434061",
+    "li-4493537404",
+    "li-4494130057",
+    "li-4494707899",
+    "li-4495015580",
+    "li-4495073707",
+    "li-4495381150"
+   ],
+   "required_count": 12,
+   "preferred_count": 3
+  },
+  {
+   "skill": "big_data",
+   "label": "Big data (Spark/Hadoop)",
+   "weight": 15,
+   "band": "Low",
+   "support": 18,
+   "jd_ids": [
+    "li-4311108198",
+    "li-4434634946",
+    "li-4436986802",
+    "li-4441295095",
+    "li-4446993670",
+    "li-4473553315",
+    "li-4473667402",
+    "li-4485585480",
+    "li-4487227756",
+    "li-4487481369",
+    "li-4488597191",
+    "li-4489202769",
+    "li-4489342033",
+    "li-4489453531",
+    "li-4490418609",
+    "li-4492738169",
+    "li-4494105792",
+    "li-4495849000"
+   ],
+   "required_count": 9,
+   "preferred_count": 7
+  },
+  {
+   "skill": "frontend_frameworks",
+   "label": "Other frontend frameworks",
+   "weight": 15,
+   "band": "Low",
+   "support": 14,
+   "jd_ids": [
+    "li-4291063782",
+    "li-4441295095",
+    "li-4469128466",
+    "li-4479160192",
+    "li-4490259667",
+    "li-4490422480",
+    "li-4491647515",
+    "li-4491697786",
+    "li-4493537404",
+    "li-4494130057",
+    "li-4494622084",
+    "li-4494707899",
+    "li-4495360362",
+    "li-4495372442"
+   ],
+   "required_count": 10,
+   "preferred_count": 3
+  },
+  {
+   "skill": "typescript",
+   "label": "TypeScript",
+   "weight": 14,
+   "band": "Low",
+   "support": 13,
+   "jd_ids": [
+    "li-4291063782",
+    "li-4436986802",
+    "li-4479160192",
+    "li-4484061279",
+    "li-4486003796",
+    "li-4488935360",
+    "li-4489202769",
+    "li-4489342033",
+    "li-4489929784",
+    "li-4490259667",
+    "li-4490411257",
+    "li-4493434061",
+    "li-4494364945"
+   ],
+   "required_count": 11,
+   "preferred_count": 1
+  },
+  {
+   "skill": "genai",
+   "label": "LLM application development",
+   "weight": 12,
+   "band": "Low",
+   "support": 16,
+   "jd_ids": [
+    "li-4379405201",
+    "li-4454663077",
+    "li-4478777568",
+    "li-4482858588",
+    "li-4488574644",
+    "li-4489342033",
+    "li-4490422480",
+    "li-4491697786",
+    "li-4491932342",
+    "li-4492031014",
+    "li-4492528835",
+    "li-4493414236",
+    "li-4493537404",
+    "li-4495301416",
+    "li-4495360362",
+    "li-4495572401"
+   ],
+   "required_count": 6,
+   "preferred_count": 4
+  },
+  {
+   "skill": "machine_learning",
+   "label": "Machine learning",
+   "weight": 11,
+   "band": "Low",
+   "support": 14,
+   "jd_ids": [
+    "li-4291063782",
+    "li-4379405201",
+    "li-4440563800",
+    "li-4454663077",
+    "li-4473667402",
+    "li-4474851008",
+    "li-4488574644",
+    "li-4491932342",
+    "li-4492031014",
+    "li-4492528835",
+    "li-4493537404",
+    "li-4495364418",
+    "li-4495572401",
+    "li-4495849000"
+   ],
+   "required_count": 5,
+   "preferred_count": 7
+  },
+  {
+   "skill": "ai_assisted_work",
+   "label": "Working with AI assistants",
+   "weight": 9,
+   "band": "Low",
+   "support": 12,
+   "jd_ids": [
+    "li-4459237047",
+    "li-4469128466",
+    "li-4478777568",
+    "li-4482858588",
+    "li-4485805396",
+    "li-4489342033",
+    "li-4490259667",
+    "li-4491697786",
+    "li-4492528835",
+    "li-4493414236",
+    "li-4493537404",
+    "li-4495301416"
+   ],
+   "required_count": 5,
+   "preferred_count": 2
+  },
+  {
+   "skill": "business_understanding",
+   "label": "Business logic & domain understanding",
+   "weight": 8,
+   "band": "Low",
+   "support": 12,
+   "jd_ids": [
+    "li-4291063782",
+    "li-4424679245",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4482858588",
+    "li-4488574644",
+    "li-4489094735",
+    "li-4491364869",
+    "li-4491697786",
+    "li-4493414236",
+    "li-4493537404",
+    "li-4494707899"
+   ],
+   "required_count": 4,
+   "preferred_count": 0
+  },
+  {
+   "skill": "etl",
+   "label": "ETL & data pipelines",
+   "weight": 7,
+   "band": "Low",
+   "support": 10,
+   "jd_ids": [
+    "li-4311108198",
+    "li-4434634946",
+    "li-4434639696",
+    "li-4440563800",
+    "li-4454663077",
+    "li-4473553315",
+    "li-4483878898",
+    "li-4485585480",
+    "li-4488574644",
+    "li-4495849000"
+   ],
+   "required_count": 3,
+   "preferred_count": 3
+  },
+  {
+   "skill": "data_visualization",
+   "label": "Dashboards & visualisation",
+   "weight": 6,
+   "band": "Low",
+   "support": 8,
+   "jd_ids": [
+    "li-4434634946",
+    "li-4440563800",
+    "li-4485585480",
+    "li-4486003796",
+    "li-4490422480",
+    "li-4492031014",
+    "li-4492738169",
+    "li-4495372442"
+   ],
+   "required_count": 3,
+   "preferred_count": 2
+  },
+  {
+   "skill": "data_cleaning",
+   "label": "Data cleaning & validation",
+   "weight": 4,
+   "band": "Low",
+   "support": 5,
+   "jd_ids": [
+    "li-4311108198",
+    "li-4469128466",
+    "li-4485585480",
+    "li-4486979636",
+    "li-4487481369"
+   ],
+   "required_count": 2,
+   "preferred_count": 1
+  },
+  {
+   "skill": "data_modeling",
+   "label": "Data modelling",
+   "weight": 4,
+   "band": "Low",
+   "support": 5,
+   "jd_ids": [
+    "li-4220088070",
+    "li-4485805396",
+    "li-4488597191",
+    "li-4490257895",
+    "li-4492738169"
+   ],
+   "required_count": 3,
+   "preferred_count": 0
+  },
+  {
+   "skill": "statistics",
+   "label": "Statistics",
+   "weight": 3,
+   "band": "Low",
+   "support": 5,
+   "jd_ids": [
+    "li-4440563800",
+    "li-4454663077",
+    "li-4488574644",
+    "li-4492031014",
+    "li-4495849000"
+   ],
+   "required_count": 1,
+   "preferred_count": 1
+  },
+  {
+   "skill": "dl_frameworks",
+   "label": "PyTorch / TensorFlow",
+   "weight": 3,
+   "band": "Low",
+   "support": 3,
+   "jd_ids": [
+    "li-4441295095",
+    "li-4454663077",
+    "li-4495849000"
+   ],
+   "required_count": 2,
+   "preferred_count": 1
+  },
+  {
+   "skill": "nlp",
+   "label": "NLP",
+   "weight": 3,
+   "band": "Low",
+   "support": 3,
+   "jd_ids": [
+    "li-4454663077",
+    "li-4495572401",
+    "li-4495849000"
+   ],
+   "required_count": 2,
+   "preferred_count": 1
+  },
+  {
+   "skill": "math",
+   "label": "Mathematics",
+   "weight": 2,
+   "band": "Low",
+   "support": 4,
+   "jd_ids": [
+    "li-4440563800",
+    "li-4492031014",
+    "li-4494627599",
+    "li-4495849000"
+   ],
+   "required_count": 0,
+   "preferred_count": 2
+  },
+  {
+   "skill": "ml.feature_engineering",
+   "label": "Feature engineering",
+   "weight": 2,
+   "band": "Low",
+   "support": 2,
+   "jd_ids": [
+    "li-4454663077",
+    "li-4495849000"
+   ],
+   "required_count": 1,
+   "preferred_count": 0
+  },
+  {
+   "skill": "mlops",
+   "label": "MLOps & deployment",
+   "weight": 2,
+   "band": "Low",
+   "support": 2,
+   "jd_ids": [
+    "li-4454663077",
+    "li-4493537404"
+   ],
+   "required_count": 2,
+   "preferred_count": 0
+  },
+  {
+   "skill": "power_bi",
+   "label": "Power BI",
+   "weight": 2,
+   "band": "Low",
+   "support": 2,
+   "jd_ids": [
+    "li-4485585480",
+    "li-4492031014"
+   ],
+   "required_count": 1,
+   "preferred_count": 1
+  },
+  {
+   "skill": "tableau",
+   "label": "Tableau",
+   "weight": 2,
+   "band": "Low",
+   "support": 2,
+   "jd_ids": [
+    "li-4485585480",
+    "li-4492031014"
+   ],
+   "required_count": 1,
+   "preferred_count": 0
+  },
+  {
+   "skill": "excel",
+   "label": "Excel / Spreadsheets",
+   "weight": 1,
+   "band": "Low",
+   "support": 2,
+   "jd_ids": [
+    "li-4485585480",
+    "li-4492031014"
+   ],
+   "required_count": 0,
+   "preferred_count": 1
+  },
+  {
+   "skill": "deep_learning",
+   "label": "Deep learning",
+   "weight": 1,
+   "band": "Low",
+   "support": 1,
+   "jd_ids": [
+    "li-4495849000"
+   ],
+   "required_count": 0,
+   "preferred_count": 1
+  },
+  {
+   "skill": "pandas",
+   "label": "Pandas / NumPy",
+   "weight": 1,
+   "band": "Low",
+   "support": 1,
+   "jd_ids": [
+    "li-4492031014"
+   ],
+   "required_count": 0,
+   "preferred_count": 1
+  },
+  {
+   "skill": "scikit_learn",
+   "label": "scikit-learn",
+   "weight": 1,
+   "band": "Low",
+   "support": 1,
+   "jd_ids": [
+    "li-4495849000"
+   ],
+   "required_count": 0,
+   "preferred_count": 1
+  },
+  {
+   "skill": "sql.window_functions",
+   "label": "SQL window functions",
+   "weight": 1,
+   "band": "Low",
+   "support": 1,
+   "jd_ids": [
+    "li-4485585480"
+   ],
+   "required_count": 0,
+   "preferred_count": 1
+  },
+  {
+   "skill": "r_lang",
+   "label": "R",
+   "weight": 0,
+   "band": "Low",
+   "support": 1,
+   "jd_ids": [
+    "li-4440563800"
+   ],
+   "required_count": 0,
+   "preferred_count": 0
+  }
+ ],
+ "notes": [
+  "Counts describe the postings collected for this snapshot only, not the Indian job market as a whole.",
+  "Posting counts are unique postings after de-duplication; 11 duplicates were excluded."
+ ]
+}

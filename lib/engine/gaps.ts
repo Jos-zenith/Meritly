@@ -1,4 +1,8 @@
 /**
+ * SUPERSEDED by lib/evidence/pathway.ts (Persona 06: curated requirements, gap classes, readiness
+ * states). No page uses this module any more; it is kept for its unit tests and the Gap type the
+ * roadmap scheduler consumes. Do not use readiness() for new code: it reports a percentage.
+ *
  * Gap analysis and readiness (6.9). Pure functions.
  *
  *   gap_priority = weight x severity

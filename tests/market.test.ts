@@ -93,11 +93,11 @@ describe("extraction guards", () => {
     const forged = { ...ex, required_skills: [...ex.required_skills, { name: "Python", evidence_span: "Expert Python developer" }] };
     const g = spanGuard(forged, text);
     expect(g.dropped).toBe(1);
-    expect(g.ex.required_skills.map((s) => s.name)).toContain("SQL");
+    expect(g.ex.required_skills.map((s) => s.name)).toContain("SQL querying");
   });
   it("rule extractor reads required vs preferred sections", () => {
     const ex = ruleExtract("What you need:\n- Strong SQL\n- Excel\nNice to have:\n- Tableau\nResponsibilities:\n- Build weekly dashboards", tax);
-    expect(ex.required_skills.map((s) => s.name)).toEqual(expect.arrayContaining(["SQL", "Excel / Spreadsheets"]));
+    expect(ex.required_skills.map((s) => s.name)).toEqual(expect.arrayContaining(["SQL querying", "Excel / Spreadsheets"]));
     expect(ex.preferred_skills.map((s) => s.name)).toContain("Tableau");
     expect(ex.responsibilities).toContain("Build weekly dashboards");
   });

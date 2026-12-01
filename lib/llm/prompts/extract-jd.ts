@@ -33,7 +33,7 @@ Rules:
 - experience_*: numbers of years only if stated; otherwise null.
 - Do not include recruiter names, emails, phone numbers or profile links anywhere in the output.`;
 
-export async function extractJdLLM(text: string, sessionId?: string | null) {
+export async function extractJdLLM(text: string, sessionId?: string | null, opts: { cache?: boolean } = {}) {
   return callStructured({
     callType: "jd_extraction",
     promptVersion: EXTRACT_JD_VERSION,
@@ -41,5 +41,6 @@ export async function extractJdLLM(text: string, sessionId?: string | null) {
     user: `JOB DESCRIPTION:\n<<<\n${text.slice(0, 12000)}\n>>>`,
     schema: JdExtraction,
     sessionId,
+    cache: opts.cache,
   });
 }

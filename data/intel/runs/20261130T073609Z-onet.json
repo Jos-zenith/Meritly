@@ -1,0 +1,22 @@
+{
+ "run_id": "20261130T073609Z-onet",
+ "source": "onet",
+ "kind": "reference",
+ "started_at": "2026-11-30T07:36:09.560Z",
+ "notes": [
+  "Register at https://services.onetcenter.org/developer/signup and set ONET_API_KEY."
+ ],
+ "status": "skipped_unconfigured",
+ "finished_at": "2026-11-30T07:36:09.561Z",
+ "params": {},
+ "counts": {},
+ "requests": {
+  "ok": 0,
+  "failed": 0,
+  "cache_hits": 0
+ },
+ "errors": [
+  "missing ONET_API_KEY"
+ ],
+ "versions": {}
+}

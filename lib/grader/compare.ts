@@ -1,5 +1,5 @@
 import type { Cell } from "./types";
-import type { Table } from "@/lib/tasks/quickkart/oracle";
+import type { Table } from "@/lib/tasks/quickkart/columns";
 
 export const FLOAT_TOL = 0.01;
 

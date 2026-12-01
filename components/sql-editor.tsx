@@ -14,9 +14,9 @@ type Editor = Parameters<OnMount>[0];
  * Monaco SQL editor. With `markable`, clicking a line number toggles a mark
  * (used by the AI-output audit to point at suspect lines).
  */
-export function SqlEditor({ value, onChange, readOnly, height = 360, markable, marks = [], onMarksChange, onRun, label }: {
+export function SqlEditor({ value, onChange, readOnly, height = 360, markable, marks = [], onMarksChange, onRun, label, language = "sql" }: {
   value: string; onChange?: (v: string) => void; readOnly?: boolean; height?: number; markable?: boolean;
-  marks?: number[]; onMarksChange?: (m: number[]) => void; onRun?: () => void; label: string;
+  marks?: number[]; onMarksChange?: (m: number[]) => void; onRun?: () => void; label: string; language?: "sql" | "python";
 }) {
   const ed = useRef<Editor | null>(null);
   const deco = useRef<string[]>([]);
@@ -62,7 +62,7 @@ export function SqlEditor({ value, onChange, readOnly, height = 360, markable, m
     <div className="overflow-hidden rounded-[28px] border-[1.5px] border-ink bg-white">
       <div className="flex items-center justify-between border-b border-line px-5 py-2 text-xs text-ink-soft">
         <span>{label}{markable && " · click a line number to mark it"}</span>
-        {!readOnly && <button className="underline underline-offset-2" onClick={() => setPlain(!plain)}>{plain ? "Rich editor" : "Plain editor"}</button>}
+        {!readOnly && <button className="inline-flex min-h-6 items-center underline underline-offset-2" onClick={() => setPlain(!plain)}>{plain ? "Rich editor" : "Plain editor"}</button>}
       </div>
       <div style={{ height }}>
         {plain && !readOnly ? (
@@ -70,7 +70,7 @@ export function SqlEditor({ value, onChange, readOnly, height = 360, markable, m
         ) : (
           <Monaco
             height={height}
-            defaultLanguage="sql"
+            defaultLanguage={language}
             value={value}
             onChange={(v) => onChange?.(v ?? "")}
             onMount={onMount}

@@ -1,4 +1,8 @@
 /**
+ * Evidence ROW PRODUCERS (rowsFrom*) are live: graders and the viva use them to write ledger rows.
+ * The STATE functions here (competencyState / allStates / STALE_DAYS) are SUPERSEDED by
+ * lib/evidence/evaluate.ts (Persona 06) and are no longer used by any page; kept for unit tests.
+ *
  * Evidence ladder (6.8). Pure functions over the append-only ledger.
  *
  *   L0 Claimed   in claimed_skills (display only, never raises a level)
@@ -111,6 +115,21 @@ export function rowsFromViva(ledger: EvidenceRow[], submissionId: string, total:
     reason: `Defended in viva: ${total}/18 (AI-assessed, uncalibrated beta)`,
     confidence,
     assessed_at: at,
+  }));
+}
+
+/**
+ * viva@2: the pass decision is made by deterministic code (lib/ai/viva/service.ts vivaOutcome) from
+ * guarded AI scores; this rule turns a passed outcome into evidence exactly as viva@1 did: L3 for
+ * competencies already at L2 (non-low confidence) on the defended submission. Owner of this rule
+ * going forward: the evidence engine (Persona 06).
+ */
+export function rowsFromVivaOutcome(ledger: EvidenceRow[], submissionId: string, outcome: { passed: boolean; confidence: Confidence; total: number; max: number }, at: string): NewRow[] {
+  if (!outcome.passed || outcome.confidence === "low") return [];
+  const l2 = [...new Set(ledger.filter((r) => r.source_submission === submissionId && r.outcome === "passed" && r.level === 2 && r.confidence !== "low").map((r) => r.competency))];
+  return l2.map((competency) => ({
+    competency, level: 3 as Level, outcome: "passed" as const, ai_verified: false, source_submission: submissionId, source_kind: "viva" as SourceKind,
+    reason: `Defended in viva@2: ${outcome.total}/${outcome.max} technical (AI-assessed beta, rule-based pass)`, confidence: outcome.confidence, assessed_at: at,
   }));
 }
 

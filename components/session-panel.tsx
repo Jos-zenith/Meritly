@@ -11,7 +11,7 @@ export function SessionPanel({ backend, userId, email, hasProfile }: { backend: 
   const post = (url: string, body?: unknown) => fetch(url, { method: "POST", headers: { "content-type": "application/json" }, body: body ? JSON.stringify(body) : undefined }).then((r) => r.json());
 
   return (
-    <div className="grid gap-6 md:grid-cols-2">
+    <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
       {backend === "local" ? (
         <>
           <div className="rounded-[32px] bg-white p-6">

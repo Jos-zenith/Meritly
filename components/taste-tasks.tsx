@@ -7,7 +7,7 @@ import { cn } from "@/lib/ui";
 
 export function TasteTasks({ sql, choice, done }: { sql: { id: string; title: string; intro: string; starter: string; minutes: number }; choice: TasteTask[]; done: Record<string, number> }) {
   return (
-    <div className="grid gap-10">
+    <div className="grid grid-cols-1 gap-10">
       <SqlTaste task={sql} score={done[sql.id]} />
       {choice.map((t) => <ChoiceTaste key={t.id} task={t} score={done[t.id]} />)}
     </div>
@@ -18,7 +18,7 @@ function Header({ title, minutes, score, tone, role }: { title: string; minutes:
   return (
     <div className="mb-4 flex flex-wrap items-center gap-2">
       <h3 className="display card-title text-2xl">{title}</h3>
-      <Tag tone={tone}>{role}</Tag><Tag tone="ink">~{minutes} min</Tag>
+      <Tag tone={tone}>{role}</Tag><Tag tone="ink">~{minutes} min</Tag><Tag tone="amber" title="Indicates initial fit only. Never added to your evidence ladder or passport.">Initial fit only · not evidence</Tag>
       {score !== undefined && <Tag tone={score >= 67 ? "teal" : "orange"} solid>Last score {score}/100</Tag>}
     </div>
   );
@@ -65,15 +65,15 @@ function ChoiceTaste({ task, score }: { task: TasteTask; score?: number }) {
           <tbody>{matrix.rows.map((r) => <tr key={String(r[0])}><td className="font-medium">{r[0]}</td><td className="mono">{r[1]}</td><td className="mono">{r[2]}</td></tr>)}</tbody>
         </table>
       )}
-      <div className="grid gap-5">
+      <div className="grid grid-cols-1 gap-5">
         {task.questions.map((q) => {
           const fb = res?.feedback.find((f) => f.id === q.id);
           return (
-            <fieldset key={q.id}>
+            <fieldset key={q.id} className="min-w-0">
               <legend className="mb-2 font-medium">{q.prompt}</legend>
               <div className="flex flex-wrap gap-2">
                 {q.options.map((o, i) => (
-                  <button key={i} type="button" aria-pressed={ans[q.id] === i} onClick={() => setAns({ ...ans, [q.id]: i })} className={cn("tag px-4 py-1.5 text-sm", `tone-${tone}`, ans[q.id] === i && "solid")}>{o}</button>
+                  <button key={i} type="button" aria-pressed={ans[q.id] === i} onClick={() => setAns({ ...ans, [q.id]: i })} className={cn("tag max-w-full whitespace-normal px-4 py-1.5 text-left text-sm", `tone-${tone}`, ans[q.id] === i && "solid")}>{o}</button>
                 ))}
               </div>
               {fb && <p className={cn("mt-2 text-sm", fb.correct ? "text-teal-ink" : "text-orange-ink")}>{fb.correct ? "✓ " : "✗ "}{fb.why}</p>}

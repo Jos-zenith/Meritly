@@ -9,6 +9,8 @@ import { z } from "zod/v4";
 import { callStructured } from "../client";
 
 export const PHRASING_VERSION = "phrasing@1";
+/** Roadmap phrasing only: v2 adds observed-evidence facts and resource validation (Persona 05). */
+export const ROADMAP_PHRASING_VERSION = "phrasing@2";
 
 // ------------------------------------------------------------------ roadmap
 
@@ -19,7 +21,22 @@ export interface PhraseItem {
   focus: string;
   evidence_rule: string;
   deliverable: string;
-  facts: { label: string; weight: number; band: string; support: number; state: string; level: number }[];
+  facts: { label: string; weight: number; band: string; support: number; state: string; level: number; observed?: string | null }[];
+}
+
+/** Resources a phrasing may name: only those already in the item (approved library). */
+export function validateRoadmapPhrasing(items: PhraseItem[], out: { id: string; why: string; deliverable: string; title: string }[]): string | null {
+  for (const o of out) {
+    const it = items.find((i) => i.id === o.id);
+    if (!it) continue;
+    const text = `${o.title} ${o.why} ${o.deliverable}`;
+    if (/https?:\/\/|www\./i.test(text)) return `item ${o.id}: do not include links`;
+    if (/\b(certificat\w*|udemy|coursera|bootcamp|nanodegree)\b/i.test(text) && !/\b(certificat\w*|udemy|coursera|bootcamp|nanodegree)\b/i.test(`${it.title} ${it.deliverable}`)) return `item ${o.id}: do not recommend courses or certificates that are not part of the item`;
+    const observed = it.facts.find((f) => f.observed)?.observed;
+    if (observed && !/fail|missed|did not pass|didn't pass/i.test(o.why)) return `item ${o.id}: "why" must cite the observed result: ${observed}`;
+    if (!observed && /\byou failed\b/i.test(o.why)) return `item ${o.id}: no failure was observed for this item; do not claim one`;
+  }
+  return null;
 }
 
 const RoadmapOut = z.object({ items: z.array(z.object({ id: z.string(), title: z.string(), why: z.string(), deliverable: z.string() })) });
@@ -28,18 +45,20 @@ export async function phraseRoadmap(items: PhraseItem[], ctx: { roleLabel: strin
   const ids = items.map((i) => i.id);
   return callStructured({
     callType: "roadmap_phrasing",
-    promptVersion: PHRASING_VERSION,
+    promptVersion: ROADMAP_PHRASING_VERSION,
     system: `You phrase items of a student's week-by-week roadmap. A deterministic scheduler already chose and ordered the items: you must return EXACTLY the same item ids in EXACTLY the same order, one entry each. Never add, drop, merge or reorder items.
 For each item write:
 - title: max 8 words, concrete.
-- why: one sentence that cites (a) how many of the JDs mention the skill (use the given support number and JD count) and (b) the student's own evidence state (e.g. "you failed the fan-out test", "not yet assessed"). Use only the given facts.
-- deliverable: one concrete thing the student hands in, consistent with the evidence rule.`,
+- why: one sentence that cites (a) how many of the JDs mention the skill (use the given support number and JD count) and (b) the student's own evidence: when a fact has "observed", cite that observed result (e.g. "your last attempt failed the fan-out check"); otherwise the state (e.g. "not yet assessed"). Never claim a failure that is not given. Use only the given facts.
+- deliverable: one concrete thing the student hands in, consistent with the evidence rule.
+- Do not name courses, certificates, websites or links. The item's own resources are shown separately.`,
     user: `ROLE: ${ctx.roleLabel}. JDs in the market snapshot: ${ctx.jdCount}. Student hours/week: ${ctx.hoursPerWeek}.\nITEMS (JSON):\n${JSON.stringify(items)}`,
     schema: RoadmapOut,
     sessionId,
     validate: (d) => {
       const got = d.items.map((i) => i.id);
-      return got.length === ids.length && got.every((g, i) => g === ids[i]) ? null : `Item ids must be exactly ${JSON.stringify(ids)} in this order; got ${JSON.stringify(got)}.`;
+      if (!(got.length === ids.length && got.every((g, i) => g === ids[i]))) return `Item ids must be exactly ${JSON.stringify(ids)} in this order; got ${JSON.stringify(got)}.`;
+      return validateRoadmapPhrasing(items, d.items);
     },
   });
 }
@@ -54,8 +73,9 @@ const STATE_TEXT: Record<string, string> = {
 
 export function templatePhrase(it: PhraseItem, jdCount: number): { title: string; why: string; deliverable: string } {
   const f = it.facts[0];
+  const obs = it.facts.find((x) => x.observed)?.observed;
   const why = f
-    ? `${f.label} appears in ${f.support} of ${jdCount} JDs (weight ${f.weight}, ${f.band}); ${STATE_TEXT[f.state] ?? f.state}.`
+    ? `${f.label} appears in ${f.support} of ${jdCount} JDs (weight ${f.weight}, ${f.band}); ${obs ? `your last attempt ${obs}` : STATE_TEXT[f.state] ?? f.state}.`
     : "Turns your evidence into applications.";
   return { title: it.title, why, deliverable: it.deliverable };
 }

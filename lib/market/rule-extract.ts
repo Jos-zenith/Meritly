@@ -13,14 +13,21 @@ import { scrubPII } from "./scrub";
 
 type Section = "required" | "preferred" | "responsibilities" | "other";
 
-const H_REQ = /^(?:(?:key|job|basic|minimum|essential|core|technical|desired|required|must[\s-]have)\s+)?(requirements?|qualifications?|must[\s-]haves?|what you(?:'ll)? need|what you bring|what we(?:'re)? looking for|skills?|skill ?set|competencies|experience|you have|who you are|eligibility|desired profile|candidate profile|required)\b/i;
-const H_PREF = /^(preferred|nice[\s-]to[\s-]have|good[\s-]to[\s-]have|bonus|plus|desirable|preferred qualifications|added advantage)\b/i;
-const H_RESP = /^(?:(?:key|job|primary|main)\s+|roles? (?:and|&) )?(responsibilities|accountabilities|what you(?:'ll| will)? do|duties|the role|your role|role overview|role purpose|day[\s-]to[\s-]day|job description|job summary|about the (?:role|job))\b/i;
-const H_OTHER = /^(about (?:us|the company|the team)|company overview|benefits|perks|why join|life at|what we offer|equal opportunity|education|location|additional information|how to apply)\b/i;
-const CUE_REQ = /\b(must|required|requirement|mandatory|strong|proficien|expert|hands[\s-]on|solid|good (?:knowledge|understanding|command)|working knowledge|experience (?:in|with)|knowledge of|skilled in|expertise)\b/i;
-const CUE_PREF = /\b(preferred|good to have|nice to have|plus|bonus|advantage|desirable|familiarity|exposure to|is a plus)\b/i;
-const ASSESS = /\b(assessment|online test|written test|coding (?:test|round|challenge)|technical (?:test|round)|case study|aptitude|assignment|take[\s-]home)\b/i;
-const SALARY = /(₹|\binr\b|\blpa\b|\blakhs?\b|\bctc\b|per annum|stipend|salary)/i;
+export const H_REQ = /^(?:(?:key|job|basic|minimum|essential|core|technical|desired|required|must[\s-]have)\s+)?(requirements?|qualifications?|must[\s-]haves?|what you(?:'ll)? need|what you bring|what we(?:'re)? looking for|skills?|skill ?set|competencies|experience|you have|who you are|eligibility|desired profile|candidate profile|required)\b/i;
+export const H_PREF = /^(preferred|nice[\s-]to[\s-]have|good[\s-]to[\s-]have|bonus|plus|desirable|preferred qualifications|added advantage)\b/i;
+export const H_RESP = /^(?:(?:key|job|primary|main)\s+|roles? (?:and|&) )?(responsibilities|accountabilities|what you(?:'ll| will)? do|duties|the role|your role|role overview|role purpose|day[\s-]to[\s-]day|job description|job summary|about the (?:role|job))\b/i;
+export const H_OTHER = /^(about (?:us|the company|the team)|company overview|benefits|perks|why join|life at|what we offer|equal opportunity|education|location|additional information|how to apply)\b/i;
+export const CUE_REQ = /\b(must|required|requirement|mandatory|strong|proficien|expert|hands[\s-]on|solid|good (?:knowledge|understanding|command)|working knowledge|experience (?:in|with)|knowledge of|skilled in|expertise)\b/i;
+export const CUE_PREF = /\b(preferred|good to have|nice to have|plus|bonus|advantage|desirable|familiarity|exposure to|is a plus)\b/i;
+export const ASSESS = /\b(assessment|online test|written test|coding (?:test|round|challenge)|technical (?:test|round)|case study|aptitude|assignment|take[\s-]home)\b/i;
+/**
+ * Salary text needs an explicit pay keyword (a currency sign alone is not enough) and
+ * must not be a benefit or company figure. Fixes false positives such as
+ * "anniversary gift of INR 1500", "Mediclaim coverage of INR 500,000", "crossed ₹200 Cr in revenue".
+ */
+const SALARY = /\b(salary|ctc|lpa|stipend|compensation|pay ?scale|package|per annum|p\.a\.|lakhs? per|lacs? p\.?a)\b/i;
+const NOT_SALARY = /\b(insurance|mediclaim|gift|anniversary|birthday|revenue|turnover|crore|cr\b|funding|raised|valuation|reimburse\w*|allowance|voucher|referral|bonus|coverage)\b/i;
+export const isSalaryLine = (l: string) => SALARY.test(l) && !NOT_SALARY.test(l) && /\d/.test(l);
 const EDU = /\b(b\.?\s?tech|b\.?\s?e\b|bca|mca|b\.?\s?sc|m\.?\s?sc|m\.?\s?tech|bachelor'?s?|master'?s?|graduate|degree|mba|b\.?com)\b/i;
 const BEHAV = /\b(communication|team ?player|collaborat|ownership|curious|curiosity|attention to detail|self[\s-]starter|stakeholder|problem[\s-]solving|learn quickly|eager to learn)\b/i;
 
@@ -98,7 +105,7 @@ export function ruleExtract(text: string, tax: Taxonomy): JdExtraction {
   }
 
   const responsibilities = lines.filter((_, i) => sectionOf[i] === "responsibilities" && !H_RESP.test(lines[i]) && !isBlurb(lines[i])).slice(0, 6).map((l) => scrubPII(l.length > 120 ? l.slice(0, 117) + "…" : l));
-  const salaryLine = lines.find((l) => SALARY.test(l) && /\d/.test(l));
+  const salaryLine = lines.find(isSalaryLine);
   const minYears = experienceMinYears(text);
   return {
     role_guess: "other",

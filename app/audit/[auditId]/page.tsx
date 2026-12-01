@@ -5,6 +5,8 @@ import { AuditWorkspace } from "@/components/audit-workspace";
 import { AI_QUERY, AUDIT_ID, DEFECTS } from "@/lib/tasks/audit";
 import { newSeed } from "@/lib/services/actions";
 import { schemaWithSamples } from "@/lib/services/workspace";
+import { gradable } from "@/lib/assessment/private/quickkart";
+import { visibleExpected, visibleTables } from "@/lib/grader/harness";
 
 export const dynamic = "force-dynamic";
 
@@ -23,7 +25,7 @@ export default async function AuditPage({ params }: { params: Promise<{ auditId:
           <DetLabel /><Tag tone="ink">“Fixed” = your query passes that defect&apos;s witness dataset</Tag><AiLabel /><Tag tone="purple" solid>AI-verified ✓ needs all 3 fixed, ≥ 2 found without a hint</Tag>
         </div>
       </PageHeader>
-      <AuditWorkspace aiQuery={AI_QUERY} hints={DEFECTS.map((d) => ({ id: d.id, hint: d.hint }))} seed={seed} schema={schemaWithSamples(seed)} readOnly={viewer.readOnly} />
+      <AuditWorkspace aiQuery={AI_QUERY} hints={DEFECTS.map((d) => ({ id: d.id, hint: d.hint }))} seed={seed} schema={schemaWithSamples(seed)} readOnly={viewer.readOnly} visibleExpected={visibleExpected(gradable("t2_revenue"), seed)} visibleTables={visibleTables(seed)} />
     </div>
   );
 }

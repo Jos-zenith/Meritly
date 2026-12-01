@@ -62,7 +62,8 @@
     color: var(--ct); background: #fff;
     border-radius: 999px; padding: 0.12rem 0.7rem; font-size: 0.82rem; line-height: 1.4; white-space: nowrap;
   }
-  .tag.solid { background: var(--c); color: #fff; border-color: var(--c); }
+  /* Solid tags fill with the tone's text token (--ct, an existing -ink colour): white text stays >= 5.2:1. */
+  .tag.solid { background: var(--ct); color: #fff; border-color: var(--ct); }
 
   .pill-input {
     width: 100%; border: 1.5px solid var(--color-orange); border-radius: 999px; background: transparent;

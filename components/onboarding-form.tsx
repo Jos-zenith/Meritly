@@ -51,24 +51,45 @@ export function OnboardingForm({ skills, interests, initial, notSure }: { skills
     setParsedNote(found.length ? `Filled ${found.join(", ")} from your sentence (rule-based parser, no AI). Check below.` : "Couldn't read that sentence; fill the fields below.");
   }
 
-  async function save() {
-    if (!role) return setMsg("Pick a target role, or 'Not sure yet'.");
+  async function save(roleOverride?: string) {
+    const r0 = roleOverride ?? role;
+    if (!r0) return setMsg("Pick a target role, or 'Not sure yet'.");
+    setRole(r0);
     setBusy(true);
     setMsg(null);
     const r = await fetch("/api/profile", {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ education: education || null, year: year === "" ? null : Number(year), interests: ints, claimed_skills: claimed, hours_per_week: Number(hours), target_weeks: weeks === "" ? null : Number(weeks), target_role: role === "not_sure" ? null : role }),
+      body: JSON.stringify({ education: education || null, year: year === "" ? null : Number(year), interests: ints, claimed_skills: claimed, hours_per_week: Number(hours) || 8, target_weeks: weeks === "" ? null : Number(weeks), target_role: r0 === "not_sure" ? null : r0 }),
     }).then((x) => x.json());
     if (!r.ok) { setBusy(false); return setMsg(r.error); }
-    router.push(role === "not_sure" ? "/discover" : role === "data_analyst" ? "/assess" : `/market/${role}`);
+    // Home shows where the student stands and the first step; unsure students start with taste tasks.
+    router.push(r0 === "not_sure" ? "/discover" : "/dashboard");
     router.refresh();
   }
 
+  const editing = !!initial;
+  const roleLabel = ROLES.find((r) => r.id === role)?.label;
+
   return (
-    <div className="grid gap-12">
+    <div className="grid grid-cols-1 gap-12 *:min-w-0">
+      <fieldset className="min-w-0">
+        <legend className="eyebrow mb-2 text-ink">{editing ? "Target role" : "1 click to start: pick a role"}</legend>
+        {!editing && <p className="mb-5 text-sm text-ink-soft">That&apos;s all we need. Hours default to 8 a week; everything else is optional and can be added later.</p>}
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+          {ROLES.map((r) => (
+            <button key={r.id} type="button" disabled={busy} onClick={() => (editing ? setRole(r.id) : save(r.id))} aria-pressed={role === r.id}
+              className={cn("pill-card sm px-5 py-6 text-center", `tone-${r.tone}`, role === r.id ? "ring-4 ring-offset-2 ring-offset-peach" : "opacity-90")}
+              style={role === r.id ? { ["--tw-ring-color" as string]: "var(--c)" } : undefined}>
+              <span className="card-title display block text-lg">{r.label}</span>
+              <span className="mt-1 block text-xs text-ink-soft">{busy && role === r.id ? "Starting…" : r.note}</span>
+            </button>
+          ))}
+        </div>
+      </fieldset>
+
       <PillCard tone="orange" size="md" className="px-8 py-8 md:px-12">
-        <label htmlFor="quick" className="eyebrow mb-3 block text-ink">Quick fill: describe yourself in one line</label>
+        <label htmlFor="quick" className="eyebrow mb-3 block text-ink">Or describe yourself in one line</label>
         <div className="flex flex-col gap-3 md:flex-row">
           <input id="quick" className="pill-input" placeholder='e.g. "BCA final year, SQL and Excel, 8 hours a week, Data Analyst"' value={quick} onChange={(e) => setQuick(e.target.value)} onKeyDown={(e) => e.key === "Enter" && quick && parse(quick)} />
           <Button onClick={() => quick && parse(quick)} disabled={!quick}>Fill</Button>
@@ -78,55 +99,46 @@ export function OnboardingForm({ skills, interests, initial, notSure }: { skills
           {SAMPLES.map((s) => <button key={s} className="tag tone-orange hover:bg-peach" onClick={() => parse(s)}>{s.length > 46 ? s.slice(0, 44) + "…" : s}</button>)}
         </div>
         {parsedNote && <p className="mt-3 text-sm text-ink-soft" role="status">{parsedNote}</p>}
+        {!editing && parsedNote && role && (
+          <Button className="mt-4" onClick={() => save()} disabled={busy}>{busy ? "Saving…" : `Continue${roleLabel ? ` as ${roleLabel}` : ""}`}</Button>
+        )}
       </PillCard>
 
-      <fieldset>
-        <legend className="eyebrow mb-4 text-ink">Target role</legend>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-          {ROLES.map((r) => (
-            <button key={r.id} type="button" onClick={() => setRole(r.id)} aria-pressed={role === r.id}
-              className={cn("pill-card sm px-5 py-6 text-center", `tone-${r.tone}`, role === r.id ? "ring-4 ring-offset-2 ring-offset-peach" : "opacity-90")}
-              style={role === r.id ? { ["--tw-ring-color" as string]: "var(--c)" } : undefined}>
-              <span className="card-title display block text-lg">{r.label}</span>
-              <span className="mt-1 block text-xs text-ink-soft">{r.note}</span>
-            </button>
-          ))}
+      <details open={editing} className="rounded-[40px] bg-white/60 px-7 py-6">
+        <summary className="cursor-pointer font-semibold">{editing ? "Details" : "Add details (optional, about 30 seconds)"}</summary>
+        <div className="mt-8 grid gap-10">
+          <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
+            <label className="grid gap-2"><span className="eyebrow text-ink">Education</span><input className="soft-input" value={education} onChange={(e) => setEducation(e.target.value)} placeholder="BCA, B.Tech CS…" /></label>
+            <label className="grid gap-2"><span className="eyebrow text-ink">Year</span>
+              <select className="soft-input" value={year} onChange={(e) => setYear(e.target.value === "" ? "" : Number(e.target.value))}>
+                <option value="">—</option>{[1, 2, 3, 4, 5].map((y) => <option key={y} value={y}>Year {y}</option>)}
+              </select>
+            </label>
+            <div className="grid grid-cols-2 gap-3">
+              <label className="grid gap-2"><span className="eyebrow text-ink">Hours / week</span><input type="number" min={2} max={40} className="soft-input" value={hours} onChange={(e) => setHours(Number(e.target.value))} /></label>
+              <label className="grid gap-2"><span className="eyebrow text-ink">Weeks</span><input type="number" min={2} max={26} className="soft-input" value={weeks} onChange={(e) => setWeeks(e.target.value === "" ? "" : Number(e.target.value))} placeholder="any" /></label>
+            </div>
+          </div>
+          <fieldset className="min-w-0">
+            <legend className="eyebrow mb-3 text-ink">Interests (used to rank roles if you&apos;re not sure)</legend>
+            <div className="flex flex-wrap gap-2">
+              {interests.map((i) => <button type="button" key={i} aria-pressed={ints.includes(i)} onClick={() => setInts(toggle(ints, i))} className={cn("tag tone-purple px-4 py-1 text-sm", ints.includes(i) && "solid")}>{i}</button>)}
+            </div>
+          </fieldset>
+          <fieldset className="min-w-0">
+            <legend className="eyebrow mb-1 text-ink">Skills you claim</legend>
+            <p className="mb-3 text-sm text-ink-soft">Shown as L0 · Claimed. Graded tasks are what move you up the ladder.</p>
+            <div className="flex flex-wrap gap-2">
+              {skills.map((s) => <button type="button" key={s.id} aria-pressed={claimed.includes(s.id)} onClick={() => setClaimed(toggle(claimed, s.id))} className={cn("tag tone-ink px-3 text-sm", claimed.includes(s.id) && "solid")}>{s.label}</button>)}
+            </div>
+          </fieldset>
+          <div className="flex flex-wrap items-center gap-4">
+            <Button size="lg" onClick={() => save()} disabled={busy || !role}>{busy ? "Saving…" : editing ? "Save profile" : role ? `Continue${roleLabel ? ` as ${roleLabel}` : ""}` : "Pick a role above first"}</Button>
+            {claimed.length > 0 && <Tag tone="amber">{claimed.length} claimed · L0</Tag>}
+          </div>
         </div>
-      </fieldset>
-
-      <div className="grid gap-8 md:grid-cols-3">
-        <label className="grid gap-2"><span className="eyebrow text-ink">Education</span><input className="soft-input" value={education} onChange={(e) => setEducation(e.target.value)} placeholder="BCA, B.Tech CS…" /></label>
-        <label className="grid gap-2"><span className="eyebrow text-ink">Year</span>
-          <select className="soft-input" value={year} onChange={(e) => setYear(e.target.value === "" ? "" : Number(e.target.value))}>
-            <option value="">—</option>{[1, 2, 3, 4, 5].map((y) => <option key={y} value={y}>Year {y}</option>)}
-          </select>
-        </label>
-        <div className="grid grid-cols-2 gap-3">
-          <label className="grid gap-2"><span className="eyebrow text-ink">Hours / week</span><input type="number" min={2} max={40} className="soft-input" value={hours} onChange={(e) => setHours(Number(e.target.value))} /></label>
-          <label className="grid gap-2"><span className="eyebrow text-ink">Weeks (optional)</span><input type="number" min={2} max={26} className="soft-input" value={weeks} onChange={(e) => setWeeks(e.target.value === "" ? "" : Number(e.target.value))} /></label>
-        </div>
-      </div>
-
-      <fieldset>
-        <legend className="eyebrow mb-3 text-ink">Interests</legend>
-        <div className="flex flex-wrap gap-2">
-          {interests.map((i) => <button type="button" key={i} aria-pressed={ints.includes(i)} onClick={() => setInts(toggle(ints, i))} className={cn("tag tone-purple px-4 py-1 text-sm", ints.includes(i) && "solid")}>{i}</button>)}
-        </div>
-      </fieldset>
-
-      <fieldset>
-        <legend className="eyebrow mb-1 text-ink">Skills you claim</legend>
-        <p className="mb-3 text-sm text-ink-soft">Shown as L0 · Claimed. Graded tasks are what move you up the ladder.</p>
-        <div className="flex flex-wrap gap-2">
-          {skills.map((s) => <button type="button" key={s.id} aria-pressed={claimed.includes(s.id)} onClick={() => setClaimed(toggle(claimed, s.id))} className={cn("tag tone-ink px-3 text-sm", claimed.includes(s.id) && "solid")}>{s.label}</button>)}
-        </div>
-      </fieldset>
-
-      <div className="flex flex-wrap items-center gap-4">
-        <Button size="lg" onClick={save} disabled={busy}>{busy ? "Saving…" : initial ? "Save profile" : "Continue"}</Button>
-        {claimed.length > 0 && <Tag tone="amber">{claimed.length} claimed · L0</Tag>}
-        {msg && <p className="text-orange-ink" role="alert">{msg}</p>}
-      </div>
+      </details>
+      {msg && <p className="text-orange-ink" role="alert">{msg}</p>}
     </div>
   );
 }

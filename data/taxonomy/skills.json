@@ -1,772 +1,882 @@
 {
-  "version": "2026-11-29",
-  "notes": "Canonical skills. JD skill strings map here via exact alias match, then normalised fuzzy match. Unmatched strings go to unmapped_skills for human review; new canonical skills are never added automatically. 'competencies' lists the assessable sub-competencies (graded by ProofPath tasks) and their share of the parent skill's market weight.",
-  "skills": [
+ "version": "2026-11-30",
+ "notes": "GENERATED from data/competency/model.json 2026.11.30-2 by scripts/intel/export-taxonomy.ts. Do not edit by hand.",
+ "source_model": "2026.11.30-2",
+ "skills": [
+  {
+   "id": "sql",
+   "label": "SQL querying",
+   "aliases": [
+    "sql",
+    "structured query language",
+    "mysql",
+    "postgresql",
+    "postgres",
+    "sql server",
+    "ms sql",
+    "t-sql",
+    "tsql",
+    "pl/sql",
+    "plsql",
+    "oracle sql",
+    "sqlite",
+    "advanced sql",
+    "sql queries",
+    "writing sql queries",
+    "bigquery",
+    "snowflake",
+    "redshift",
+    "complex sql queries",
+    "cte",
+    "ctes",
+    "common table expressions",
+    "subqueries"
+   ],
+   "prerequisites": [],
+   "competencies": [
     {
-      "id": "sql",
-      "label": "SQL",
-      "aliases": [
-        "sql",
-        "structured query language",
-        "mysql",
-        "postgresql",
-        "postgres",
-        "sql server",
-        "ms sql",
-        "t-sql",
-        "tsql",
-        "pl/sql",
-        "plsql",
-        "oracle sql",
-        "sqlite",
-        "advanced sql",
-        "sql queries",
-        "writing sql queries",
-        "relational databases",
-        "rdbms",
-        "bigquery",
-        "snowflake",
-        "redshift"
-      ],
-      "prerequisites": [],
-      "competencies": [
-        {
-          "id": "sql.joins",
-          "label": "SQL joins & join grain",
-          "share": 0.9
-        },
-        {
-          "id": "sql.aggregation",
-          "label": "SQL aggregation",
-          "share": 0.9
-        },
-        {
-          "id": "sql.aggregation_grain",
-          "label": "Aggregation grain (no fan-out)",
-          "share": 0.8
-        },
-        {
-          "id": "sql.null_handling",
-          "label": "NULL handling",
-          "share": 0.7
-        }
-      ]
+     "id": "sql.joins",
+     "label": "SQL joins & join grain",
+     "share": 0.9
     },
     {
-      "id": "sql.window_functions",
-      "label": "SQL window functions",
-      "aliases": [
-        "window functions",
-        "window function",
-        "analytical functions",
-        "cte",
-        "ctes",
-        "common table expressions",
-        "advanced sql functions"
-      ],
-      "prerequisites": [
-        "sql"
-      ],
-      "competencies": [
-        {
-          "id": "sql.window_functions",
-          "label": "Window functions",
-          "share": 1
-        }
-      ]
+     "id": "sql.aggregation",
+     "label": "SQL aggregation",
+     "share": 0.9
     },
     {
-      "id": "data_cleaning",
-      "label": "Data cleaning & validation",
-      "aliases": [
-        "data cleaning",
-        "data cleansing",
-        "data wrangling",
-        "data preparation",
-        "data quality",
-        "data validation",
-        "data integrity",
-        "data accuracy",
-        "data munging",
-        "data preprocessing"
-      ],
-      "prerequisites": [
-        "sql"
-      ],
-      "competencies": [
-        {
-          "id": "data_cleaning.dedup",
-          "label": "De-duplication",
-          "share": 0.9
-        },
-        {
-          "id": "data_validation",
-          "label": "Data validation",
-          "share": 0.8
-        }
-      ]
+     "id": "sql.aggregation_grain",
+     "label": "Aggregation grain (no fan-out)",
+     "share": 0.8
     },
     {
-      "id": "business_understanding",
-      "label": "Business logic & domain understanding",
-      "aliases": [
-        "business understanding",
-        "business acumen",
-        "domain knowledge",
-        "business logic",
-        "business requirements",
-        "requirement gathering",
-        "requirements gathering",
-        "kpis",
-        "kpi",
-        "business metrics",
-        "metrics definition"
-      ],
-      "prerequisites": [],
-      "competencies": [
-        {
-          "id": "business_logic.filters",
-          "label": "Applying business rules (filters)",
-          "share": 1
-        }
-      ]
-    },
-    {
-      "id": "communication",
-      "label": "Stakeholder communication",
-      "aliases": [
-        "communication",
-        "communication skills",
-        "verbal and written communication",
-        "written communication",
-        "stakeholder management",
-        "presentation skills",
-        "storytelling",
-        "data storytelling",
-        "reporting insights",
-        "present findings",
-        "presenting insights"
-      ],
-      "prerequisites": [],
-      "competencies": [
-        {
-          "id": "communication.stakeholder",
-          "label": "Explaining results to stakeholders",
-          "share": 1
-        }
-      ]
-    },
-    {
-      "id": "problem_solving",
-      "label": "Problem framing & analytical thinking",
-      "aliases": [
-        "problem solving",
-        "problem-solving",
-        "analytical skills",
-        "analytical thinking",
-        "critical thinking",
-        "logical thinking",
-        "attention to detail",
-        "root cause analysis"
-      ],
-      "prerequisites": [],
-      "competencies": [
-        {
-          "id": "problem_framing",
-          "label": "Problem framing",
-          "share": 1
-        }
-      ]
-    },
-    {
-      "id": "excel",
-      "label": "Excel / Spreadsheets",
-      "aliases": [
-        "excel",
-        "ms excel",
-        "microsoft excel",
-        "advanced excel",
-        "spreadsheets",
-        "google sheets",
-        "vlookup",
-        "xlookup",
-        "pivot tables",
-        "pivot table",
-        "excel formulas"
-      ],
-      "prerequisites": []
-    },
-    {
-      "id": "power_bi",
-      "label": "Power BI",
-      "aliases": [
-        "power bi",
-        "powerbi",
-        "dax",
-        "power query",
-        "power-bi"
-      ],
-      "prerequisites": [
-        "excel"
-      ]
-    },
-    {
-      "id": "tableau",
-      "label": "Tableau",
-      "aliases": [
-        "tableau",
-        "tableau desktop"
-      ],
-      "prerequisites": [
-        "excel"
-      ]
-    },
-    {
-      "id": "data_visualization",
-      "label": "Dashboards & visualisation",
-      "aliases": [
-        "data visualization",
-        "data visualisation",
-        "dashboards",
-        "dashboard",
-        "dashboarding",
-        "reporting",
-        "bi tools",
-        "business intelligence",
-        "looker",
-        "looker studio",
-        "data studio",
-        "visualization tools",
-        "qlik",
-        "metabase"
-      ],
-      "prerequisites": []
-    },
-    {
-      "id": "python",
-      "label": "Python",
-      "aliases": [
-        "python",
-        "python programming",
-        "python3",
-        "core python"
-      ],
-      "prerequisites": []
-    },
-    {
-      "id": "pandas",
-      "label": "Pandas / NumPy",
-      "aliases": [
-        "pandas",
-        "numpy",
-        "python libraries",
-        "data analysis libraries",
-        "matplotlib",
-        "seaborn",
-        "jupyter"
-      ],
-      "prerequisites": [
-        "python"
-      ]
-    },
-    {
-      "id": "statistics",
-      "label": "Statistics",
-      "aliases": [
-        "statistics",
-        "statistical analysis",
-        "probability",
-        "hypothesis testing",
-        "a/b testing",
-        "ab testing",
-        "regression",
-        "descriptive statistics",
-        "inferential statistics",
-        "statistical methods",
-        "statistical",
-        "statistical concepts",
-        "statistical knowledge"
-      ],
-      "prerequisites": [
-        "math"
-      ]
-    },
-    {
-      "id": "math",
-      "label": "Mathematics",
-      "aliases": [
-        "mathematics",
-        "maths",
-        "math",
-        "linear algebra",
-        "calculus",
-        "quantitative skills",
-        "numerical skills",
-        "aptitude"
-      ],
-      "prerequisites": []
-    },
-    {
-      "id": "etl",
-      "label": "ETL & data pipelines",
-      "aliases": [
-        "etl",
-        "elt",
-        "data pipelines",
-        "data pipeline",
-        "airflow",
-        "dbt",
-        "data warehousing",
-        "data warehouse",
-        "data modeling",
-        "data modelling",
-        "ssis"
-      ],
-      "prerequisites": [
-        "sql"
-      ]
-    },
-    {
-      "id": "r_lang",
-      "label": "R",
-      "aliases": [
-        "r",
-        "r programming",
-        "rstudio"
-      ],
-      "prerequisites": [
-        "statistics"
-      ]
-    },
-    {
-      "id": "javascript",
-      "label": "JavaScript",
-      "aliases": [
-        "javascript",
-        "js",
-        "es6",
-        "ecmascript"
-      ],
-      "prerequisites": [
-        "html_css"
-      ]
-    },
-    {
-      "id": "typescript",
-      "label": "TypeScript",
-      "aliases": [
-        "typescript",
-        "ts"
-      ],
-      "prerequisites": [
-        "javascript"
-      ]
-    },
-    {
-      "id": "html_css",
-      "label": "HTML & CSS",
-      "aliases": [
-        "html",
-        "css",
-        "html5",
-        "css3",
-        "html/css",
-        "responsive design",
-        "tailwind",
-        "tailwind css",
-        "bootstrap",
-        "sass",
-        "scss"
-      ],
-      "prerequisites": []
-    },
-    {
-      "id": "react",
-      "label": "React",
-      "aliases": [
-        "react",
-        "reactjs",
-        "react.js",
-        "react js",
-        "redux",
-        "next.js",
-        "nextjs",
-        "react hooks"
-      ],
-      "prerequisites": [
-        "javascript"
-      ]
-    },
-    {
-      "id": "frontend_frameworks",
-      "label": "Other frontend frameworks",
-      "aliases": [
-        "angular",
-        "angularjs",
-        "vue",
-        "vue.js",
-        "vuejs",
-        "svelte"
-      ],
-      "prerequisites": [
-        "javascript"
-      ]
-    },
-    {
-      "id": "nodejs",
-      "label": "Node.js",
-      "aliases": [
-        "node",
-        "node.js",
-        "nodejs",
-        "express",
-        "express.js",
-        "expressjs",
-        "nestjs"
-      ],
-      "prerequisites": [
-        "javascript"
-      ]
-    },
-    {
-      "id": "java",
-      "label": "Java",
-      "aliases": [
-        "java",
-        "core java",
-        "java 8",
-        "java 11",
-        "j2ee",
-        "jdbc"
-      ],
-      "prerequisites": [
-        "oop"
-      ]
-    },
-    {
-      "id": "spring",
-      "label": "Spring Boot",
-      "aliases": [
-        "spring",
-        "spring boot",
-        "springboot",
-        "spring framework",
-        "hibernate",
-        "jpa",
-        "spring mvc"
-      ],
-      "prerequisites": [
-        "java"
-      ]
-    },
-    {
-      "id": "backend_languages",
-      "label": "Other backend languages",
-      "aliases": [
-        "golang",
-        "go",
-        "c#",
-        ".net",
-        "dotnet",
-        "asp.net",
-        "php",
-        "laravel",
-        "ruby",
-        "rails",
-        "django",
-        "flask",
-        "fastapi",
-        "c++",
-        "kotlin"
-      ],
-      "prerequisites": [
-        "oop"
-      ]
-    },
-    {
-      "id": "rest_api",
-      "label": "REST APIs & HTTP",
-      "aliases": [
-        "rest",
-        "rest api",
-        "rest apis",
-        "restful",
-        "restful apis",
-        "restful services",
-        "api development",
-        "apis",
-        "http",
-        "web services",
-        "microservices",
-        "graphql",
-        "json",
-        "postman"
-      ],
-      "prerequisites": []
-    },
-    {
-      "id": "databases",
-      "label": "Database design",
-      "aliases": [
-        "database design",
-        "databases",
-        "database",
-        "schema design",
-        "nosql",
-        "mongodb",
-        "redis",
-        "dynamodb",
-        "cassandra",
-        "indexing",
-        "orm"
-      ],
-      "prerequisites": [
-        "sql"
-      ]
-    },
-    {
-      "id": "oop",
-      "label": "OOP & design",
-      "aliases": [
-        "oop",
-        "oops",
-        "object oriented programming",
-        "object-oriented programming",
-        "design patterns",
-        "solid principles",
-        "low level design",
-        "lld",
-        "system design"
-      ],
-      "prerequisites": []
-    },
-    {
-      "id": "dsa",
-      "label": "Data structures & algorithms",
-      "aliases": [
-        "data structures",
-        "algorithms",
-        "dsa",
-        "data structures and algorithms",
-        "problem solving using dsa",
-        "competitive programming"
-      ],
-      "prerequisites": []
-    },
-    {
-      "id": "git",
-      "label": "Git & version control",
-      "aliases": [
-        "git",
-        "github",
-        "gitlab",
-        "version control",
-        "bitbucket"
-      ],
-      "prerequisites": []
-    },
-    {
-      "id": "testing",
-      "label": "Software testing",
-      "aliases": [
-        "unit testing",
-        "jest",
-        "junit",
-        "pytest",
-        "test driven development",
-        "tdd",
-        "integration testing",
-        "debugging"
-      ],
-      "prerequisites": []
-    },
-    {
-      "id": "cloud",
-      "label": "Cloud (AWS/GCP/Azure)",
-      "aliases": [
-        "aws",
-        "azure",
-        "gcp",
-        "google cloud",
-        "cloud",
-        "cloud computing",
-        "ec2",
-        "s3",
-        "lambda",
-        "cloud platforms"
-      ],
-      "prerequisites": []
-    },
-    {
-      "id": "devops",
-      "label": "Docker, CI/CD & Linux",
-      "aliases": [
-        "docker",
-        "kubernetes",
-        "k8s",
-        "ci/cd",
-        "cicd",
-        "jenkins",
-        "linux",
-        "unix",
-        "shell scripting",
-        "bash",
-        "devops",
-        "containers"
-      ],
-      "prerequisites": []
-    },
-    {
-      "id": "machine_learning",
-      "label": "Machine learning",
-      "aliases": [
-        "machine learning",
-        "ml",
-        "supervised learning",
-        "unsupervised learning",
-        "classification",
-        "clustering",
-        "predictive modeling",
-        "predictive modelling",
-        "ml algorithms",
-        "feature engineering",
-        "model evaluation",
-        "xgboost"
-      ],
-      "prerequisites": [
-        "python",
-        "statistics"
-      ]
-    },
-    {
-      "id": "scikit_learn",
-      "label": "scikit-learn",
-      "aliases": [
-        "scikit-learn",
-        "sklearn",
-        "scikit learn"
-      ],
-      "prerequisites": [
-        "machine_learning"
-      ]
-    },
-    {
-      "id": "deep_learning",
-      "label": "Deep learning",
-      "aliases": [
-        "deep learning",
-        "neural networks",
-        "cnn",
-        "rnn",
-        "transformers",
-        "computer vision",
-        "opencv"
-      ],
-      "prerequisites": [
-        "machine_learning"
-      ]
-    },
-    {
-      "id": "dl_frameworks",
-      "label": "PyTorch / TensorFlow",
-      "aliases": [
-        "pytorch",
-        "tensorflow",
-        "keras",
-        "jax",
-        "hugging face",
-        "huggingface"
-      ],
-      "prerequisites": [
-        "deep_learning"
-      ]
-    },
-    {
-      "id": "nlp",
-      "label": "NLP",
-      "aliases": [
-        "nlp",
-        "natural language processing",
-        "text analytics",
-        "spacy",
-        "nltk"
-      ],
-      "prerequisites": [
-        "machine_learning"
-      ]
-    },
-    {
-      "id": "genai",
-      "label": "LLMs & GenAI",
-      "aliases": [
-        "llm",
-        "llms",
-        "large language models",
-        "generative ai",
-        "genai",
-        "gen ai",
-        "prompt engineering",
-        "rag",
-        "retrieval augmented generation",
-        "langchain",
-        "llamaindex",
-        "openai api",
-        "vector databases",
-        "fine-tuning",
-        "ai tools",
-        "chatgpt",
-        "copilot",
-        "ai-assisted development"
-      ],
-      "prerequisites": [
-        "python"
-      ]
-    },
-    {
-      "id": "mlops",
-      "label": "MLOps & deployment",
-      "aliases": [
-        "mlops",
-        "model deployment",
-        "mlflow",
-        "kubeflow",
-        "model monitoring",
-        "sagemaker",
-        "vertex ai"
-      ],
-      "prerequisites": [
-        "machine_learning",
-        "devops"
-      ]
-    },
-    {
-      "id": "big_data",
-      "label": "Big data (Spark/Hadoop)",
-      "aliases": [
-        "spark",
-        "pyspark",
-        "hadoop",
-        "big data",
-        "databricks",
-        "hive",
-        "kafka"
-      ],
-      "prerequisites": [
-        "sql",
-        "python"
-      ]
-    },
-    {
-      "id": "agile",
-      "label": "Agile ways of working",
-      "aliases": [
-        "agile",
-        "scrum",
-        "jira",
-        "kanban",
-        "sdlc"
-      ],
-      "prerequisites": []
+     "id": "sql.null_handling",
+     "label": "NULL handling",
+     "share": 0.7
     }
-  ]
+   ]
+  },
+  {
+   "id": "sql.window_functions",
+   "label": "SQL window functions",
+   "aliases": [
+    "window functions",
+    "window function",
+    "analytical functions",
+    "advanced sql functions"
+   ],
+   "prerequisites": [
+    "sql"
+   ],
+   "competencies": [
+    {
+     "id": "sql.window_functions",
+     "label": "Window functions",
+     "share": 1
+    }
+   ]
+  },
+  {
+   "id": "sql.query_optimisation",
+   "label": "Query optimisation & performance",
+   "aliases": [
+    "query optimization",
+    "query optimisation",
+    "query tuning",
+    "sql tuning",
+    "sql performance tuning",
+    "execution plans",
+    "execution plan",
+    "explain plan"
+   ],
+   "prerequisites": [
+    "sql"
+   ]
+  },
+  {
+   "id": "databases.relational",
+   "label": "Relational database fundamentals",
+   "aliases": [
+    "relational databases",
+    "relational database",
+    "rdbms",
+    "relational database management systems",
+    "acid properties",
+    "database normalization",
+    "database normalisation"
+   ],
+   "prerequisites": []
+  },
+  {
+   "id": "data_modeling",
+   "label": "Data modelling",
+   "aliases": [
+    "data modeling",
+    "dimensional modeling",
+    "dimensional modelling",
+    "star schema",
+    "snowflake schema",
+    "entity relationship diagrams",
+    "er diagrams"
+   ],
+   "prerequisites": [
+    "sql"
+   ]
+  },
+  {
+   "id": "data_cleaning",
+   "label": "Data cleaning & validation",
+   "aliases": [
+    "data cleaning",
+    "data cleansing",
+    "data wrangling",
+    "data preparation",
+    "data quality",
+    "data validation",
+    "data integrity",
+    "data accuracy",
+    "data munging",
+    "data preprocessing"
+   ],
+   "prerequisites": [
+    "sql"
+   ],
+   "competencies": [
+    {
+     "id": "data_cleaning.dedup",
+     "label": "De-duplication",
+     "share": 0.9
+    },
+    {
+     "id": "data_validation",
+     "label": "Data validation",
+     "share": 0.8
+    }
+   ]
+  },
+  {
+   "id": "business_understanding",
+   "label": "Business logic & domain understanding",
+   "aliases": [
+    "business understanding",
+    "business acumen",
+    "domain knowledge",
+    "business logic",
+    "business requirements",
+    "requirement gathering",
+    "requirements gathering",
+    "kpis",
+    "kpi",
+    "business metrics",
+    "metrics definition"
+   ],
+   "prerequisites": [],
+   "competencies": [
+    {
+     "id": "business_logic.filters",
+     "label": "Applying business rules (filters)",
+     "share": 1
+    }
+   ]
+  },
+  {
+   "id": "communication",
+   "label": "Stakeholder communication",
+   "aliases": [
+    "communication",
+    "communication skills",
+    "verbal and written communication",
+    "written communication",
+    "stakeholder management",
+    "presentation skills",
+    "storytelling",
+    "data storytelling",
+    "reporting insights",
+    "present findings",
+    "presenting insights"
+   ],
+   "prerequisites": [],
+   "competencies": [
+    {
+     "id": "communication.stakeholder",
+     "label": "Explaining results to stakeholders",
+     "share": 1
+    }
+   ]
+  },
+  {
+   "id": "problem_solving",
+   "label": "Problem framing & analytical thinking",
+   "aliases": [
+    "problem solving",
+    "problem-solving",
+    "analytical skills",
+    "analytical thinking",
+    "critical thinking",
+    "logical thinking",
+    "attention to detail",
+    "root cause analysis"
+   ],
+   "prerequisites": [],
+   "competencies": [
+    {
+     "id": "problem_framing",
+     "label": "Problem framing",
+     "share": 1
+    }
+   ]
+  },
+  {
+   "id": "excel",
+   "label": "Excel / Spreadsheets",
+   "aliases": [
+    "excel",
+    "ms excel",
+    "microsoft excel",
+    "advanced excel",
+    "spreadsheets",
+    "google sheets",
+    "vlookup",
+    "xlookup",
+    "pivot tables",
+    "pivot table",
+    "excel formulas"
+   ],
+   "prerequisites": []
+  },
+  {
+   "id": "power_bi",
+   "label": "Power BI",
+   "aliases": [
+    "powerbi",
+    "dax",
+    "power query",
+    "power-bi"
+   ],
+   "prerequisites": [
+    "excel"
+   ]
+  },
+  {
+   "id": "tableau",
+   "label": "Tableau",
+   "aliases": [
+    "tableau desktop"
+   ],
+   "prerequisites": [
+    "excel"
+   ]
+  },
+  {
+   "id": "data_visualization",
+   "label": "Dashboards & visualisation",
+   "aliases": [
+    "data visualization",
+    "data visualisation",
+    "dashboards",
+    "dashboard",
+    "dashboarding",
+    "reporting",
+    "bi tools",
+    "business intelligence",
+    "looker",
+    "looker studio",
+    "data studio",
+    "visualization tools",
+    "qlik",
+    "metabase"
+   ],
+   "prerequisites": []
+  },
+  {
+   "id": "python",
+   "label": "Python",
+   "aliases": [
+    "python programming",
+    "python3",
+    "core python"
+   ],
+   "prerequisites": []
+  },
+  {
+   "id": "pandas",
+   "label": "Pandas / NumPy",
+   "aliases": [
+    "pandas",
+    "numpy",
+    "python libraries",
+    "data analysis libraries",
+    "matplotlib",
+    "seaborn",
+    "jupyter"
+   ],
+   "prerequisites": [
+    "python"
+   ]
+  },
+  {
+   "id": "statistics",
+   "label": "Statistics",
+   "aliases": [
+    "statistical analysis",
+    "probability",
+    "hypothesis testing",
+    "a/b testing",
+    "ab testing",
+    "regression",
+    "descriptive statistics",
+    "inferential statistics",
+    "statistical methods",
+    "statistical",
+    "statistical concepts",
+    "statistical knowledge"
+   ],
+   "prerequisites": [
+    "math"
+   ]
+  },
+  {
+   "id": "math",
+   "label": "Mathematics",
+   "aliases": [
+    "maths",
+    "math",
+    "linear algebra",
+    "calculus",
+    "quantitative skills",
+    "numerical skills"
+   ],
+   "prerequisites": []
+  },
+  {
+   "id": "etl",
+   "label": "ETL & data pipelines",
+   "aliases": [
+    "etl",
+    "elt",
+    "data pipelines",
+    "data pipeline",
+    "airflow",
+    "dbt",
+    "data warehousing",
+    "data warehouse",
+    "ssis"
+   ],
+   "prerequisites": [
+    "sql"
+   ]
+  },
+  {
+   "id": "big_data",
+   "label": "Big data (Spark/Hadoop)",
+   "aliases": [
+    "spark",
+    "pyspark",
+    "hadoop",
+    "big data",
+    "databricks",
+    "hive",
+    "kafka"
+   ],
+   "prerequisites": [
+    "sql",
+    "python"
+   ]
+  },
+  {
+   "id": "r_lang",
+   "label": "R",
+   "aliases": [
+    "r programming",
+    "rstudio"
+   ],
+   "prerequisites": [
+    "statistics"
+   ]
+  },
+  {
+   "id": "javascript",
+   "label": "JavaScript",
+   "aliases": [
+    "js",
+    "es6",
+    "ecmascript"
+   ],
+   "prerequisites": [
+    "html_css"
+   ]
+  },
+  {
+   "id": "typescript",
+   "label": "TypeScript",
+   "aliases": [
+    "ts"
+   ],
+   "prerequisites": [
+    "javascript"
+   ]
+  },
+  {
+   "id": "html_css",
+   "label": "HTML & CSS",
+   "aliases": [
+    "html",
+    "css",
+    "html5",
+    "css3",
+    "html/css",
+    "responsive design",
+    "tailwind",
+    "tailwind css",
+    "bootstrap",
+    "sass",
+    "scss"
+   ],
+   "prerequisites": []
+  },
+  {
+   "id": "react",
+   "label": "React",
+   "aliases": [
+    "reactjs",
+    "react.js",
+    "react js",
+    "redux",
+    "next.js",
+    "nextjs",
+    "react hooks"
+   ],
+   "prerequisites": [
+    "javascript"
+   ]
+  },
+  {
+   "id": "frontend_frameworks",
+   "label": "Other frontend frameworks",
+   "aliases": [
+    "angular",
+    "angularjs",
+    "vue",
+    "vue.js",
+    "vuejs",
+    "svelte"
+   ],
+   "prerequisites": [
+    "javascript"
+   ]
+  },
+  {
+   "id": "nodejs",
+   "label": "Node.js",
+   "aliases": [
+    "node",
+    "nodejs",
+    "express",
+    "express.js",
+    "expressjs",
+    "nestjs"
+   ],
+   "prerequisites": [
+    "javascript"
+   ]
+  },
+  {
+   "id": "java",
+   "label": "Java",
+   "aliases": [
+    "core java",
+    "java 8",
+    "java 11",
+    "j2ee",
+    "jdbc"
+   ],
+   "prerequisites": [
+    "oop"
+   ]
+  },
+  {
+   "id": "spring",
+   "label": "Spring Boot",
+   "aliases": [
+    "spring",
+    "springboot",
+    "spring framework",
+    "hibernate",
+    "jpa",
+    "spring mvc"
+   ],
+   "prerequisites": [
+    "java"
+   ]
+  },
+  {
+   "id": "backend_languages",
+   "label": "Other backend languages",
+   "aliases": [
+    "golang",
+    "go",
+    "c#",
+    ".net",
+    "dotnet",
+    "asp.net",
+    "php",
+    "laravel",
+    "ruby",
+    "rails",
+    "django",
+    "flask",
+    "fastapi",
+    "c++",
+    "kotlin"
+   ],
+   "prerequisites": [
+    "oop"
+   ]
+  },
+  {
+   "id": "rest_api",
+   "label": "REST APIs & HTTP",
+   "aliases": [
+    "rest",
+    "rest api",
+    "rest apis",
+    "restful",
+    "restful apis",
+    "restful services",
+    "api development",
+    "apis",
+    "http",
+    "web services",
+    "microservices",
+    "graphql",
+    "json",
+    "postman"
+   ],
+   "prerequisites": []
+  },
+  {
+   "id": "api_security",
+   "label": "API security: authentication & authorisation",
+   "aliases": [
+    "api security",
+    "authentication",
+    "authorization",
+    "authorisation",
+    "oauth2",
+    "jwt",
+    "access control"
+   ],
+   "prerequisites": [
+    "rest_api"
+   ]
+  },
+  {
+   "id": "databases",
+   "label": "Database & schema design",
+   "aliases": [
+    "database design",
+    "databases",
+    "database",
+    "schema design",
+    "orm"
+   ],
+   "prerequisites": [
+    "sql"
+   ]
+  },
+  {
+   "id": "nosql",
+   "label": "NoSQL databases",
+   "aliases": [
+    "nosql",
+    "no-sql",
+    "mongodb",
+    "mongo db",
+    "redis",
+    "dynamodb",
+    "cassandra",
+    "couchbase",
+    "document databases"
+   ],
+   "prerequisites": [
+    "databases"
+   ]
+  },
+  {
+   "id": "oop",
+   "label": "OOP & design",
+   "aliases": [
+    "oop",
+    "oops",
+    "object oriented programming",
+    "object-oriented programming",
+    "design patterns",
+    "solid principles",
+    "low level design",
+    "lld"
+   ],
+   "prerequisites": []
+  },
+  {
+   "id": "system_design",
+   "label": "System design",
+   "aliases": [
+    "high level design",
+    "hld",
+    "distributed systems",
+    "scalable systems"
+   ],
+   "prerequisites": [
+    "oop",
+    "databases"
+   ]
+  },
+  {
+   "id": "dsa",
+   "label": "Data structures & algorithms",
+   "aliases": [
+    "data structures",
+    "algorithms",
+    "dsa",
+    "data structures and algorithms",
+    "problem solving using dsa",
+    "competitive programming"
+   ],
+   "prerequisites": []
+  },
+  {
+   "id": "git",
+   "label": "Git & version control",
+   "aliases": [
+    "git",
+    "github",
+    "gitlab",
+    "version control",
+    "bitbucket"
+   ],
+   "prerequisites": []
+  },
+  {
+   "id": "testing",
+   "label": "Software testing",
+   "aliases": [
+    "unit testing",
+    "jest",
+    "junit",
+    "pytest",
+    "test driven development",
+    "tdd",
+    "integration testing"
+   ],
+   "prerequisites": []
+  },
+  {
+   "id": "cloud",
+   "label": "Cloud (AWS/GCP/Azure)",
+   "aliases": [
+    "aws",
+    "azure",
+    "gcp",
+    "google cloud",
+    "cloud",
+    "cloud computing",
+    "ec2",
+    "s3",
+    "lambda",
+    "cloud platforms"
+   ],
+   "prerequisites": []
+  },
+  {
+   "id": "devops",
+   "label": "Docker, CI/CD & Linux",
+   "aliases": [
+    "docker",
+    "kubernetes",
+    "k8s",
+    "ci/cd",
+    "cicd",
+    "jenkins",
+    "linux",
+    "unix",
+    "shell scripting",
+    "bash",
+    "devops",
+    "containers"
+   ],
+   "prerequisites": []
+  },
+  {
+   "id": "machine_learning",
+   "label": "Machine learning",
+   "aliases": [
+    "ml",
+    "supervised learning",
+    "unsupervised learning",
+    "classification",
+    "clustering",
+    "predictive modeling",
+    "predictive modelling",
+    "ml algorithms",
+    "xgboost"
+   ],
+   "prerequisites": [
+    "python",
+    "statistics"
+   ]
+  },
+  {
+   "id": "ml.feature_engineering",
+   "label": "Feature engineering",
+   "aliases": [
+    "feature selection",
+    "feature extraction"
+   ],
+   "prerequisites": [
+    "machine_learning",
+    "pandas"
+   ]
+  },
+  {
+   "id": "ml.model_evaluation",
+   "label": "Model evaluation & validation",
+   "aliases": [
+    "model evaluation",
+    "model validation",
+    "cross-validation",
+    "cross validation",
+    "confusion matrix",
+    "precision and recall",
+    "roc auc",
+    "roc-auc",
+    "f1 score",
+    "evaluation metrics"
+   ],
+   "prerequisites": [
+    "machine_learning",
+    "statistics"
+   ]
+  },
+  {
+   "id": "scikit_learn",
+   "label": "scikit-learn",
+   "aliases": [
+    "sklearn",
+    "scikit learn"
+   ],
+   "prerequisites": [
+    "machine_learning"
+   ]
+  },
+  {
+   "id": "deep_learning",
+   "label": "Deep learning",
+   "aliases": [
+    "neural networks",
+    "cnn",
+    "rnn",
+    "transformers",
+    "computer vision",
+    "opencv"
+   ],
+   "prerequisites": [
+    "machine_learning"
+   ]
+  },
+  {
+   "id": "dl_frameworks",
+   "label": "PyTorch / TensorFlow",
+   "aliases": [
+    "pytorch",
+    "tensorflow",
+    "keras",
+    "jax",
+    "hugging face",
+    "huggingface"
+   ],
+   "prerequisites": [
+    "deep_learning"
+   ]
+  },
+  {
+   "id": "nlp",
+   "label": "NLP",
+   "aliases": [
+    "natural language processing",
+    "text analytics",
+    "spacy",
+    "nltk"
+   ],
+   "prerequisites": [
+    "machine_learning"
+   ]
+  },
+  {
+   "id": "genai",
+   "label": "LLM application development",
+   "aliases": [
+    "llms & genai",
+    "llm",
+    "llms",
+    "large language models",
+    "generative ai",
+    "genai",
+    "gen ai",
+    "prompt engineering",
+    "rag",
+    "retrieval augmented generation",
+    "langchain",
+    "llamaindex",
+    "openai api",
+    "vector databases",
+    "fine-tuning"
+   ],
+   "prerequisites": [
+    "python"
+   ]
+  },
+  {
+   "id": "mlops",
+   "label": "MLOps & deployment",
+   "aliases": [
+    "mlops",
+    "model deployment",
+    "mlflow",
+    "kubeflow",
+    "model monitoring",
+    "sagemaker",
+    "vertex ai"
+   ],
+   "prerequisites": [
+    "machine_learning",
+    "devops"
+   ]
+  },
+  {
+   "id": "ai_assisted_work",
+   "label": "Working with AI assistants",
+   "aliases": [
+    "ai tools",
+    "chatgpt",
+    "copilot",
+    "github copilot",
+    "ai-assisted development",
+    "ai assisted development",
+    "ai-assisted coding"
+   ],
+   "prerequisites": []
+  },
+  {
+   "id": "agile",
+   "label": "Agile ways of working",
+   "aliases": [
+    "agile",
+    "scrum",
+    "jira",
+    "kanban",
+    "sdlc"
+   ],
+   "prerequisites": []
+  }
+ ]
 }

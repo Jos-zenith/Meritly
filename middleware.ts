@@ -17,7 +17,7 @@ export async function middleware(req: NextRequest) {
       const id = crypto.randomUUID();
       req.cookies.set("pp_uid", id);
       const r = NextResponse.next({ request: req });
-      r.cookies.set("pp_uid", id, { httpOnly: true, sameSite: "lax", path: "/", maxAge: YEAR });
+      r.cookies.set("pp_uid", id, { httpOnly: true, sameSite: "lax", secure: req.nextUrl.protocol === "https:", path: "/", maxAge: YEAR });
       return r;
     }
     return res;

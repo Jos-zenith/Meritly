@@ -16,8 +16,8 @@ export function WritingWorkspace({ t2SubmissionId, t2Date, t2Passed, t2Output, c
   const [err, setErr] = useState<string | null>(null);
   const words = (text.trim().match(/\S+/g) ?? []).length;
   return (
-    <div className="grid gap-10 lg:grid-cols-[1fr_1.2fr]">
-      <aside className="grid content-start gap-6">
+    <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1fr_1.2fr]">
+      <aside className="grid min-w-0 grid-cols-1 content-start *:min-w-0 gap-6">
         <div>
           <p className="eyebrow mb-2 text-ink">Your T2 output ({t2Date}, {t2Passed} hidden tests)</p>
           {t2Output ? <ResultTable columns={t2Output.columns} rows={t2Output.rows} /> : <p className="text-sm text-ink-soft">No output captured.</p>}
@@ -27,7 +27,7 @@ export function WritingWorkspace({ t2SubmissionId, t2Date, t2Passed, t2Output, c
           <ResultTable columns={["category", "september", "october", "change"]} rows={categories.map((c) => [c.category, c.sep, c.oct, c.delta])} />
         </div>
       </aside>
-      <section className="grid content-start gap-4">
+      <section className="grid min-w-0 grid-cols-1 content-start *:min-w-0 gap-4">
         <label htmlFor="t3" className="eyebrow text-ink">Your note to the ops head</label>
         <textarea id="t3" className="soft-input min-h-[300px] rounded-[32px] p-6 text-base leading-relaxed" value={text} onChange={(e) => setText(e.target.value)} placeholder="Lead with the answer. Use your numbers. One caveat. One next step." />
         <div className="flex flex-wrap items-center gap-3">

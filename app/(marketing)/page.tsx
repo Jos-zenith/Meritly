@@ -1,19 +1,19 @@
 import { ButtonLink, CardTitle, PillCard, StaggerGrid, Tag, TagRow } from "@/components/ui/kit";
 import { TryAsPriya } from "@/components/session-buttons";
-import { latestSnapshot, snapshotsFor } from "@/lib/services/market";
-import { ROLES } from "@/lib/market/types";
+import { latestSnapshot, marketTotals, snapshotsFor } from "@/lib/services/market";
+import { SourceLine } from "@/components/source-line";
 import { fmtDate } from "@/lib/ui";
 
 export default function Landing() {
   const da = latestSnapshot("data_analyst");
-  const total = ROLES.reduce((s, r) => s + (latestSnapshot(r)?.jd_count ?? 0), 0);
+  const t = marketTotals();
   const builds = snapshotsFor("data_analyst").length;
   const steps = [
-    { tone: "teal" as const, title: "Real JDs", body: `${total} fresher job descriptions, parsed into a competency graph.`, tags: [`${da?.jd_count ?? 0} Data Analyst`, da?.date_range ? `${fmtDate(da.date_range.from)} → ${fmtDate(da.date_range.to)}` : "snapshot", `${builds} build${builds === 1 ? "" : "s"}`] },
+    { tone: "teal" as const, title: "Real JDs", body: `${t.inRoles} unique job postings across 4 roles, parsed into a competency graph.`, tags: [`n = ${da?.jd_count ?? 0} Data Analyst`, `retrieved ${fmtDate(t.retrieved)}`, `${builds} build${builds === 1 ? "" : "s"}`] },
     { tone: "orange" as const, title: "Work sample", body: "A 10-minute SQL task on messy QuickKart data, like the job.", tags: ["Duplicates", "NULLs", "Refunds"] },
     { tone: "ink" as const, title: "Hidden tests", body: "Your query runs on 3 unseen datasets. Each test isolates one trap.", tags: ["sql.js", "Deterministic", "No AI"] },
-    { tone: "purple" as const, title: "Defend it", body: "A 3-question viva quotes your own code back to you.", tags: ["L3 Defended", "AI-assessed"] },
-    { tone: "amber" as const, title: "Gap map", body: "Unassessed, failed and stale are different states. Claims count as zero.", tags: ["Demonstrated", "Coverage", "Critical"] },
+    { tone: "purple" as const, title: "Defend it", body: "A short viva quotes your own code back to you and adapts to your answers.", tags: ["L3 after review", "AI-assessed"] },
+    { tone: "amber" as const, title: "Gap map", body: "Your pathway's requirements, met or not, with the reason. No evidence is never read as inability; claims count for nothing.", tags: ["Critical first", "No percentages", "Next step"] },
     { tone: "teal" as const, title: "Roadmap", body: "Week by week, sized to your hours. Every item produces evidence.", tags: ["Retests", "Projects", "Prep"] },
   ];
   return (
@@ -29,7 +29,7 @@ export default function Landing() {
         <div className="flex flex-wrap items-center gap-4">
           <ButtonLink href="/onboarding" size="lg">Start</ButtonLink>
           <TryAsPriya />
-          <span className="text-sm text-ink-soft">Not sure which role? <a className="underline underline-offset-4" href="/onboarding?goal=not_sure">Start with 3 taste tasks.</a></span>
+          <span className="text-sm text-ink-soft">Not sure which role? <a className="inline-flex min-h-6 items-center underline underline-offset-4" href="/onboarding?goal=not_sure">Start with 3 taste tasks.</a></span>
         </div>
       </section>
 
@@ -50,9 +50,10 @@ export default function Landing() {
             </PillCard>
           ))}
         </StaggerGrid>
+        <SourceLine className="mt-12" text={`Source: LinkedIn public job posts, India (one-off scrape, licence not cleared) · retrieved ${fmtDate(t.retrieved)} · ${t.allKept} unique postings after de-duplication, ${t.inRoles} in the 4 covered roles, ${t.other} outside them · Data Analyst gap map: n = ${da?.jd_count ?? 0} postings with no explicit requirement above 2 years · posted ${fmtDate(da?.date_range?.from)} – ${fmtDate(da?.date_range?.to)}`} />
       </section>
 
-      <section className="grid gap-8 md:grid-cols-2">
+      <section className="grid grid-cols-1 gap-8 md:grid-cols-2">
         <PillCard tone="teal" size="md" className="px-10 py-10">
           <h3 className="display card-title text-2xl">Deliberately not AI</h3>
           <p className="mt-3 text-ink-soft">SQL grading, defect detection, dataset generation, market weights, evidence levels, readiness numbers and roadmap scheduling are plain, tested code. The same query always gets the same score.</p>

@@ -17,6 +17,12 @@ export interface CallLogEntry {
   fallback: boolean;
   session_id: string | null;
   at: string;
+  /** added by Persona 05 (migration 0005); optional so older rows still type-check */
+  provider?: string;
+  prompt_version?: string;
+  /** null = ok; schema | semantic | refusal | truncated | provider */
+  error_class?: string | null;
+  cost_usd?: number | null;
 }
 
 export interface LlmStore {

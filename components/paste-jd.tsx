@@ -2,6 +2,8 @@
 import { useState } from "react";
 import { AiLabel, Button, PillCard, Skeleton, Tag } from "@/components/ui/kit";
 import { cn } from "@/lib/ui";
+import { SourceLine } from "@/components/source-line";
+import { JdTraceable } from "@/components/jd-traceable";
 
 interface Req { skill: string; label: string; kind: string; evidence_span: string | null; role_weight: number | null; role_support: number; evidenced: boolean; competencies: { id: string; label: string; level: number; state: string; ai_verified: boolean; claimed: boolean }[] }
 interface Result {
@@ -10,7 +12,7 @@ interface Result {
   requirements: Req[]; evidenced_count: number; total: number; role_jd_count: number; role_high_not_in_jd: { skill: string; label: string; weight: number }[];
 }
 
-export function PasteJD({ role }: { role: string }) {
+export function PasteJD({ role, source }: { role: string; source: string }) {
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(false);
   const [res, setRes] = useState<Result | null>(null);
@@ -25,8 +27,8 @@ export function PasteJD({ role }: { role: string }) {
   }
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[1fr_1.2fr]">
-      <div className="grid content-start gap-4">
+    <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1fr_1.2fr]">
+      <div className="grid min-w-0 grid-cols-1 content-start *:min-w-0 gap-4">
         <textarea className="soft-input min-h-[260px] rounded-[32px] p-6" placeholder="Paste any job description: LinkedIn, Naukri, a career page…" value={text} onChange={(e) => setText(e.target.value)} aria-label="Job description text" />
         <div className="flex flex-wrap items-center gap-3">
           <Button onClick={go} disabled={busy || text.trim().length < 80}>{busy ? "Reading…" : "Extract requirements"}</Button>
@@ -67,8 +69,10 @@ export function PasteJD({ role }: { role: string }) {
             {res.extraction.assessments_disclosed.length > 0 && <p className="mt-4 text-sm"><b>Assessments disclosed:</b> {res.extraction.assessments_disclosed.join(", ")}</p>}
             {res.extraction.experience_min_years !== null && <p className="mt-1 text-sm"><b>Experience:</b> {res.extraction.experience_min_years}+ years stated</p>}
             {res.extraction.salary_text && <p className="mt-1 text-sm"><b>Salary text:</b> {res.extraction.salary_text}</p>}
+            <SourceLine className="mt-4" text={`"Role weight" and "in N of ${res.role_jd_count} JDs" refer to the role graph. ${source}`} />
             {res.role_high_not_in_jd.length > 0 && <p className="mt-4 text-sm text-ink-soft">High-weight in the role graph but not asked here: {res.role_high_not_in_jd.map((x) => x.label).join(", ")}.</p>}
             {res.unmapped.length > 0 && <p className="mt-1 text-xs text-ink-soft">Unmapped (kept for human review, never auto-added): {res.unmapped.slice(0, 6).join(", ")}</p>}
+            <JdTraceable text={text} />
           </PillCard>
         )}
         {!res && !busy && (

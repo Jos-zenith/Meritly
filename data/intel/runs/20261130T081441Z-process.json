@@ -1,0 +1,47 @@
+{
+ "run_id": "20261130T081441Z-process",
+ "source": "pipeline",
+ "kind": "processing",
+ "status": "success",
+ "started_at": "2026-11-30T08:14:41.274Z",
+ "finished_at": "2026-11-30T08:14:46.192Z",
+ "params": {
+  "as_of": "2026-11-29",
+  "batches": [
+   "linkedin_legacy:linkedin-2026-11-29-r1",
+   "linkedin_legacy:linkedin-2026-11-29-r2"
+  ]
+ },
+ "counts": {
+  "input": 328,
+  "rejected": 0,
+  "merged_reobservations": 39,
+  "duplicates": 11,
+  "valid": 278,
+  "unparseable_source_rows": 0,
+  "data_analyst": 106,
+  "backend_dev": 83,
+  "ml_engineer": 64,
+  "frontend_fullstack": 46,
+  "unclassified": 12
+ },
+ "requests": {
+  "ok": 0,
+  "failed": 0,
+  "cache_hits": 0
+ },
+ "errors": [],
+ "versions": {
+  "pipeline": "intel-pipeline@1.0.0",
+  "validator": "validate@1.0.0",
+  "dedupe": "dedupe@1.0.0",
+  "classifier": "family-classifier@1.0.0",
+  "experience": "experience@1.0.0",
+  "extractor": "skill-rules@2.0.0",
+  "mapping": "alias-map@1.0.0",
+  "demand": "demand-model@1.0.0",
+  "nco_extractor": "nco2015-concordance@1.0.0",
+  "competency_model": "2026.11.30-1"
+ },
+ "notes": []
+}

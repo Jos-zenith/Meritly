@@ -1,0 +1,2894 @@
+{
+ "source": "ESCO web service API",
+ "base_url": "https://ec.europa.eu/esco/api",
+ "version": "v1.2.1",
+ "retrieved_from": "2026-11-30T07:24:08.416Z",
+ "retrieved_to": "2026-11-30T07:29:36.068Z",
+ "licence": "CC BY 4.0 (European Commission reuse policy, Decision 2011/833/EU; credit 'ESCO, European Commission', indicate changes)",
+ "note": "Reference taxonomy (EU). Not a measure of Indian hiring demand.",
+ "candidates": [
+  {
+   "competency_id": "sql",
+   "query": "sql querying",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+     "title": "SQL",
+     "search_hit": "The computer language SQL is a query language for retrieval of information from a database and of documents containing the needed information. It is developed by the American National Standards Institute and the International Organization for Standardization."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c062bab3-3ea0-4291-9220-a2d8fef4bead",
+     "title": "SQL Server",
+     "search_hit": "SQL Server"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6f7512ab-d46d-402a-8c30-a8878d7c1f88",
+     "title": "SQL Server Integration Services",
+     "search_hit": "SQL Server Integration Services"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c",
+     "title": "NoSQL",
+     "search_hit": "Not Only SQL database management system"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+     "title": "database management systems",
+     "search_hit": "YARD-SQL"
+    }
+   ]
+  },
+  {
+   "competency_id": "sql",
+   "query": "structured query language",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/75f839c2-fd9a-4ad3-8921-6e734608568d",
+     "title": "use query languages",
+     "search_hit": "retrieve data using a structured query language"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3f4dab51-572b-4e2c-85ef-3b4c3f7094e1",
+     "title": "XQuery",
+     "search_hit": "The computer language XQuery is a query language for retrieval of information from a database and of documents containing the needed information. It is developed by the international standards organisation World Wide Web Consortium."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+     "title": "resource description framework query language",
+     "search_hit": "resource description framework query language"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f597f772-24d3-4cec-813c-cf5a7027c794",
+     "title": "N1QL",
+     "search_hit": "Non-first Normal Form Query Language"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c7d24594-0c11-4b27-9039-fe0bb903da8e",
+     "title": "LINQ",
+     "search_hit": "Language Integrated Query"
+    }
+   ]
+  },
+  {
+   "competency_id": "sql",
+   "query": "mysql",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/4da171e5-779c-4983-a76f-91c16751e99f",
+     "title": "MySQL",
+     "search_hit": "MySQL"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c062bab3-3ea0-4291-9220-a2d8fef4bead",
+     "title": "SQL Server",
+     "search_hit": "MySQL"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7369f779-4b71-4aab-8836-48b69c676eec",
+     "title": "operate relational database management system",
+     "search_hit": "Extract, store and verify information using database management systems based on the relational database model, which arranges data into tables of rows and columns, such as Oracle Database, Microsoft SQL Server and MySQL."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+     "title": "database management systems",
+     "search_hit": "The tools for creating, updating and managing databases, such as Oracle, MySQL and Microsoft SQL Server."
+    }
+   ]
+  },
+  {
+   "competency_id": "sql.window_functions",
+   "query": "sql window functions",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/c1f78abb-c9ee-4d0c-abbd-2d3b5da35a35",
+     "title": "set window",
+     "search_hit": "set window"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/889e4994-c934-447f-88a1-874867ffe705",
+     "title": "report on window damage",
+     "search_hit": "report on window damage"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/41bbfa08-ce0b-478f-beaa-f51c62e61796",
+     "title": "install roof windows",
+     "search_hit": "install roof windows"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e515466d-48ba-4a07-816e-d1cbce6af684",
+     "title": "protect window frames",
+     "search_hit": "protect window frames"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1d865d83-30a6-4a9d-b9c2-b735bbf30898",
+     "title": "assemble windows",
+     "search_hit": "assemble windows"
+    }
+   ]
+  },
+  {
+   "competency_id": "sql.window_functions",
+   "query": "window functions",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/c1f78abb-c9ee-4d0c-abbd-2d3b5da35a35",
+     "title": "set window",
+     "search_hit": "set window"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/889e4994-c934-447f-88a1-874867ffe705",
+     "title": "report on window damage",
+     "search_hit": "report on window damage"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/41bbfa08-ce0b-478f-beaa-f51c62e61796",
+     "title": "install roof windows",
+     "search_hit": "install roof windows"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e515466d-48ba-4a07-816e-d1cbce6af684",
+     "title": "protect window frames",
+     "search_hit": "protect window frames"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1d865d83-30a6-4a9d-b9c2-b735bbf30898",
+     "title": "assemble windows",
+     "search_hit": "assemble windows"
+    }
+   ]
+  },
+  {
+   "competency_id": "sql.query_optimisation",
+   "query": "query optimisation & performance",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/e2fb1ee4-fbf9-4690-b677-3e6ff7cfdc48",
+     "title": "test ICT queries",
+     "search_hit": "check ICT query performance"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3369d4f5-bfa7-47dc-b61f-e74d0d91bf74",
+     "title": "optimise financial performance",
+     "search_hit": "optimise financial performance"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/75f839c2-fd9a-4ad3-8921-6e734608568d",
+     "title": "use query languages",
+     "search_hit": "use query languages"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3f4dab51-572b-4e2c-85ef-3b4c3f7094e1",
+     "title": "XQuery",
+     "search_hit": "The computer language XQuery is a query language for retrieval of information from a database and of documents containing the needed information. It is developed by the international standards organisation World Wide Web Consortium."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/10026df1-670d-4c75-b3d5-ee0037f9d59b",
+     "title": "lead process optimisation",
+     "search_hit": "lead process optimisation"
+    }
+   ]
+  },
+  {
+   "competency_id": "sql.query_optimisation",
+   "query": "query optimization",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/75f839c2-fd9a-4ad3-8921-6e734608568d",
+     "title": "use query languages",
+     "search_hit": "use query languages"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e2fb1ee4-fbf9-4690-b677-3e6ff7cfdc48",
+     "title": "test ICT queries",
+     "search_hit": "test ICT queries"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3f4dab51-572b-4e2c-85ef-3b4c3f7094e1",
+     "title": "XQuery",
+     "search_hit": "The computer language XQuery is a query language for retrieval of information from a database and of documents containing the needed information. It is developed by the international standards organisation World Wide Web Consortium."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+     "title": "resource description framework query language",
+     "search_hit": "resource description framework query language"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f597f772-24d3-4cec-813c-cf5a7027c794",
+     "title": "N1QL",
+     "search_hit": "Non-first Normal Form Query Language"
+    }
+   ]
+  },
+  {
+   "competency_id": "sql.query_optimisation",
+   "query": "query optimisation",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/75f839c2-fd9a-4ad3-8921-6e734608568d",
+     "title": "use query languages",
+     "search_hit": "use query languages"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e2fb1ee4-fbf9-4690-b677-3e6ff7cfdc48",
+     "title": "test ICT queries",
+     "search_hit": "test ICT queries"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3f4dab51-572b-4e2c-85ef-3b4c3f7094e1",
+     "title": "XQuery",
+     "search_hit": "The computer language XQuery is a query language for retrieval of information from a database and of documents containing the needed information. It is developed by the international standards organisation World Wide Web Consortium."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+     "title": "resource description framework query language",
+     "search_hit": "resource description framework query language"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/10026df1-670d-4c75-b3d5-ee0037f9d59b",
+     "title": "lead process optimisation",
+     "search_hit": "lead process optimisation"
+    }
+   ]
+  },
+  {
+   "competency_id": "databases.relational",
+   "query": "relational database fundamentals",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576",
+     "title": "database",
+     "search_hit": "relational database"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c",
+     "title": "NoSQL",
+     "search_hit": "NoSQL non-relational database"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e819cc1e-09d9-47f2-b418-93972852daef",
+     "title": "MarkLogic",
+     "search_hit": "MarkLogic non-relational database"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6c08403c-a5bb-4868-b8c2-b7d039c0e511",
+     "title": "design database scheme",
+     "search_hit": "Draft a database scheme by following the Relational Database Management System (RDBMS) rules in order to create a logically arranged group of objects such as tables, columns and processes."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7369f779-4b71-4aab-8836-48b69c676eec",
+     "title": "operate relational database management system",
+     "search_hit": "operate relational database management system"
+    }
+   ]
+  },
+  {
+   "competency_id": "databases.relational",
+   "query": "relational databases",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576",
+     "title": "database",
+     "search_hit": "relational database"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c",
+     "title": "NoSQL",
+     "search_hit": "NoSQL non-relational database"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/de9f85ba-e77f-48fd-8c66-f5ebaf32d655",
+     "title": "Oracle Relational Database",
+     "search_hit": "Oracle Relational Database"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e819cc1e-09d9-47f2-b418-93972852daef",
+     "title": "MarkLogic",
+     "search_hit": "MarkLogic non-relational database"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7369f779-4b71-4aab-8836-48b69c676eec",
+     "title": "operate relational database management system",
+     "search_hit": "operate relational database management system"
+    }
+   ]
+  },
+  {
+   "competency_id": "databases.relational",
+   "query": "relational database",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576",
+     "title": "database",
+     "search_hit": "relational database"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c",
+     "title": "NoSQL",
+     "search_hit": "NoSQL non-relational database"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e819cc1e-09d9-47f2-b418-93972852daef",
+     "title": "MarkLogic",
+     "search_hit": "MarkLogic non-relational database"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7369f779-4b71-4aab-8836-48b69c676eec",
+     "title": "operate relational database management system",
+     "search_hit": "operate relational database management system"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/de9f85ba-e77f-48fd-8c66-f5ebaf32d655",
+     "title": "Oracle Relational Database",
+     "search_hit": "Oracle Relational Database"
+    }
+   ]
+  },
+  {
+   "competency_id": "data_modeling",
+   "query": "data modelling",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+     "title": "data models",
+     "search_hit": "data models"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6f993130-082b-4732-b62f-52cdf2096ad9",
+     "title": "use methods of logistical data analysis",
+     "search_hit": "Read and interpret supply chain and transportation data. Analyse the reliability and availability of findings by using methods such as data mining, data modelling and cost-benefit analysis."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+     "title": "create data models",
+     "search_hit": "create data models"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c5e8abde-d2ba-4e8e-a65e-720b71180666",
+     "title": "unstructured data",
+     "search_hit": "The information that is not arranged in a pre-defined manner or does not have a pre-defined data model and is difficult to understand and find patterns in without using techniques such as data mining."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4570a262-b51f-46a1-a834-13ff67bee1c8",
+     "title": "decentralised identifiers",
+     "search_hit": "The knowledge of decentralised identifiers (DIDs). DIDs enable verifiable and decentralised digital identity related to different subjects determined by the controllers of these descentralised identifiers (e.g. an organisation, individual person, data model, abstract entity)."
+    }
+   ]
+  },
+  {
+   "competency_id": "data_modeling",
+   "query": "data modeling",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+     "title": "data models",
+     "search_hit": "data models"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+     "title": "create data models",
+     "search_hit": "create data models"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c5e8abde-d2ba-4e8e-a65e-720b71180666",
+     "title": "unstructured data",
+     "search_hit": "The information that is not arranged in a pre-defined manner or does not have a pre-defined data model and is difficult to understand and find patterns in without using techniques such as data mining."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4570a262-b51f-46a1-a834-13ff67bee1c8",
+     "title": "decentralised identifiers",
+     "search_hit": "The knowledge of decentralised identifiers (DIDs). DIDs enable verifiable and decentralised digital identity related to different subjects determined by the controllers of these descentralised identifiers (e.g. an organisation, individual person, data model, abstract entity)."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e819cc1e-09d9-47f2-b418-93972852daef",
+     "title": "MarkLogic",
+     "search_hit": "The NoSQL enterprise non-relational database used for creating, updating and managing large amounts of unstructured data stored in the cloud and which provides features such as semantics, flexible data models and Hadoop integration."
+    }
+   ]
+  },
+  {
+   "competency_id": "data_cleaning",
+   "query": "data cleaning & validation",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/713fb616-118e-40bc-9366-4a69879a49d5",
+     "title": "implement data quality processes",
+     "search_hit": "Apply quality analysis, validation and verification techniques on data to check data quality integrity."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/65825c90-dd02-4533-8192-9195c18e1676",
+     "title": "test pharmaceutical process",
+     "search_hit": "use validation engineering techniques"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/57231a22-4da7-49c8-97b8-75672feadf1e",
+     "title": "manage quantitative data",
+     "search_hit": "Gather, process and present quantitative data. Use the appropriate programs and methods for validating, organising and interpreting data."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a4fe0844-8544-4a0a-a796-c1d3071598e2",
+     "title": "validation of learning acquired through volunteering",
+     "search_hit": "validation of learning acquired through volunteering"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3bf7e0ee-2580-41e8-924d-9d504dc98546",
+     "title": "manage mine site data",
+     "search_hit": "Capture, record and validate spatial data for the mine site."
+    }
+   ]
+  },
+  {
+   "competency_id": "data_cleaning",
+   "query": "data cleaning",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/0d6714c6-720e-4985-9791-5ab85d28da79",
+     "title": "gather data",
+     "search_hit": "gather data"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3ec2e4d6-7000-4905-bf1a-c5b1679416de",
+     "title": "data warehouse",
+     "search_hit": "data warehouse"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f2d57f41-43b4-4f5b-8100-3df5c21eda50",
+     "title": "process data",
+     "search_hit": "process data"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a571ae14-3e16-4fd3-a615-5646e0b0b696",
+     "title": "inspect data",
+     "search_hit": "inspect data"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/47a49cd6-097d-457a-9f7b-c290c14930d5",
+     "title": "analyse big data",
+     "search_hit": "analyse big data"
+    }
+   ]
+  },
+  {
+   "competency_id": "business_understanding",
+   "query": "business logic & domain understanding",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+     "title": "use logic programming",
+     "search_hit": "Utilise specialised ICT tools to create computer code composed of series of sentences in logical form, expressing rules and facts about some problem domain. Use programming languages which support this method such as Prolog, Answer Set Programming and Datalog."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/27ed854c-15b8-4ba2-90e9-ae888a219703",
+     "title": "perform business analysis",
+     "search_hit": "Evaluate the condition of a business on its own and in relation to the competitive business domain, performing research, placing data in context of the business' needs and determining areas of opportunity."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ee3c1d54-f46a-43c7-a0f9-0ba3648164d0",
+     "title": "design enterprise architecture",
+     "search_hit": "Analyse the business structure and provide a logical organisation of business processes and information infrastructure. Apply principles and practices which help organisations to realise their strategies, respond to disruptions and achieve their goals."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8a06c621-adfe-41df-8fe9-6b33f1ea3f0a",
+     "title": "biomechanics",
+     "search_hit": "understanding biological organisms by mechanical means"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/294cf13e-4fdf-4cb8-bb6b-31b9da7f4819",
+     "title": "logic",
+     "search_hit": "logic"
+    }
+   ]
+  },
+  {
+   "competency_id": "business_understanding",
+   "query": "business understanding",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/81db5616-3c98-4317-a728-5dae08d44bd4",
+     "title": "comprehend financial business terminology",
+     "search_hit": "understand financial business terminology"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3c1cbc5e-2220-4f45-bcc8-3d52c8c9cae0",
+     "title": "analyse business model",
+     "search_hit": "understand business model"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3cb68bb2-66fc-495a-af82-012338a9402b",
+     "title": "interpret business information",
+     "search_hit": "read and understand business information"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9e84a506-df06-4be3-874a-fa01293e3dd5",
+     "title": "business processes",
+     "search_hit": "business processes"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1279a2e8-e44f-49b6-9a7f-9241d07d2ed3",
+     "title": "conclude business agreements",
+     "search_hit": "conclude business agreements"
+    }
+   ]
+  },
+  {
+   "competency_id": "communication",
+   "query": "stakeholder communication",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/56dff862-b89f-4f0b-9e6f-e8a2a3dad0af",
+     "title": "engage with rail stakeholders",
+     "search_hit": "communicate regularly with rail stakeholders"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/477173ca-5fc2-406b-9122-95d92811f284",
+     "title": "communicate with stakeholders",
+     "search_hit": "communicate with stakeholders"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e121d5f2-4633-4c50-a349-a622b2a05f27",
+     "title": "liaise with railway stakeholders for accident investigations",
+     "search_hit": "communicate with railway stakeholders in execution of accident investigations"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/41d697c1-46bc-4e6c-ab91-002a43f75cf2",
+     "title": "anticipate transport demand",
+     "search_hit": "anticipate transport resource demands by communicating with stakeholders"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c32ad607-0c4d-4e34-b73f-668298f7bf13",
+     "title": "apply technical communication skills",
+     "search_hit": "apply technical communication skills"
+    }
+   ]
+  },
+  {
+   "competency_id": "communication",
+   "query": "communication",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/15d76317-c71a-4fa2-aadc-2ecc34e627b7",
+     "title": "communication",
+     "search_hit": "communication"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fe30a4b0-1a99-4fc7-afff-b162b8c834ba",
+     "title": "communication principles",
+     "search_hit": "communication principles"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/79c366d4-0316-4838-b72e-c3be4f90fbd3",
+     "title": "use communication devices",
+     "search_hit": "use communication devices"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7ff2c668-0e86-418a-a962-4958262ee337",
+     "title": "use communication techniques",
+     "search_hit": "use communication techniques"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/77786157-8482-4c8c-82c6-999b85073c4d",
+     "title": "teach intercultural communication methods",
+     "search_hit": "teach intercultural communication methods"
+    }
+   ]
+  },
+  {
+   "competency_id": "problem_solving",
+   "query": "problem framing & analytical thinking",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/4707da90-9cfc-46ca-8de0-38a0b7bfb137",
+     "title": "think analytically",
+     "search_hit": "think analytically"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b9f16465-56a9-426b-a047-0f9f1f95ec92",
+     "title": "address problems critically",
+     "search_hit": "thinking critically about problems"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/31c69100-b612-4a61-8db5-fd314318854c",
+     "title": "execute analytical mathematical calculations",
+     "search_hit": "execute analytical mathematical calculations"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/adc6dc11-3376-467b-96c5-9b0a21edc869",
+     "title": "solve problems",
+     "search_hit": "analytical and problem-solving skills"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2618f336-8e71-4666-83b5-f368edb0906d",
+     "title": "cognitive psychology",
+     "search_hit": "The human mental processes such as attention, memory, language use, perception, problem solving, creativity and thinking."
+    }
+   ]
+  },
+  {
+   "competency_id": "problem_solving",
+   "query": "problem solving",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/30d49832-84bd-4d97-9441-aef97a76a8d0",
+     "title": "apply problem solving in social service",
+     "search_hit": "apply problem solving in social service"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/adc6dc11-3376-467b-96c5-9b0a21edc869",
+     "title": "solve problems",
+     "search_hit": "solve problems"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7e5147d1-60b1-4a68-804b-1f5cb0396b91",
+     "title": "problem-solving with digital tools",
+     "search_hit": "problem-solving with digital tools"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2618f336-8e71-4666-83b5-f368edb0906d",
+     "title": "cognitive psychology",
+     "search_hit": "The human mental processes such as attention, memory, language use, perception, problem solving, creativity and thinking."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/df64a7cc-2e96-4304-95d3-56fe0ac2dd39",
+     "title": "design thinking",
+     "search_hit": "creative problem solving solutions"
+    }
+   ]
+  },
+  {
+   "competency_id": "excel",
+   "query": "excel / spreadsheets",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/1973c966-f236-40c9-b2d4-5d71a89019be",
+     "title": "use spreadsheets software",
+     "search_hit": "use spreadsheets software"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/45af158b-b189-43a2-9b3e-4e69c9b8d799",
+     "title": "demand excellence from performers",
+     "search_hit": "demand excellence from performers"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/82fea746-853f-4f1b-8ab7-55de8619cccd",
+     "title": "lean manufacturing",
+     "search_hit": "process excellence"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/015cd017-b146-4c9d-ab10-5dfca451c30a",
+     "title": "pursue excellence in the creation of food products",
+     "search_hit": "pursue excellence in the creation of food products"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f683ae1d-cb7c-4aa1-b9fe-205e1bd23535",
+     "title": "use microsoft office",
+     "search_hit": "use MS Excel"
+    }
+   ]
+  },
+  {
+   "competency_id": "excel",
+   "query": "ms excel",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/1973c966-f236-40c9-b2d4-5d71a89019be",
+     "title": "use spreadsheets software",
+     "search_hit": "MS Excel"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f683ae1d-cb7c-4aa1-b9fe-205e1bd23535",
+     "title": "use microsoft office",
+     "search_hit": "use MS Excel"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/45af158b-b189-43a2-9b3e-4e69c9b8d799",
+     "title": "demand excellence from performers",
+     "search_hit": "demand excellence from performers"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/82fea746-853f-4f1b-8ab7-55de8619cccd",
+     "title": "lean manufacturing",
+     "search_hit": "process excellence"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/015cd017-b146-4c9d-ab10-5dfca451c30a",
+     "title": "pursue excellence in the creation of food products",
+     "search_hit": "pursue excellence in the creation of food products"
+    }
+   ]
+  },
+  {
+   "competency_id": "power_bi",
+   "query": "power bi",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/65e58886-bd1e-4c5b-8ca5-8d9b353c8aa1",
+     "title": "data visualisation software",
+     "search_hit": "Power BI"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5bf7f85a-b080-4b27-8ddc-9f62af4643f5",
+     "title": "use power tools",
+     "search_hit": "use power tools"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/67d81541-4dc2-44ee-af59-2c3ebb8a91e1",
+     "title": "refractive power",
+     "search_hit": "refractive power"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9c3db86b-2cbf-4f8a-82e1-08533494c7a9",
+     "title": "maintain power plants",
+     "search_hit": "maintain power plants"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f8b05146-5ffc-44a9-846b-63e3ad1fe187",
+     "title": "provide power distribution",
+     "search_hit": "provide power distribution"
+    }
+   ]
+  },
+  {
+   "competency_id": "power_bi",
+   "query": "powerbi",
+   "hits": []
+  },
+  {
+   "competency_id": "tableau",
+   "query": "tableau",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/65e58886-bd1e-4c5b-8ca5-8d9b353c8aa1",
+     "title": "data visualisation software",
+     "search_hit": "Tableau"
+    }
+   ]
+  },
+  {
+   "competency_id": "tableau",
+   "query": "tableau desktop",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/4b244020-5f28-4e20-b74f-1c2dcb6f15cb",
+     "title": "apply desktop publishing techniques",
+     "search_hit": "apply desktop publishing techniques"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/65e58886-bd1e-4c5b-8ca5-8d9b353c8aa1",
+     "title": "data visualisation software",
+     "search_hit": "Tableau"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c46cf6f9-8b1e-44b9-a529-f5774c9167dd",
+     "title": "desktop publishing",
+     "search_hit": "desktop publishing"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b4877620-c375-45f3-a678-2ddb4dae6a29",
+     "title": "repair ICT devices",
+     "search_hit": "Maintain and repair ICT related equipment such as laptops, desktops, tablets, mobile devices, communications equipment, printers and any piece of computer related peripheral. Detect faults, malfunctions and replace parts if necessary."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/744442ac-c157-4350-8be0-ce454df4f5c5",
+     "title": "perform ICT troubleshooting",
+     "search_hit": "Identify problems with servers, desktops, printers, networks, and remote access, and perform actions which solve the problems."
+    }
+   ]
+  },
+  {
+   "competency_id": "data_visualization",
+   "query": "dashboards & visualisation",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/47a2917b-a771-4687-90fc-5562523cf4a6",
+     "title": "use performance 3D visualisation techniques",
+     "search_hit": "use performance 3D visualisation techniques"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/83198c8a-6989-45bb-9886-d41289a6b051",
+     "title": "design 2D pattern for footwear 3D visualisation",
+     "search_hit": "design 2D pattern for footwear 3D visualisation"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c3e36d05-8ae8-447f-bb2b-6f9409f85389",
+     "title": "deliver visual presentation of data",
+     "search_hit": "create data visualisation"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1b5b4ecb-0c8a-48cd-a512-ef0007de2a27",
+     "title": "arrange surgery operating site",
+     "search_hit": "ensure adequate visualisation of the operating site"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d4a4ec38-63e1-4fcf-8768-debc0dc382e8",
+     "title": "clean vehicle interiors",
+     "search_hit": "Remove dirt, rubbish or impurities of the interior of vehicles, including consoles and dashboards; vacuum car seats and carpets; clean hinges and door trims."
+    }
+   ]
+  },
+  {
+   "competency_id": "data_visualization",
+   "query": "data visualization",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/348b74cd-49ce-4844-8bdf-ec188b497213",
+     "title": "visual presentation techniques",
+     "search_hit": "The visual representation and interaction techniques, such as histograms, scatter plots, surface plots, tree maps and parallel coordinate plots, that can be used to present abstract numerical and non-numerical data, in order to reinforce the human understanding of this information."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4ce06d6b-f3df-40b6-b950-570be5008032",
+     "title": "analyse scanned data of the body",
+     "search_hit": "use 3D scanned data for computer-aided visualization"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c0326e27-5fa8-4dca-aecb-ed89ab491513",
+     "title": "prepare visual data",
+     "search_hit": "prepare visual data"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c3e36d05-8ae8-447f-bb2b-6f9409f85389",
+     "title": "deliver visual presentation of data",
+     "search_hit": "deliver visual presentation of data"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e9b99d6e-c7ec-4f87-b7b4-b5322733c998",
+     "title": "interpret seismic data",
+     "search_hit": "Interpret data gathered through seismic survey to visualize the subsurface of the earth."
+    }
+   ]
+  },
+  {
+   "competency_id": "python",
+   "query": "python",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+     "title": "Python (computer programming)",
+     "search_hit": "Python (computer programming)"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5ef0c719-5bcb-49f8-b8eb-824388225333",
+     "title": "use scripting programming",
+     "search_hit": "Utilise specialised ICT tools to create computer code that is interpreted by the corresponding run-time environments in order to extend applications and automate common computer operations. Use programming languages which support this method such as Unix Shell scripts, JavaScript, Python and Ruby."
+    }
+   ]
+  },
+  {
+   "competency_id": "python",
+   "query": "python programming",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+     "title": "Python (computer programming)",
+     "search_hit": "Python (computer programming)"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5ef0c719-5bcb-49f8-b8eb-824388225333",
+     "title": "use scripting programming",
+     "search_hit": "Utilise specialised ICT tools to create computer code that is interpreted by the corresponding run-time environments in order to extend applications and automate common computer operations. Use programming languages which support this method such as Unix Shell scripts, JavaScript, Python and Ruby."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/aab001d9-6d45-4f06-9976-9c1e0c253e3f",
+     "title": "monitor broadcast programming",
+     "search_hit": "monitor broadcast programming"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/94579fbb-0485-48d4-b97e-ca85e15691d3",
+     "title": "develop programming schedule",
+     "search_hit": "develop programming schedule"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+     "title": "use logic programming",
+     "search_hit": "use logic programming"
+    }
+   ]
+  },
+  {
+   "competency_id": "pandas",
+   "query": "pandas / numpy",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/484df271-bb52-49f1-8f50-f19624bf4df2",
+     "title": "software components libraries",
+     "search_hit": "Numpy"
+    }
+   ]
+  },
+  {
+   "competency_id": "pandas",
+   "query": "pandas",
+   "hits": []
+  },
+  {
+   "competency_id": "statistics",
+   "query": "statistics",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
+     "title": "statistics",
+     "search_hit": "statistics"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4f060129-8b75-4d58-a8dd-515bd8fef349",
+     "title": "develop financial statistics reports",
+     "search_hit": "develop financial statistics reports"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a261c61a-29b8-4b6a-a283-e5a7d5077352",
+     "title": "biostatistics",
+     "search_hit": "biology-related statistics"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d9cc828c-61fc-422d-91e7-b2e8e4aa48a5",
+     "title": "compile statistical data for insurance purposes",
+     "search_hit": "compile statistical data for insurance purposes"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e2fea4d5-f1f4-4dea-89bb-43b1d07658af",
+     "title": "statistical quality control",
+     "search_hit": "statistical quality control"
+    }
+   ]
+  },
+  {
+   "competency_id": "statistics",
+   "query": "statistical analysis",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/ad59afe4-6f8a-4bc4-acfd-0f228277508a",
+     "title": "statistical analysis system software",
+     "search_hit": "statistical analysis system software"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/382c11ed-20d5-4ae7-b60e-15fec527fa6c",
+     "title": "apply statistical analysis techniques",
+     "search_hit": "apply statistical analysis techniques"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
+     "title": "statistics",
+     "search_hit": "statistical analysis"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b22828a8-18e7-4639-8fbd-f2b33594382d",
+     "title": "collect statistics on medical records",
+     "search_hit": "perform statistical analysis of medical records"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/68ef0e4d-5542-4e64-84f4-752cce5a3c22",
+     "title": "statistical modeling techniques",
+     "search_hit": "The approaches for employing statistical analysis to dataset within the data science field. It seeks to elaborate reality predictions through statistical models and explicit assumptions."
+    }
+   ]
+  },
+  {
+   "competency_id": "math",
+   "query": "mathematics",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/4339176e-3acd-4f7f-a5d9-445bee3d23f2",
+     "title": "mathematics",
+     "search_hit": "mathematics"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/71a6ac5f-f220-4bdc-95b7-b1b2e640fec5",
+     "title": "teach mathematics",
+     "search_hit": "teach mathematics"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1c582939-d981-4325-a2ac-f87fc6cf2315",
+     "title": "philosophy of mathematics",
+     "search_hit": "philosophy of mathematics"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/db77825e-0f3e-47d0-abdb-356794484272",
+     "title": "use mathematical tools and equipment",
+     "search_hit": "use mathematical tools and equipment"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a5826fe3-8df6-4fa8-adad-b7116864588f",
+     "title": "communicate mathematical information",
+     "search_hit": "communicate mathematical information"
+    }
+   ]
+  },
+  {
+   "competency_id": "math",
+   "query": "maths",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/4339176e-3acd-4f7f-a5d9-445bee3d23f2",
+     "title": "mathematics",
+     "search_hit": "maths"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1c582939-d981-4325-a2ac-f87fc6cf2315",
+     "title": "philosophy of mathematics",
+     "search_hit": "math philosophy"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2a0efd9a-4a60-4edc-8561-f2754d24eeb8",
+     "title": "mathematical economics",
+     "search_hit": "The interdisciplinary field between mathematical methods and economics that deals with using math principles to contruct models for economic theory where conclusions can be drawn following a mathematical logic."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a5826fe3-8df6-4fa8-adad-b7116864588f",
+     "title": "communicate mathematical information",
+     "search_hit": "communicate math information"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/db77825e-0f3e-47d0-abdb-356794484272",
+     "title": "use mathematical tools and equipment",
+     "search_hit": "use math tools and equipment"
+    }
+   ]
+  },
+  {
+   "competency_id": "etl",
+   "query": "etl & data pipelines",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/9d0d89be-bffa-4393-b6f6-8d05bea49051",
+     "title": "data extraction, transformation and loading tools",
+     "search_hit": "Elixir Repertoire for Data ETL"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/484d048c-a5d1-46a5-b57f-45b69c0ac552",
+     "title": "analyse pipeline database information",
+     "search_hit": "analyse pipeline database information"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fd84cf80-b9c9-4329-88b6-d3a4d5b8adb4",
+     "title": "repair pipelines",
+     "search_hit": "repair pipelines"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/10ac5282-3288-4383-8f69-9864d8564ea9",
+     "title": "inspect pipelines",
+     "search_hit": "inspect pipelines"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/307c56a7-8a62-4555-959c-29582fc05a5f",
+     "title": "clear pipelines",
+     "search_hit": "clear pipelines"
+    }
+   ]
+  },
+  {
+   "competency_id": "etl",
+   "query": "data pipelines",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/484d048c-a5d1-46a5-b57f-45b69c0ac552",
+     "title": "analyse pipeline database information",
+     "search_hit": "analyse pipeline database information"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fd84cf80-b9c9-4329-88b6-d3a4d5b8adb4",
+     "title": "repair pipelines",
+     "search_hit": "repair pipelines"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/10ac5282-3288-4383-8f69-9864d8564ea9",
+     "title": "inspect pipelines",
+     "search_hit": "inspect pipelines"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/307c56a7-8a62-4555-959c-29582fc05a5f",
+     "title": "clear pipelines",
+     "search_hit": "clear pipelines"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ca1a708c-0178-4ef3-8b5a-1eabfc533b0a",
+     "title": "maintain pipeline coating properties",
+     "search_hit": "maintain pipeline coating properties"
+    }
+   ]
+  },
+  {
+   "competency_id": "big_data",
+   "query": "big data (spark/hadoop)",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/47a49cd6-097d-457a-9f7b-c290c14930d5",
+     "title": "analyse big data",
+     "search_hit": "analyse big data"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e46291c7-52b9-4174-bd59-178884861038",
+     "title": "Hadoop",
+     "search_hit": "The open-source data storing, analysis and processing framework which consists mainly in the MapReduce and Hadoop distributed file system (HDFS) components and it is used to provide support for managing and analysing large datasets."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e819cc1e-09d9-47f2-b418-93972852daef",
+     "title": "MarkLogic",
+     "search_hit": "The NoSQL enterprise non-relational database used for creating, updating and managing large amounts of unstructured data stored in the cloud and which provides features such as semantics, flexible data models and Hadoop integration."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01",
+     "title": "data science",
+     "search_hit": "The field of study that deals with big amount of data using AI techniques such as machine learning algorithms to predict patterns and obtain useful information to make business decisions."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
+     "title": "statistics",
+     "search_hit": "big data"
+    }
+   ]
+  },
+  {
+   "competency_id": "big_data",
+   "query": "spark",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/af7ae54f-4649-4c16-87c7-59ba41d4d57f",
+     "title": "SPARK",
+     "search_hit": "SPARK"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/347162b5-d136-4791-b2a5-392f37a5d1c0",
+     "title": "tend spark erosion machine",
+     "search_hit": "tend spark erosion machine"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6385444a-2e10-41c9-9a65-88455655543d",
+     "title": "inspire enthusiasm for nature",
+     "search_hit": "Spark a passion for the natural character of fauna and flora and human interaction with it."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1974b36d-df02-4a61-910d-90f91699759c",
+     "title": "galvanise metal workpiece",
+     "search_hit": "spark metal workpiece"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/198517e5-63bc-4337-bb33-6819bfa2f265",
+     "title": "sparkling wines",
+     "search_hit": "sparkling wines"
+    }
+   ]
+  },
+  {
+   "competency_id": "r_lang",
+   "query": "r",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b",
+     "title": "R",
+     "search_hit": "R"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/bb99af26-71ff-4dca-bde7-1eb1f6194426",
+     "title": "SAP R3",
+     "search_hit": "SAP R/3 Enterprise Edition"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ec6df9cb-be92-4027-80fa-83b70aabce58",
+     "title": "industrial research and development",
+     "search_hit": "R&D"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/af5e7f45-325f-4424-8724-5692d62caada",
+     "title": "physical medicine",
+     "search_hit": "PM&R"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/90d04cf8-dcc1-45cf-93e1-a2eba80aed6f",
+     "title": "hybrid vehicle architecture",
+     "search_hit": "Hybrid vehicle nomenclature, classification and architectures including efficiency considerations. Pros and cons of series, parallel and power split solutions. It excludes the architecture and R&D in non plug-in hybrid vehicles."
+    }
+   ]
+  },
+  {
+   "competency_id": "r_lang",
+   "query": "r programming",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b",
+     "title": "R",
+     "search_hit": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in R."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/bb99af26-71ff-4dca-bde7-1eb1f6194426",
+     "title": "SAP R3",
+     "search_hit": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in SAP R3."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/aab001d9-6d45-4f06-9976-9c1e0c253e3f",
+     "title": "monitor broadcast programming",
+     "search_hit": "Monitor whether programming schedules are met and ensure that the quality of the programs is adequate. It includes reading the programming schedule in order to know which programs need to be recorded and aired."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/94579fbb-0485-48d4-b97e-ca85e15691d3",
+     "title": "develop programming schedule",
+     "search_hit": "Develop a schedule for the broadcast of television and radio programs. Decide how much airtime a program gets."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+     "title": "use logic programming",
+     "search_hit": "Utilise specialised ICT tools to create computer code composed of series of sentences in logical form, expressing rules and facts about some problem domain. Use programming languages which support this method such as Prolog, Answer Set Programming and Datalog."
+    }
+   ]
+  },
+  {
+   "competency_id": "r_lang",
+   "query": "rstudio",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde",
+     "title": "integrated development environment software",
+     "search_hit": "RStudio"
+    }
+   ]
+  },
+  {
+   "competency_id": "javascript",
+   "query": "javascript",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7",
+     "title": "JavaScript",
+     "search_hit": "JavaScript"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9b9de2a4-d8af-4a7b-933a-a8334ae60067",
+     "title": "JavaScript Framework",
+     "search_hit": "JavaScript Framework"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8785ccda-6f9f-4cf3-9033-fda10653d0be",
+     "title": "JSSS",
+     "search_hit": "JavaScript Style Sheets"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/495ce586-09d7-4cec-83d7-2821be6590c4",
+     "title": "smart contract programming languages",
+     "search_hit": "Essential Smart Contract programming languages include Solidity, Rust, JavaScript, Vyper and Yul."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/69bbd53f-fbb0-4476-b4b2-ef7844464e28",
+     "title": "web programming",
+     "search_hit": "The programming paradigm that is based on combining markup (which adds context and structure to text) and other web programming code, such as AJAX, javascript and PHP, in order to carry out appropriate actions and visualise the content."
+    }
+   ]
+  },
+  {
+   "competency_id": "javascript",
+   "query": "ecmascript",
+   "hits": []
+  },
+  {
+   "competency_id": "typescript",
+   "query": "typescript",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68",
+     "title": "TypeScript",
+     "search_hit": "TypeScript"
+    }
+   ]
+  },
+  {
+   "competency_id": "html_css",
+   "query": "html & css",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/1de3942b-99d8-41e8-9ef0-fbc9e9f6307b",
+     "title": "Drupal",
+     "search_hit": "The open-source web-based software system written in PHP, used for creating, editing, publishing and archiving blogs, articles, web pages or press releases, which requires a higher level of technical understanding of HTML, CSS and PHP."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0af062de-eb43-41e9-9b96-249e2cd22d26",
+     "title": "use markup languages",
+     "search_hit": "use html"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9b9de2a4-d8af-4a7b-933a-a8334ae60067",
+     "title": "JavaScript Framework",
+     "search_hit": "The JavaScript software development environments which provide specific features and components ( such as HTML generation tools, Canvas support or Visual design) that support and guide JavaScript web applications development."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+     "title": "PHP",
+     "search_hit": null
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777",
+     "title": "CSS",
+     "search_hit": "CSS"
+    }
+   ]
+  },
+  {
+   "competency_id": "html_css",
+   "query": "html",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/0af062de-eb43-41e9-9b96-249e2cd22d26",
+     "title": "use markup languages",
+     "search_hit": "use html"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9b9de2a4-d8af-4a7b-933a-a8334ae60067",
+     "title": "JavaScript Framework",
+     "search_hit": "The JavaScript software development environments which provide specific features and components ( such as HTML generation tools, Canvas support or Visual design) that support and guide JavaScript web applications development."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1de3942b-99d8-41e8-9ef0-fbc9e9f6307b",
+     "title": "Drupal",
+     "search_hit": "The open-source web-based software system written in PHP, used for creating, editing, publishing and archiving blogs, articles, web pages or press releases, which requires a higher level of technical understanding of HTML, CSS and PHP."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+     "title": "PHP",
+     "search_hit": null
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1973c966-f236-40c9-b2d4-5d71a89019be",
+     "title": "use spreadsheets software",
+     "search_hit": null
+    }
+   ]
+  },
+  {
+   "competency_id": "react",
+   "query": "react",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/9b9de2a4-d8af-4a7b-933a-a8334ae60067",
+     "title": "JavaScript Framework",
+     "search_hit": "React"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ca49f512-4434-49c1-8f49-9a078b60d2fe",
+     "title": "react to emergency situations in a live performance environment",
+     "search_hit": "react to emergency situations in a live performance environment"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4fad9e2b-f855-4a08-8f85-1b6b3df06b11",
+     "title": "react acordingly to unexpected events outdoors",
+     "search_hit": "react acordingly to unexpected events outdoors"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/49e1eb78-e6b1-4116-8e9f-f23316ee503e",
+     "title": "react calmly in stressful situations",
+     "search_hit": "react calmly in stressful situations"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/be7c80ee-0b7a-455c-8928-055cfa65076c",
+     "title": "react to events in time-critical environments",
+     "search_hit": "react to events in time-critical environments"
+    }
+   ]
+  },
+  {
+   "competency_id": "react",
+   "query": "reactjs",
+   "hits": []
+  },
+  {
+   "competency_id": "frontend_frameworks",
+   "query": "other frontend frameworks",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/b8c01891-e3df-4a4b-948d-95b45e1788f5",
+     "title": "mobile device software frameworks",
+     "search_hit": "mobile device software frameworks"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6fb5adbb-c52f-4cba-a99d-2dc371dd21cf",
+     "title": "build bodies for vehicles",
+     "search_hit": "manufacture framework sections"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0c8e6a83-8350-47b9-9619-ae8c796086b0",
+     "title": "conduct training on monitoring and evaluation frameworks",
+     "search_hit": "conduct training on monitoring and evaluation frameworks"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2d63745d-3c4c-4da1-ad77-985f68768be9",
+     "title": "manufacturing of metal structures",
+     "search_hit": "erecting construction frameworks and skeletons"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/24c200e5-be20-4370-a137-ab53797f3a17",
+     "title": "software frameworks",
+     "search_hit": "software frameworks"
+    }
+   ]
+  },
+  {
+   "competency_id": "frontend_frameworks",
+   "query": "angular",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/1ffac4ac-fda7-407d-8ed1-ca8f4a8dc146",
+     "title": "Angular",
+     "search_hit": "Angular"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9b9de2a4-d8af-4a7b-933a-a8334ae60067",
+     "title": "JavaScript Framework",
+     "search_hit": "Angular"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+     "title": "computer programming",
+     "search_hit": "AngularJS"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/dbfa035c-d5b6-4b93-b048-9d5024cdab9e",
+     "title": "table tennis",
+     "search_hit": null
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e73c5d59-5e54-4238-bd2a-9aded8083107",
+     "title": "assemble truss constructions",
+     "search_hit": null
+    }
+   ]
+  },
+  {
+   "competency_id": "nodejs",
+   "query": "node.js",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/03cf7836-708c-4d43-94ed-3d8beb170655",
+     "title": "apply electrolytes to cathodes and anodes",
+     "search_hit": null
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a6b79d32-263b-4e13-bb44-047c6b1f8f5e",
+     "title": "diagnose patients with immunodeficiencies",
+     "search_hit": null
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/13af7f6b-6d72-4e7d-86f6-3e6d1bd6ef7a",
+     "title": "clinical immunology",
+     "search_hit": null
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/296f6b56-de45-4aac-aa96-43e4a4864724",
+     "title": "blockchain architecture",
+     "search_hit": "The design structure of a peer-to-peer network of computers that functions as backend for systems and applications The network is constructed as a virtual machine without a central system that manages interactions among the nodes."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f9afd21f-7d11-4bd4-b624-cd25701b2dee",
+     "title": "cast cell covers",
+     "search_hit": null
+    }
+   ]
+  },
+  {
+   "competency_id": "nodejs",
+   "query": "node",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/8bbdb795-0deb-478f-91e4-5238867ed8ba",
+     "title": "blockchain terminology",
+     "search_hit": "The terms used in blockchain sector which include account, attestation, block, Byzantine fault, coin, consensus, crypto-, decentralized application (DApp), DeFi, digital identity, distributed ledger, encryption, ether, fork, hyperledger, Merkle tree, mining, node, NFT, Proof of Authority, Proof of Stake, Proof of Work, public/private blockchain, trustless, validity proof, 51% attack, etc."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/296f6b56-de45-4aac-aa96-43e4a4864724",
+     "title": "blockchain architecture",
+     "search_hit": "The design structure of a peer-to-peer network of computers that functions as backend for systems and applications The network is constructed as a virtual machine without a central system that manages interactions among the nodes."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8f32e02a-9290-47ab-ad28-6567bfc2f17a",
+     "title": "design process for blockchain-based systems",
+     "search_hit": "Design processes for blockchain-based systems which involves the clear identification of problems to be solved through blockchain, specifying the business requirements, identifying a consensus mechanism, choosing the most suitable blockchain platform, designing the blockchain nodes, planning the blockchain configuration, building blockchain APIs, designing user interfaces, and integrating accelerators for optimization."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/03cf7836-708c-4d43-94ed-3d8beb170655",
+     "title": "apply electrolytes to cathodes and anodes",
+     "search_hit": null
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a6b79d32-263b-4e13-bb44-047c6b1f8f5e",
+     "title": "diagnose patients with immunodeficiencies",
+     "search_hit": null
+    }
+   ]
+  },
+  {
+   "competency_id": "java",
+   "query": "java",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+     "title": "Java (computer programming)",
+     "search_hit": "Java (computer programming)"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b16bcbcb-1d3f-42b3-a6a5-b91348a72b70",
+     "title": "WildFly",
+     "search_hit": "The open-source application server JBoss is a Linux based platform which supports Java applications and large websites."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0fb753a1-2ef2-4429-84d2-ecb2b24daf7a",
+     "title": "Apache Tomcat",
+     "search_hit": "The open-source web server Apache Tomcat provides a Java web server environment which uses a built in container where HTTP requests are loaded, allowing the Java web applications to run on local and server based systems."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/af7ae54f-4649-4c16-87c7-59ba41d4d57f",
+     "title": "SPARK",
+     "search_hit": "The Java micro framework software development environment which provide specific features and components that support and guide web applications development."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a4e31589-3632-4926-91d0-15b889c90b9b",
+     "title": "IBM WebSphere",
+     "search_hit": "The application server IBM WebSphere provides flexible and secure Java EE runtime environments to support application infrastructure and deployments."
+    }
+   ]
+  },
+  {
+   "competency_id": "java",
+   "query": "core java",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+     "title": "Java (computer programming)",
+     "search_hit": "Java (computer programming)"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3cf1dac4-1cd7-4a83-95cd-68d47fb62928",
+     "title": "maintain core parts",
+     "search_hit": "maintain core parts"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b5604dbf-cf22-46d9-b416-88b38d84e0f1",
+     "title": "construct cores",
+     "search_hit": "construct cores"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/23d124d7-d9a7-421f-ab7a-fb077c430956",
+     "title": "maintain cores",
+     "search_hit": "maintain cores"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/24bfe7ed-de27-462f-a987-ba99bb377c6c",
+     "title": "repair core defects",
+     "search_hit": "repair core defects"
+    }
+   ]
+  },
+  {
+   "competency_id": "spring",
+   "query": "spring boot",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/fccd5fad-9ef3-4f27-9a74-cf6e43b118fd",
+     "title": "install deicing boot",
+     "search_hit": "install deicing boot"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c4dcfe3a-a8b0-4352-ba82-a5e345d88c08",
+     "title": "types of spring",
+     "search_hit": "types of spring"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/92250612-bc35-4ba3-904f-a98d9fb3f2de",
+     "title": "install spring suspension",
+     "search_hit": "install spring suspension"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7823cab7-0be2-4113-a50e-6d1d5c8937c1",
+     "title": "tend spring making machine",
+     "search_hit": "tend spring making machine"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8687dc15-34f7-48cc-8c76-2e7b45fccfc9",
+     "title": "coil metal",
+     "search_hit": "braid steel rings and springs"
+    }
+   ]
+  },
+  {
+   "competency_id": "spring",
+   "query": "spring",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/c4dcfe3a-a8b0-4352-ba82-a5e345d88c08",
+     "title": "types of spring",
+     "search_hit": "types of spring"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/92250612-bc35-4ba3-904f-a98d9fb3f2de",
+     "title": "install spring suspension",
+     "search_hit": "install spring suspension"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7823cab7-0be2-4113-a50e-6d1d5c8937c1",
+     "title": "tend spring making machine",
+     "search_hit": "tend spring making machine"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/dcb57eb7-0362-48f5-a53f-7dc4f2c8f197",
+     "title": "safely handle metal wire under tension",
+     "search_hit": "Handle fabricated, drawn metal wire safely by calculating the risks and dangers of its unreliable nature due to spring force and resilience."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8687dc15-34f7-48cc-8c76-2e7b45fccfc9",
+     "title": "coil metal",
+     "search_hit": "braid steel rings and springs"
+    }
+   ]
+  },
+  {
+   "competency_id": "backend_languages",
+   "query": "other backend languages",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/2d140a3a-45a6-4248-80dd-b3760ebc9cc6",
+     "title": "operations management",
+     "search_hit": "The backend business functions that are implemented with the aim of achieving the high efficiency and profitability within an organisation."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/188413a9-94b8-4784-9a26-fdae678e49fb",
+     "title": "interpret languages in conferences",
+     "search_hit": "Put into practice techniques for interpreting information, either written or spoken, at conferences. Maintain accuracy and nuances of the message from one language to the other."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fa2ea1d0-0d7e-4834-a70f-a35011509c2e",
+     "title": "transcreation",
+     "search_hit": "The process of reproducing commercial content, usually brand related, in other languages while conserving the most important nuances and messages. This refers to the preserving emotional and intangible aspects of brands in translated commercial materials."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/296f6b56-de45-4aac-aa96-43e4a4864724",
+     "title": "blockchain architecture",
+     "search_hit": "The design structure of a peer-to-peer network of computers that functions as backend for systems and applications The network is constructed as a virtual machine without a central system that manages interactions among the nodes."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fd8c0029-9dc7-4b54-845b-ed30c61ba0f8",
+     "title": "translate language concepts",
+     "search_hit": "Translate one language into another language. Match words and expressions with their corresponding brothers in other languages, while making sure that the message and nuances of the original text are preserved."
+    }
+   ]
+  },
+  {
+   "competency_id": "backend_languages",
+   "query": "golang",
+   "hits": []
+  },
+  {
+   "competency_id": "rest_api",
+   "query": "rest apis & http",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/1ce4cddd-4a74-458e-a2d4-152ca939475a",
+     "title": "OWASP ZAP",
+     "search_hit": "The integrated testing tool OWASP Zed Attack Proxy (ZAP) is a specialised tool which tests web applications security weaknesses, replying on an automated scanner and a REST API."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0fb753a1-2ef2-4429-84d2-ecb2b24daf7a",
+     "title": "Apache Tomcat",
+     "search_hit": "The open-source web server Apache Tomcat provides a Java web server environment which uses a built in container where HTTP requests are loaded, allowing the Java web applications to run on local and server based systems."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9efc639c-712f-4857-acf9-ad311b7d69f3",
+     "title": "promote balance between rest and activity",
+     "search_hit": "promote balance between rest and activity"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8df12fb1-7f41-4068-8d05-007e8fec8f33",
+     "title": "conserve forests",
+     "search_hit": "restore forests"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e5beeff8-7c98-490a-ae2c-16fbb6a87305",
+     "title": "manage keys for data protection",
+     "search_hit": "Select appropriate authentication and authorization mechanisms. Design, implement and troubleshoot key management and use. Design and implement a data encryption solution for data at rest and data in transit."
+    }
+   ]
+  },
+  {
+   "competency_id": "rest_api",
+   "query": "rest api",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/1ce4cddd-4a74-458e-a2d4-152ca939475a",
+     "title": "OWASP ZAP",
+     "search_hit": "The integrated testing tool OWASP Zed Attack Proxy (ZAP) is a specialised tool which tests web applications security weaknesses, replying on an automated scanner and a REST API."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9efc639c-712f-4857-acf9-ad311b7d69f3",
+     "title": "promote balance between rest and activity",
+     "search_hit": "promote balance between rest and activity"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e5beeff8-7c98-490a-ae2c-16fbb6a87305",
+     "title": "manage keys for data protection",
+     "search_hit": "Select appropriate authentication and authorization mechanisms. Design, implement and troubleshoot key management and use. Design and implement a data encryption solution for data at rest and data in transit."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8df12fb1-7f41-4068-8d05-007e8fec8f33",
+     "title": "conserve forests",
+     "search_hit": "restore forests"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fa64c52c-08cf-4074-bc9b-a93075802166",
+     "title": "geographical areas relevant to tourism",
+     "search_hit": "The field of tourism geography in Europe as well as the rest of the world in order to point out relevant tourism areas and attractions."
+    }
+   ]
+  },
+  {
+   "competency_id": "databases",
+   "query": "database & schema design",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/29fb0fb5-dfc4-4098-ac9b-3a712000f48f",
+     "title": "manage database",
+     "search_hit": "Apply database design schemes and models, define data dependencies, use query languages and database management systems (DBMS) to develop and manage databases."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/84f58e3d-8669-4d83-8c1d-5dd1e73a654f",
+     "title": "create database diagrams",
+     "search_hit": "Develop the database design models and diagrams which establish the structure of a database by using modelling software tools to be implemented in further processes."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ab67fbfb-0ca7-4345-8bf6-af8f59480212",
+     "title": "design database backup specifications",
+     "search_hit": "design database backup specifications"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7e796b51-49d7-4e73-95af-2e7323763f15",
+     "title": "design database in the cloud",
+     "search_hit": "design database in the cloud"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6c08403c-a5bb-4868-b8c2-b7d039c0e511",
+     "title": "design database scheme",
+     "search_hit": "design database scheme"
+    }
+   ]
+  },
+  {
+   "competency_id": "databases",
+   "query": "database design",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/7e796b51-49d7-4e73-95af-2e7323763f15",
+     "title": "design database in the cloud",
+     "search_hit": "design database in the cloud"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/29fb0fb5-dfc4-4098-ac9b-3a712000f48f",
+     "title": "manage database",
+     "search_hit": "Apply database design schemes and models, define data dependencies, use query languages and database management systems (DBMS) to develop and manage databases."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/84f58e3d-8669-4d83-8c1d-5dd1e73a654f",
+     "title": "create database diagrams",
+     "search_hit": "Develop the database design models and diagrams which establish the structure of a database by using modelling software tools to be implemented in further processes."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ab67fbfb-0ca7-4345-8bf6-af8f59480212",
+     "title": "design database backup specifications",
+     "search_hit": "design database backup specifications"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6c08403c-a5bb-4868-b8c2-b7d039c0e511",
+     "title": "design database scheme",
+     "search_hit": "design database scheme"
+    }
+   ]
+  },
+  {
+   "competency_id": "databases",
+   "query": "databases",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/a1388163-462a-4b76-8649-67470ea858a1",
+     "title": "search databases",
+     "search_hit": "search databases"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5b776f2d-cac1-437e-badd-9871876209a5",
+     "title": "develop geological databases",
+     "search_hit": "develop geological databases"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/694f1a0a-b6bd-453f-af6d-a833503da307",
+     "title": "manage meteorological database",
+     "search_hit": "manage meteorological database"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0121ac3b-775b-4faf-b86d-0078623674bc",
+     "title": "develop terminology databases",
+     "search_hit": "develop terminology databases"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576",
+     "title": "database",
+     "search_hit": "database"
+    }
+   ]
+  },
+  {
+   "competency_id": "nosql",
+   "query": "nosql databases",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c",
+     "title": "NoSQL",
+     "search_hit": "NoSQL non-relational database"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e819cc1e-09d9-47f2-b418-93972852daef",
+     "title": "MarkLogic",
+     "search_hit": "MarkLogic NoSQL database"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a1388163-462a-4b76-8649-67470ea858a1",
+     "title": "search databases",
+     "search_hit": "search databases"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5b776f2d-cac1-437e-badd-9871876209a5",
+     "title": "develop geological databases",
+     "search_hit": "develop geological databases"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576",
+     "title": "database",
+     "search_hit": "database"
+    }
+   ]
+  },
+  {
+   "competency_id": "nosql",
+   "query": "nosql",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c",
+     "title": "NoSQL",
+     "search_hit": "NoSQL"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e819cc1e-09d9-47f2-b418-93972852daef",
+     "title": "MarkLogic",
+     "search_hit": "MarkLogic NoSQL database"
+    }
+   ]
+  },
+  {
+   "competency_id": "nosql",
+   "query": "no-sql",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/c062bab3-3ea0-4291-9220-a2d8fef4bead",
+     "title": "SQL Server",
+     "search_hit": "SQL Server"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+     "title": "SQL",
+     "search_hit": "SQL"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c",
+     "title": "NoSQL",
+     "search_hit": "Not Only SQL database management system"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6f7512ab-d46d-402a-8c30-a8878d7c1f88",
+     "title": "SQL Server Integration Services",
+     "search_hit": "SQL Server Integration Services"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+     "title": "database management systems",
+     "search_hit": "YARD-SQL"
+    }
+   ]
+  },
+  {
+   "competency_id": "oop",
+   "query": "oop & design",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/b7c00b85-e5b5-4c97-8bef-f0d7bd9db8d7",
+     "title": "transfer designs",
+     "search_hit": "transfer designs"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d52382fe-f236-421f-95fe-34fe69d48dbd",
+     "title": "collaborate with designers",
+     "search_hit": "collaborate with designers"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ffea25cf-8eab-44ad-b78c-89b2a813d536",
+     "title": "design clocks",
+     "search_hit": "design clocks"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7fb699d9-182a-430e-b7a0-6d8ed05c284b",
+     "title": "graphic design",
+     "search_hit": "graphic design"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/50be6d0d-2eee-403f-ac4a-a550681684ae",
+     "title": "develop store design",
+     "search_hit": "develop store design"
+    }
+   ]
+  },
+  {
+   "competency_id": "oop",
+   "query": "oops",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/1143e53e-2933-472d-8161-f26d6936c927",
+     "title": "lead military troops",
+     "search_hit": null
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a9b00496-6115-4338-86b2-1bdf2aaff26a",
+     "title": "train military troops",
+     "search_hit": null
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4331d9e9-a1a5-4aad-90e1-7cd2688331c4",
+     "title": "manage troop deployment",
+     "search_hit": null
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7cd931f4-9e0f-4dd3-aa77-cf8796a03097",
+     "title": "finish barrels",
+     "search_hit": null
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0329ab41-3212-4e4f-8112-9e9ff5217f7b",
+     "title": "bend staves",
+     "search_hit": null
+    }
+   ]
+  },
+  {
+   "competency_id": "system_design",
+   "query": "system design",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/fae27053-8924-4bfd-b565-c9fe502044c9",
+     "title": "system design",
+     "search_hit": "system design"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4d30ad07-9e39-4899-81dd-02b280f162f9",
+     "title": "apply systemic design thinking",
+     "search_hit": "apply systemic design thinking"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1bba98a7-92b9-450b-9235-e0c905f8f3c4",
+     "title": "information architecture",
+     "search_hit": "information system design"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b5d7adfd-b8ad-4f12-88fa-e2d161c0b296",
+     "title": "develop audio system designs",
+     "search_hit": "develop audio system designs"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9bcff7ef-1f9e-4054-b8fa-3c640e491a11",
+     "title": "design electric power systems",
+     "search_hit": "design electric power systems"
+    }
+   ]
+  },
+  {
+   "competency_id": "system_design",
+   "query": "high level design",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/3859901a-e2b4-446a-b2ee-fd32f6d9db6f",
+     "title": "contribute to high level health strategic decisions",
+     "search_hit": "contribute to high level health strategic decisions"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/397afe57-de4d-4db6-a889-cc1de4cac0a1",
+     "title": "establish high standards of collections care",
+     "search_hit": "ensure high levels of collections care"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/cb86ea85-0776-4720-984c-e16f228c9bc3",
+     "title": "act with a high level of safety awareness",
+     "search_hit": "act with a high level of safety awareness"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7cbc635a-596b-4784-abba-31526a1fe92f",
+     "title": "implement relevant technical skills to perform at the highest level in sport",
+     "search_hit": "implement relevant technical skills to perform at the highest level in sport"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a15dab55-f1da-4f85-ae3e-2b5c5b5333ca",
+     "title": "provide high quality customer service",
+     "search_hit": "act with the goal of providing the highest possible level of customer service"
+    }
+   ]
+  },
+  {
+   "competency_id": "dsa",
+   "query": "data structures & algorithms",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787",
+     "title": "computer science",
+     "search_hit": "The scientific and practical study that deals with the foundations of information and computation, namely algorithms, data structures, programming, and data architecture. It deals with the practicability, structure and mechanisation of the methodical procedures that manage the acquisition, processing, and access to information."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01",
+     "title": "data science",
+     "search_hit": "The field of study that deals with big amount of data using AI techniques such as machine learning algorithms to predict patterns and obtain useful information to make business decisions."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/54924a2c-daca-40d3-9716-4b38ceb04f38",
+     "title": "algorithms",
+     "search_hit": "algorithms"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/97bd1c21-66b2-4b7e-ad0f-e3cda590e378",
+     "title": "data analytics",
+     "search_hit": "The science of analysing and making decisions based on raw data collected from various sources. Includes knowledge of techniques using algorithms that derive insights or trends from that data to support decision-making processes."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+     "title": "data models",
+     "search_hit": "The techniques and existing systems used for structuring data elements and showing relationships between them, as well as methods for interpreting the data structures and relationships."
+    }
+   ]
+  },
+  {
+   "competency_id": "dsa",
+   "query": "data structures",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+     "title": "data models",
+     "search_hit": "The techniques and existing systems used for structuring data elements and showing relationships between them, as well as methods for interpreting the data structures and relationships."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9ef0f3a0-9ce2-4ef1-a987-0366b5cb2dbe",
+     "title": "database development tools",
+     "search_hit": "The methodologies and tools used for creating logical and physical structure of databases, such as logical data structures, diagrams, modelling methodologies and entity-relationships."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787",
+     "title": "computer science",
+     "search_hit": "The scientific and practical study that deals with the foundations of information and computation, namely algorithms, data structures, programming, and data architecture. It deals with the practicability, structure and mechanisation of the methodical procedures that manage the acquisition, processing, and access to information."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/03ff0d53-573a-47a0-a0ad-1995815a4339",
+     "title": "information structure",
+     "search_hit": "data structuring methods"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/cb5cccc9-abe4-4b11-abe6-d27e5cd85fb1",
+     "title": "manage standards for data exchange",
+     "search_hit": "Set and maintain standards for transforming data from source schemas into the necessary data structure of a result schema."
+    }
+   ]
+  },
+  {
+   "competency_id": "git",
+   "query": "git & version control",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f",
+     "title": "tools for software configuration management",
+     "search_hit": "software tools for version control"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ccb2e5f2-4279-48fd-9d85-a1db42ff1e13",
+     "title": "project configuration management",
+     "search_hit": "The process for the effective management of the key project artefacts and deliverables, ensuring that the correct versions are delivered to the project requestor and allowing project managers to identify the latest state of project artefacts and be able to gather all sources, documents, and other information for the project, prevent unauthorised changes, guarantee artefacts traceability and return to previous versions. It comprises the identification of project configuration items (CIs), their attributes and status codes, the establishment of baselines, the definition of roles and responsibilities for authorised changes to CIs, and the maintenance and control of a project repository."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/86ff9a65-66eb-4c8f-93d8-22e0a467fc08",
+     "title": "power electronics",
+     "search_hit": "The functioning, design, and usage of electronics that control and convert electric power. Power conversion systems are usually categorised as AC-DC or rectifiers, DC-AC or inverters, DC-DC converters, and AC-AC converters."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1e7ed56a-6d6b-422f-962e-38543d150755",
+     "title": "manage changes in ICT system",
+     "search_hit": "Plan, realise and monitor system changes and upgrades. Maintain earlier system versions. Revert, if necessary, to a safe older system version."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/797a4416-0b8d-44f3-8fcd-eb10bd0be6b4",
+     "title": "develop software prototype",
+     "search_hit": "Create a first incomplete or preliminary version of a piece of software application to simulate some specific aspects of the final product."
+    }
+   ]
+  },
+  {
+   "competency_id": "git",
+   "query": "github",
+   "hits": []
+  },
+  {
+   "competency_id": "testing",
+   "query": "software testing",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/78a74fd1-efc6-49dc-adb1-1b0fbe35c22c",
+     "title": "provide software testing documentation",
+     "search_hit": "provide software testing documentation"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5d74614d-32c8-4ca4-9818-6980e52424b1",
+     "title": "plan software testing",
+     "search_hit": "plan software testing"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7253d98c-4a6d-4e37-8b6c-accca9f4b639",
+     "title": "develop ICT test suite",
+     "search_hit": "design software testing"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/85f46538-ae70-498a-bfbc-b8ddafe96c7d",
+     "title": "levels of software testing",
+     "search_hit": "levels of software testing"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73",
+     "title": "develop automated software tests",
+     "search_hit": "develop automated software tests"
+    }
+   ]
+  },
+  {
+   "competency_id": "testing",
+   "query": "unit testing",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/7961413f-61d0-4722-9cd9-20a050a29899",
+     "title": "perform software unit testing",
+     "search_hit": "perform software unit testing"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/85f46538-ae70-498a-bfbc-b8ddafe96c7d",
+     "title": "levels of software testing",
+     "search_hit": "The levels of testing in the software development process, such as unit testing, integration testing, system testing and acceptance testing."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6c65bbce-15ce-447e-9666-0fe928f5588c",
+     "title": "test mechatronic units",
+     "search_hit": "test mechatronic units"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/baf501a8-f0fe-4ad7-9b69-8e920fa1a87b",
+     "title": "test electronic units",
+     "search_hit": "test electronic units"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ce354460-500e-4eaa-8e95-8f243fcea3db",
+     "title": "manage system testing",
+     "search_hit": "Select, perform and track testings on software or hardware to detect system defects both within the integrated system units, the inter-assemblages and the system as a whole. Organise testings such as installation testing, security testing and graphical user interface testing."
+    }
+   ]
+  },
+  {
+   "competency_id": "cloud",
+   "query": "cloud (aws/gcp/azure)",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/1c2978b8-bb0d-4249-9c23-877571a4dffa",
+     "title": "cloud security and compliance",
+     "search_hit": "cloud security and compliance"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/bd14968e-e409-45af-b362-3495ed7b10e0",
+     "title": "cloud technologies",
+     "search_hit": "cloud technologies"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/38716afc-a93b-44ab-96cc-2ecf67edcf32",
+     "title": "do cloud refactoring",
+     "search_hit": "do cloud refactoring"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8efa6a7a-6556-4cb8-908d-59d3b5c58d2f",
+     "title": "cloud monitoring and reporting",
+     "search_hit": "cloud monitoring and reporting"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/440d5784-52a5-4729-8b04-29f978bd896d",
+     "title": "respond to incidents in cloud",
+     "search_hit": "respond to incidents in cloud"
+    }
+   ]
+  },
+  {
+   "competency_id": "cloud",
+   "query": "azure",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/c062bab3-3ea0-4291-9220-a2d8fef4bead",
+     "title": "SQL Server",
+     "search_hit": "Azure SQL Database"
+    }
+   ]
+  },
+  {
+   "competency_id": "devops",
+   "query": "docker, ci/cd & linux",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/f9a6f35b-01a7-40c9-8b61-b6ee46f97272",
+     "title": "operating systems",
+     "search_hit": "Linux"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/625b57ee-29d4-425b-bf99-9fd54dd021fe",
+     "title": "Kali Linux",
+     "search_hit": "Kali Linux"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b16bcbcb-1d3f-42b3-a6a5-b91348a72b70",
+     "title": "WildFly",
+     "search_hit": "The open-source application server JBoss is a Linux based platform which supports Java applications and large websites."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8a30eb28-eca0-4ab6-8c05-32c47d3e0dd6",
+     "title": "BlackArch",
+     "search_hit": "The BlackArch Linux distribution is a penetration testing tool which tests security weaknesses of the system for potentially unauthorised access to system information."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/baf1fadb-975a-42be-9744-d8ba02304d09",
+     "title": "Samurai Web Testing Framework",
+     "search_hit": "The linux environment Samurai Web Testing Framework is a specialised penetration testing tool which tests security weaknesses of websites for potentially unauthorised access."
+    }
+   ]
+  },
+  {
+   "competency_id": "devops",
+   "query": "docker",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/ae4f0cc6-e0b9-47f5-bdca-2fc2e6316dce",
+     "title": "manage ICT virtualisation environments",
+     "search_hit": "Oversee tools, such as VMware, kvm, Xen, Docker, Kubernetes, and others, used to enable a virtual environments for different purposes such as hardware virtualization, desktop virtualisation, and operating system level virtualisation."
+    }
+   ]
+  },
+  {
+   "competency_id": "machine_learning",
+   "query": "machine learning",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/3a2d5b45-56e4-4f5a-a55a-4a4a65afdc43",
+     "title": "machine learning",
+     "search_hit": "machine learning"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8369c2d6-c100-4cf6-bd83-9668d8678433",
+     "title": "utilise machine learning",
+     "search_hit": "utilise machine learning"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+     "title": "data mining",
+     "search_hit": "The methods of artificial intelligence, machine learning, statistics and databases used to extract content from a dataset."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01",
+     "title": "data science",
+     "search_hit": "The field of study that deals with big amount of data using AI techniques such as machine learning algorithms to predict patterns and obtain useful information to make business decisions."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ecc4552a-92c5-4222-b18d-faf5ac841080",
+     "title": "deep learning",
+     "search_hit": "The principles, methods and algorithms of deep learning, a subfield of artificial intelligence and machine learning. Common neural networks like perceptrons, feed-forward, backpropagation, and convolutional and recurrent neural networks."
+    }
+   ]
+  },
+  {
+   "competency_id": "machine_learning",
+   "query": "supervised learning",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/3a2d5b45-56e4-4f5a-a55a-4a4a65afdc43",
+     "title": "machine learning",
+     "search_hit": "semi-supervised learning"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/599c3e57-1874-45e8-a83c-8ca2171b5e82",
+     "title": "supervise spoken language learning",
+     "search_hit": "supervise spoken language learning"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5f5e9350-1d13-4391-b9e1-07f6b2047fc5",
+     "title": "e-learning",
+     "search_hit": "e-learning"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7fc4c18a-68f3-425a-aadf-f83633be47a1",
+     "title": "learning technologies",
+     "search_hit": "learning technologies"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/731101d9-94bc-4805-bff4-9578d1bf03b5",
+     "title": "learning difficulties",
+     "search_hit": "learning difficulties"
+    }
+   ]
+  },
+  {
+   "competency_id": "ml.feature_engineering",
+   "query": "feature engineering",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/3e2ab38a-4519-4bef-b762-a8bf4836a775",
+     "title": "perform dimensionality reduction",
+     "search_hit": "data feature engineering"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/24c200e5-be20-4370-a137-ab53797f3a17",
+     "title": "software frameworks",
+     "search_hit": "software engineering frameworks"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e31ff919-3923-481d-82b5-2008a695710a",
+     "title": "features of sporting equipment",
+     "search_hit": "features of sporting equipment"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d2de37c7-7233-481b-8b1a-f4dfde11ca91",
+     "title": "advise on merchandise features",
+     "search_hit": "advise on merchandise features"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/de7b8c6c-9ed4-4776-924c-4265dd1d9cde",
+     "title": "demonstrate products' features",
+     "search_hit": "demonstrate products' features"
+    }
+   ]
+  },
+  {
+   "competency_id": "ml.feature_engineering",
+   "query": "feature selection",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/3e2ab38a-4519-4bef-b762-a8bf4836a775",
+     "title": "perform dimensionality reduction",
+     "search_hit": "data feature selection"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f1d84ceb-f9bc-4b69-866d-426ee337f9af",
+     "title": "animal transportation vehicles",
+     "search_hit": "The types of vehicles for the transportation of animals and their features, the selection of appropriate vehicles and their safe use, according to national and international regulations."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e31ff919-3923-481d-82b5-2008a695710a",
+     "title": "features of sporting equipment",
+     "search_hit": "features of sporting equipment"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/67e27398-fa6c-4aa1-8de8-b03792bcf1e3",
+     "title": "genetic selection programme",
+     "search_hit": "genetic selection programme"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d2de37c7-7233-481b-8b1a-f4dfde11ca91",
+     "title": "advise on merchandise features",
+     "search_hit": "advise on merchandise features"
+    }
+   ]
+  },
+  {
+   "competency_id": "ml.model_evaluation",
+   "query": "model evaluation & validation",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/457c2e47-07e6-4073-827e-e1c21f3e5869",
+     "title": "evaluation theory",
+     "search_hit": "theory and models of evaluation"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/65825c90-dd02-4533-8192-9195c18e1676",
+     "title": "test pharmaceutical process",
+     "search_hit": "use validation engineering techniques"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e2887d71-8ff4-4188-9926-22bdaefa7713",
+     "title": "develop predictive models",
+     "search_hit": "evaluate models"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/47a2917b-a771-4687-90fc-5562523cf4a6",
+     "title": "use performance 3D visualisation techniques",
+     "search_hit": "employ 3D visualization for performance evaluation"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/02e22093-3436-46a8-8dc5-b041bc4800cc",
+     "title": "create model",
+     "search_hit": "create model"
+    }
+   ]
+  },
+  {
+   "competency_id": "ml.model_evaluation",
+   "query": "model evaluation",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/457c2e47-07e6-4073-827e-e1c21f3e5869",
+     "title": "evaluation theory",
+     "search_hit": "theory and models of evaluation"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e2887d71-8ff4-4188-9926-22bdaefa7713",
+     "title": "develop predictive models",
+     "search_hit": "evaluate models"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/47a2917b-a771-4687-90fc-5562523cf4a6",
+     "title": "use performance 3D visualisation techniques",
+     "search_hit": "employ 3D visualization for performance evaluation"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3c1cbc5e-2220-4f45-bcc8-3d52c8c9cae0",
+     "title": "analyse business model",
+     "search_hit": "evaluate business models"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/02e22093-3436-46a8-8dc5-b041bc4800cc",
+     "title": "create model",
+     "search_hit": "create model"
+    }
+   ]
+  },
+  {
+   "competency_id": "ml.model_evaluation",
+   "query": "model validation",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/65825c90-dd02-4533-8192-9195c18e1676",
+     "title": "test pharmaceutical process",
+     "search_hit": "use validation engineering techniques"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/02e22093-3436-46a8-8dc5-b041bc4800cc",
+     "title": "create model",
+     "search_hit": "create model"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a4fe0844-8544-4a0a-a796-c1d3071598e2",
+     "title": "validation of learning acquired through volunteering",
+     "search_hit": "validation of learning acquired through volunteering"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c3e39e8c-30ed-4c75-a351-e8221f5ee939",
+     "title": "create set models",
+     "search_hit": "create set models"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f760d2c9-e7ef-4439-8644-d4ecc4a3884e",
+     "title": "model mineral deposits",
+     "search_hit": "model mineral deposits"
+    }
+   ]
+  },
+  {
+   "competency_id": "scikit_learn",
+   "query": "scikit-learn",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/484df271-bb52-49f1-8f50-f19624bf4df2",
+     "title": "software components libraries",
+     "search_hit": "Scikit-Learn"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5f5e9350-1d13-4391-b9e1-07f6b2047fc5",
+     "title": "e-learning",
+     "search_hit": "e-learning"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7fc4c18a-68f3-425a-aadf-f83633be47a1",
+     "title": "learning technologies",
+     "search_hit": "learning technologies"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/731101d9-94bc-4805-bff4-9578d1bf03b5",
+     "title": "learning difficulties",
+     "search_hit": "learning difficulties"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a44c0ed6-68b1-457a-9c6d-ea8487bdfeb2",
+     "title": "use learning strategies",
+     "search_hit": "use learning strategies"
+    }
+   ]
+  },
+  {
+   "competency_id": "scikit_learn",
+   "query": "sklearn",
+   "hits": []
+  },
+  {
+   "competency_id": "deep_learning",
+   "query": "deep learning",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/ecc4552a-92c5-4222-b18d-faf5ac841080",
+     "title": "deep learning",
+     "search_hit": "deep learning"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4b04a0ea-d5a8-4fab-9ff7-c1befe2a57f1",
+     "title": "apply deep tissue massage",
+     "search_hit": "apply deep tissue massage"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5f5e9350-1d13-4391-b9e1-07f6b2047fc5",
+     "title": "e-learning",
+     "search_hit": "e-learning"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7fc4c18a-68f3-425a-aadf-f83633be47a1",
+     "title": "learning technologies",
+     "search_hit": "learning technologies"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/731101d9-94bc-4805-bff4-9578d1bf03b5",
+     "title": "learning difficulties",
+     "search_hit": "learning difficulties"
+    }
+   ]
+  },
+  {
+   "competency_id": "deep_learning",
+   "query": "neural networks",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/5608d5a0-6d5e-43b7-be37-616501729bb4",
+     "title": "artificial neural networks",
+     "search_hit": "artificial neural networks"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ecc4552a-92c5-4222-b18d-faf5ac841080",
+     "title": "deep learning",
+     "search_hit": "deep neural networking"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e465a154-93f7-4973-9ce1-31659fe16dd2",
+     "title": "principles of artificial intelligence",
+     "search_hit": "The artificial intelligence theories, applied principles, architectures and systems, such as intelligent agents, multi-agent systems, expert systems, rule-based systems, neural networks, ontologies and cognition theories."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2f216b61-b755-46a3-8c9f-289690358a26",
+     "title": "neuroscience",
+     "search_hit": "neural science"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/79e64cc4-75f2-4b92-b579-fb127ca17091",
+     "title": "perform intra-operative neuromonitoring",
+     "search_hit": "perform investigations to monitor neural structures"
+    }
+   ]
+  },
+  {
+   "competency_id": "dl_frameworks",
+   "query": "pytorch / tensorflow",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/484df271-bb52-49f1-8f50-f19624bf4df2",
+     "title": "software components libraries",
+     "search_hit": "PyTorch"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7b0d5000-00da-4864-b776-6de49a87a669",
+     "title": "computer vision",
+     "search_hit": "tensorflow"
+    }
+   ]
+  },
+  {
+   "competency_id": "dl_frameworks",
+   "query": "pytorch",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/484df271-bb52-49f1-8f50-f19624bf4df2",
+     "title": "software components libraries",
+     "search_hit": "PyTorch"
+    }
+   ]
+  },
+  {
+   "competency_id": "nlp",
+   "query": "nlp",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/fff0e2cd-d0bd-4b02-9daf-158b79d9688a",
+     "title": "natural language processing",
+     "search_hit": "NLP"
+    }
+   ]
+  },
+  {
+   "competency_id": "nlp",
+   "query": "natural language processing",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/fff0e2cd-d0bd-4b02-9daf-158b79d9688a",
+     "title": "natural language processing",
+     "search_hit": "natural language processing"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ca71c597-51c2-4ead-a7b0-b108bce89caf",
+     "title": "cognitive computing",
+     "search_hit": "The interdisciplinary field between cognitive science and computer science that involves simulating human thinking processes through a computerised approach. It makes use of algorithms for data mining and natural language processing to imitate the functioning of the human brain."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ec065d9b-748f-450d-b628-925a33cf688b",
+     "title": "design natural gas processing systems",
+     "search_hit": "design natural gas processing systems"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/608eb32b-276c-42a6-9be9-2d7bc33e9b3b",
+     "title": "natural gas",
+     "search_hit": "The various facets of natural gas: its extraction, processing, constituents, uses, environmental factors, etc."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d4ae9564-0b61-4aa0-9df0-d4fdc969fd6f",
+     "title": "grammar",
+     "search_hit": "The set of structural rules governing the composition of clauses, phrases, and words in any given natural language."
+    }
+   ]
+  },
+  {
+   "competency_id": "nlp",
+   "query": "text analytics",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/d523d7bf-cb3d-4310-9bf3-5670659c9b83",
+     "title": "news analytics",
+     "search_hit": "news analytics"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/683bc3e3-6ec1-4ad2-8d62-d0ac1fabbe76",
+     "title": "use analytics for commercial purposes",
+     "search_hit": "use analytics for commercial purposes"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a1eef0f4-133f-464a-a8f1-68fe3e8cc1b4",
+     "title": "healthcare analytics",
+     "search_hit": "healthcare analytics"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1605025e-a179-421f-8f35-5b07d182a6b2",
+     "title": "web analytics",
+     "search_hit": "web analytics"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ca8fae74-46ff-4e1b-94ef-ce22393e02e7",
+     "title": "transcribe texts",
+     "search_hit": "transcribe texts"
+    }
+   ]
+  },
+  {
+   "competency_id": "genai",
+   "query": "llm application development",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/96eb286a-58b7-45ff-a916-5578d0b79b8c",
+     "title": "Rapid application development",
+     "search_hit": "Rapid application development"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/00c04e40-35ea-4ed1-824c-82f936c8f876",
+     "title": "incremental development",
+     "search_hit": "The incremental development model is a methodology to design software systems and applications."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/33d49d4f-31ec-473f-9b8a-b555aa5116bb",
+     "title": "iterative development",
+     "search_hit": "The iterative development model is a methodology to design software systems and applications."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4840338b-ac6c-486a-be1d-9ddfe00b8bdf",
+     "title": "Spiral development",
+     "search_hit": "The spiral development model is a methodology to design software systems and applications."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/83b33952-3872-46ec-9a2e-b28f91303a7e",
+     "title": "oversee development of software",
+     "search_hit": "oversee development of applications"
+    }
+   ]
+  },
+  {
+   "competency_id": "genai",
+   "query": "llms & genai",
+   "hits": []
+  },
+  {
+   "competency_id": "genai",
+   "query": "llms",
+   "hits": []
+  },
+  {
+   "competency_id": "mlops",
+   "query": "mlops & deployment",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/1d86f05e-e9cc-40ce-99d8-2b21cc71b16b",
+     "title": "solution deployment",
+     "search_hit": "solution deployment"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4331d9e9-a1a5-4aad-90e1-7cd2688331c4",
+     "title": "manage troop deployment",
+     "search_hit": "manage troop deployment"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6195c5f7-a4fb-425d-a3dd-c4467c4471a3",
+     "title": "deploy cloud resource",
+     "search_hit": "cloud deployment"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/613a3233-31e5-4c9e-842f-92e2a6b5d7a1",
+     "title": "give battle commands",
+     "search_hit": "issue troop deployment and orders"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a4e31589-3632-4926-91d0-15b889c90b9b",
+     "title": "IBM WebSphere",
+     "search_hit": "The application server IBM WebSphere provides flexible and secure Java EE runtime environments to support application infrastructure and deployments."
+    }
+   ]
+  },
+  {
+   "competency_id": "mlops",
+   "query": "mlops",
+   "hits": []
+  },
+  {
+   "competency_id": "ai_assisted_work",
+   "query": "working with ai assistants",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/a1ce519d-6aeb-4f54-955a-beef7f08f5f0",
+     "title": "supervise physiotherapist assistants",
+     "search_hit": "supervise physiotherapist assistants"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f01e377c-f32b-4ae4-9db6-e788a2aaa086",
+     "title": "work independently in landscaping",
+     "search_hit": "Perform tasks in landscape management by taking decisions independently. Complete all aspects of landscape design projects without any outside assistance or help."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/dc3421a2-e1e6-4535-a645-a0440acca9e8",
+     "title": "work independently in agriculture",
+     "search_hit": "Perform tasks individually in livestock and animal production services by taking decisions without help. Handle tasks and tackle with issues or problems without any outside assistance."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/174fd014-d6fc-4c27-b7f3-88b911823c18",
+     "title": "work independently in forestry services",
+     "search_hit": "working without direct supervision in forestry services"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8759c352-8b00-498f-985a-935f13e1b043",
+     "title": "assistive instruments",
+     "search_hit": "The field of dealing with people in need of service animals and the working of assistive devices and technologies."
+    }
+   ]
+  },
+  {
+   "competency_id": "ai_assisted_work",
+   "query": "ai tools",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/c11bd2a1-8e3d-44ee-aa4b-3b60ca786324",
+     "title": "use localisation tools",
+     "search_hit": "Employ a variety of translation tools aimed at helping the localisation and adaptation processes for translation works."
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/172020d1-e151-445b-8173-e2a5fb16fe51",
+     "title": "utilise computer-aided software engineering tools",
+     "search_hit": "utilise computer-aided software engineering tools"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0f58f88f-d46d-45d7-b0a1-46364e5f7013",
+     "title": "plumbing tools",
+     "search_hit": "plumbing tools"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7af89cf0-9455-4fe8-8131-49932deecc94",
+     "title": "work with blacksmithing power tools",
+     "search_hit": "work with blacksmithing power tools"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5bf7f85a-b080-4b27-8ddc-9f62af4643f5",
+     "title": "use power tools",
+     "search_hit": "use power tools"
+    }
+   ]
+  },
+  {
+   "competency_id": "ai_assisted_work",
+   "query": "chatgpt",
+   "hits": []
+  },
+  {
+   "competency_id": "agile",
+   "query": "agile ways of working",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/dba46f87-0831-49cd-a1c7-340a653c0221",
+     "title": "Agile development",
+     "search_hit": "Agile development"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0a9acb6b-1139-4be9-b431-3a80a959f2f4",
+     "title": "Agile project management",
+     "search_hit": "Agile project management"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/bec4359e-cb92-468f-a997-8fb28e32fba9",
+     "title": "ICT project management methodologies",
+     "search_hit": "agile"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c29aa9d2-4da8-4bdd-831c-8d4a2fb51730",
+     "title": "work independently",
+     "search_hit": "work independently"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/77176c98-a246-4b3c-8777-dcb32e54e955",
+     "title": "handle fragile items",
+     "search_hit": null
+    }
+   ]
+  },
+  {
+   "competency_id": "agile",
+   "query": "agile",
+   "hits": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/dba46f87-0831-49cd-a1c7-340a653c0221",
+     "title": "Agile development",
+     "search_hit": "Agile development"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/bec4359e-cb92-468f-a997-8fb28e32fba9",
+     "title": "ICT project management methodologies",
+     "search_hit": "agile"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0a9acb6b-1139-4be9-b431-3a80a959f2f4",
+     "title": "Agile project management",
+     "search_hit": "Agile project management"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/75d8e5d9-bef3-418b-9011-01bff9f27207",
+     "title": "lead others",
+     "search_hit": "agile leadership"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ef7562b2-f176-4d7c-a0b2-27ae8cce0b7d",
+     "title": "react to physical changes or hazards",
+     "search_hit": "physical agility"
+    }
+   ]
+  }
+ ]
+}

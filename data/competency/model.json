@@ -1,0 +1,4159 @@
+{
+ "framework": "meritly-competency-model",
+ "version": "2026.11.30-2",
+ "published_at": "2026-11-30",
+ "previous_version": "2026.11.30-1",
+ "migrated_from": "data/taxonomy/skills.json version 2026-11-29",
+ "notes": "Meritly owns these IDs. External taxonomies (ESCO, NCO 2015, O*NET) are mapped in mappings.json and never define this structure. Pathway associations here are curated expectations, not market demand. review.status 'draft' = not yet reviewed by a person.",
+ "domains": [
+  {
+   "id": "data",
+   "label": "Data & analytics"
+  },
+  {
+   "id": "software",
+   "label": "Software engineering"
+  },
+  {
+   "id": "ml",
+   "label": "Machine learning & AI"
+  },
+  {
+   "id": "infrastructure",
+   "label": "Infrastructure & operations"
+  },
+  {
+   "id": "business",
+   "label": "Business understanding"
+  },
+  {
+   "id": "professional",
+   "label": "Professional skills"
+  },
+  {
+   "id": "foundations",
+   "label": "Foundations"
+  }
+ ],
+ "pathways": [
+  {
+   "id": "data_analyst",
+   "label": "Data Analyst"
+  },
+  {
+   "id": "backend_dev",
+   "label": "Backend Developer"
+  },
+  {
+   "id": "ml_engineer",
+   "label": "AI/ML Engineer"
+  },
+  {
+   "id": "frontend_fullstack",
+   "label": "Frontend / Full Stack Developer"
+  }
+ ],
+ "competencies": [
+  {
+   "id": "sql",
+   "label": "SQL querying",
+   "description": "Writing SQL to retrieve, join, filter and aggregate data from relational tables correctly.",
+   "domain": "data",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "sql",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "structured query language",
+     "kind": "synonym"
+    },
+    {
+     "text": "mysql",
+     "kind": "technology"
+    },
+    {
+     "text": "postgresql",
+     "kind": "technology"
+    },
+    {
+     "text": "postgres",
+     "kind": "synonym"
+    },
+    {
+     "text": "sql server",
+     "kind": "technology"
+    },
+    {
+     "text": "ms sql",
+     "kind": "synonym"
+    },
+    {
+     "text": "t-sql",
+     "kind": "synonym"
+    },
+    {
+     "text": "tsql",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "pl/sql",
+     "kind": "synonym"
+    },
+    {
+     "text": "plsql",
+     "kind": "synonym"
+    },
+    {
+     "text": "oracle sql",
+     "kind": "synonym"
+    },
+    {
+     "text": "sqlite",
+     "kind": "technology"
+    },
+    {
+     "text": "advanced sql",
+     "kind": "synonym"
+    },
+    {
+     "text": "sql queries",
+     "kind": "synonym"
+    },
+    {
+     "text": "writing sql queries",
+     "kind": "synonym"
+    },
+    {
+     "text": "bigquery",
+     "kind": "technology"
+    },
+    {
+     "text": "snowflake",
+     "kind": "technology"
+    },
+    {
+     "text": "redshift",
+     "kind": "technology"
+    },
+    {
+     "text": "sql querying",
+     "kind": "synonym"
+    },
+    {
+     "text": "complex sql queries",
+     "kind": "synonym"
+    },
+    {
+     "text": "cte",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "ctes",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "common table expressions",
+     "kind": "synonym"
+    },
+    {
+     "text": "subqueries",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [
+    "PostgreSQL",
+    "MySQL",
+    "SQL Server",
+    "SQLite",
+    "BigQuery",
+    "Snowflake",
+    "Redshift"
+   ],
+   "prerequisites": [],
+   "pathways": {
+    "data_analyst": "core",
+    "backend_dev": "core",
+    "ml_engineer": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [
+     "sql.joins",
+     "sql.aggregation",
+     "sql.aggregation_grain",
+     "sql.null_handling"
+    ],
+    "task_ids": [
+     "t1_clean",
+     "t2_revenue",
+     "a1_revenue_audit"
+    ]
+   },
+   "sub_competencies": [
+    {
+     "id": "sql.joins",
+     "label": "SQL joins & join grain",
+     "share": 0.9
+    },
+    {
+     "id": "sql.aggregation",
+     "label": "SQL aggregation",
+     "share": 0.9
+    },
+    {
+     "id": "sql.aggregation_grain",
+     "label": "Aggregation grain (no fan-out)",
+     "share": 0.8
+    },
+    {
+     "id": "sql.null_handling",
+     "label": "NULL handling",
+     "share": 0.7
+    }
+   ],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "sql.window_functions",
+   "label": "SQL window functions",
+   "description": "Using window functions (ROW_NUMBER, LAG, running totals) for ranked and period-over-period analysis.",
+   "domain": "data",
+   "parent": "sql",
+   "aliases": [
+    {
+     "text": "sql window functions",
+     "kind": "synonym"
+    },
+    {
+     "text": "window functions",
+     "kind": "synonym"
+    },
+    {
+     "text": "window function",
+     "kind": "synonym"
+    },
+    {
+     "text": "analytical functions",
+     "kind": "synonym"
+    },
+    {
+     "text": "advanced sql functions",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [],
+   "prerequisites": [
+    "sql"
+   ],
+   "pathways": {
+    "data_analyst": "core",
+    "backend_dev": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [
+     "sql.window_functions"
+    ],
+    "task_ids": [
+     "t2_revenue"
+    ]
+   },
+   "sub_competencies": [
+    {
+     "id": "sql.window_functions",
+     "label": "Window functions",
+     "share": 1
+    }
+   ],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "sql.query_optimisation",
+   "label": "Query optimisation & performance",
+   "description": "Making queries fast and cheap: reading execution plans, indexing, avoiding needless scans and joins.",
+   "domain": "data",
+   "parent": "sql",
+   "aliases": [
+    {
+     "text": "query optimization",
+     "kind": "spelling"
+    },
+    {
+     "text": "query optimisation",
+     "kind": "spelling"
+    },
+    {
+     "text": "query tuning",
+     "kind": "synonym"
+    },
+    {
+     "text": "sql tuning",
+     "kind": "synonym"
+    },
+    {
+     "text": "sql performance tuning",
+     "kind": "synonym"
+    },
+    {
+     "text": "execution plans",
+     "kind": "synonym"
+    },
+    {
+     "text": "execution plan",
+     "kind": "synonym"
+    },
+    {
+     "text": "explain plan",
+     "kind": "synonym"
+    },
+    {
+     "text": "optimise ... queries / SQL / database performance",
+     "kind": "pattern",
+     "pattern": "optimi[sz](?:e|es|ed|ing|ation)\\b[^.;\\n]{0,40}\\b(?:quer(?:y|ies)|sql|database performance)"
+    },
+    {
+     "text": "SQL/query/database performance or tuning",
+     "kind": "pattern",
+     "pattern": "\\b(?:sql|query|database)\\s+(?:performance|tuning)\\b"
+    }
+   ],
+   "related_technologies": [
+    "EXPLAIN",
+    "indexes"
+   ],
+   "prerequisites": [
+    "sql"
+   ],
+   "pathways": {
+    "data_analyst": "supporting",
+    "backend_dev": "core"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 1,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-30",
+    "change_note": "New: split from an existing competency so distinct abilities are not merged."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "databases.relational",
+   "label": "Relational database fundamentals",
+   "description": "Relational database fundamentals: tables, keys, constraints, transactions and normal forms.",
+   "domain": "data",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "relational databases",
+     "kind": "synonym"
+    },
+    {
+     "text": "relational database",
+     "kind": "synonym"
+    },
+    {
+     "text": "rdbms",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "relational database management systems",
+     "kind": "synonym"
+    },
+    {
+     "text": "acid properties",
+     "kind": "synonym"
+    },
+    {
+     "text": "database normalization",
+     "kind": "spelling"
+    },
+    {
+     "text": "database normalisation",
+     "kind": "spelling"
+    },
+    {
+     "text": "relational database(s)",
+     "kind": "pattern",
+     "pattern": "\\brelational\\s+(?:database|db|data ?base)s?\\b"
+    }
+   ],
+   "related_technologies": [
+    "PostgreSQL",
+    "MySQL",
+    "Oracle"
+   ],
+   "prerequisites": [],
+   "pathways": {
+    "data_analyst": "supporting",
+    "backend_dev": "core",
+    "ml_engineer": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 1,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-30",
+    "change_note": "New: split from an existing competency so distinct abilities are not merged."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "data_modeling",
+   "label": "Data modelling",
+   "description": "Modelling analytical data: grain, facts and dimensions, star and snowflake schemas.",
+   "domain": "data",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "data modeling",
+     "kind": "spelling"
+    },
+    {
+     "text": "data modelling",
+     "kind": "spelling"
+    },
+    {
+     "text": "dimensional modeling",
+     "kind": "spelling"
+    },
+    {
+     "text": "dimensional modelling",
+     "kind": "spelling"
+    },
+    {
+     "text": "star schema",
+     "kind": "synonym"
+    },
+    {
+     "text": "snowflake schema",
+     "kind": "synonym"
+    },
+    {
+     "text": "entity relationship diagrams",
+     "kind": "synonym"
+    },
+    {
+     "text": "er diagrams",
+     "kind": "technology"
+    }
+   ],
+   "related_technologies": [
+    "dbt",
+    "ER diagrams"
+   ],
+   "prerequisites": [
+    "sql"
+   ],
+   "pathways": {
+    "data_analyst": "supporting",
+    "backend_dev": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 1,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-30",
+    "change_note": "New: split from an existing competency so distinct abilities are not merged."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "data_cleaning",
+   "label": "Data cleaning & validation",
+   "description": "Finding and fixing data problems before analysis: duplicates, missing values, invalid rows.",
+   "domain": "data",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "data cleaning & validation",
+     "kind": "synonym"
+    },
+    {
+     "text": "data cleaning",
+     "kind": "synonym"
+    },
+    {
+     "text": "data cleansing",
+     "kind": "synonym"
+    },
+    {
+     "text": "data wrangling",
+     "kind": "synonym"
+    },
+    {
+     "text": "data preparation",
+     "kind": "synonym"
+    },
+    {
+     "text": "data quality",
+     "kind": "synonym"
+    },
+    {
+     "text": "data validation",
+     "kind": "synonym"
+    },
+    {
+     "text": "data integrity",
+     "kind": "synonym"
+    },
+    {
+     "text": "data accuracy",
+     "kind": "synonym"
+    },
+    {
+     "text": "data munging",
+     "kind": "synonym"
+    },
+    {
+     "text": "data preprocessing",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [],
+   "prerequisites": [
+    "sql"
+   ],
+   "pathways": {
+    "data_analyst": "core",
+    "ml_engineer": "core"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [
+     "data_cleaning.dedup",
+     "data_validation"
+    ],
+    "task_ids": [
+     "t1_clean",
+     "t2_revenue",
+     "ml.fraud_imbalanced"
+    ]
+   },
+   "sub_competencies": [
+    {
+     "id": "data_cleaning.dedup",
+     "label": "De-duplication",
+     "share": 0.9
+    },
+    {
+     "id": "data_validation",
+     "label": "Data validation",
+     "share": 0.8
+    }
+   ],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Migrated unchanged; description, domain and pathways added."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "business_understanding",
+   "label": "Business logic & domain understanding",
+   "description": "Translating business questions and KPIs into correct analytical rules.",
+   "domain": "business",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "business logic & domain understanding",
+     "kind": "synonym"
+    },
+    {
+     "text": "business understanding",
+     "kind": "synonym"
+    },
+    {
+     "text": "business acumen",
+     "kind": "synonym"
+    },
+    {
+     "text": "domain knowledge",
+     "kind": "synonym"
+    },
+    {
+     "text": "business logic",
+     "kind": "synonym"
+    },
+    {
+     "text": "business requirements",
+     "kind": "synonym"
+    },
+    {
+     "text": "requirement gathering",
+     "kind": "synonym"
+    },
+    {
+     "text": "requirements gathering",
+     "kind": "synonym"
+    },
+    {
+     "text": "kpis",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "kpi",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "business metrics",
+     "kind": "synonym"
+    },
+    {
+     "text": "metrics definition",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [],
+   "prerequisites": [],
+   "pathways": {
+    "data_analyst": "core",
+    "backend_dev": "supporting",
+    "ml_engineer": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [
+     "business_logic.filters"
+    ],
+    "task_ids": [
+     "t1_clean",
+     "t2_revenue",
+     "a1_revenue_audit"
+    ]
+   },
+   "sub_competencies": [
+    {
+     "id": "business_logic.filters",
+     "label": "Applying business rules (filters)",
+     "share": 1
+    }
+   ],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Migrated unchanged; description, domain and pathways added."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "communication",
+   "label": "Stakeholder communication",
+   "description": "Explaining findings and trade-offs to non-technical stakeholders in writing and speech.",
+   "domain": "professional",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "stakeholder communication",
+     "kind": "synonym"
+    },
+    {
+     "text": "communication",
+     "kind": "synonym"
+    },
+    {
+     "text": "communication skills",
+     "kind": "synonym"
+    },
+    {
+     "text": "verbal and written communication",
+     "kind": "synonym"
+    },
+    {
+     "text": "written communication",
+     "kind": "synonym"
+    },
+    {
+     "text": "stakeholder management",
+     "kind": "synonym"
+    },
+    {
+     "text": "presentation skills",
+     "kind": "synonym"
+    },
+    {
+     "text": "storytelling",
+     "kind": "synonym"
+    },
+    {
+     "text": "data storytelling",
+     "kind": "synonym"
+    },
+    {
+     "text": "reporting insights",
+     "kind": "synonym"
+    },
+    {
+     "text": "present findings",
+     "kind": "synonym"
+    },
+    {
+     "text": "presenting insights",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [],
+   "prerequisites": [],
+   "pathways": {
+    "data_analyst": "core",
+    "backend_dev": "supporting",
+    "ml_engineer": "supporting",
+    "frontend_fullstack": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [
+     "communication.stakeholder"
+    ],
+    "task_ids": [
+     "t3_explain"
+    ]
+   },
+   "sub_competencies": [
+    {
+     "id": "communication.stakeholder",
+     "label": "Explaining results to stakeholders",
+     "share": 1
+    }
+   ],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "problem_solving",
+   "label": "Problem framing & analytical thinking",
+   "description": "Framing ambiguous problems, reasoning analytically and checking one's own conclusions.",
+   "domain": "professional",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "problem framing & analytical thinking",
+     "kind": "synonym"
+    },
+    {
+     "text": "problem solving",
+     "kind": "synonym"
+    },
+    {
+     "text": "problem-solving",
+     "kind": "synonym"
+    },
+    {
+     "text": "analytical skills",
+     "kind": "synonym"
+    },
+    {
+     "text": "analytical thinking",
+     "kind": "synonym"
+    },
+    {
+     "text": "critical thinking",
+     "kind": "synonym"
+    },
+    {
+     "text": "logical thinking",
+     "kind": "synonym"
+    },
+    {
+     "text": "attention to detail",
+     "kind": "synonym"
+    },
+    {
+     "text": "root cause analysis",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [],
+   "prerequisites": [],
+   "pathways": {
+    "data_analyst": "core",
+    "backend_dev": "core",
+    "ml_engineer": "core",
+    "frontend_fullstack": "core"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [
+     "problem_framing"
+    ],
+    "task_ids": [
+     "t3_explain"
+    ]
+   },
+   "sub_competencies": [
+    {
+     "id": "problem_framing",
+     "label": "Problem framing",
+     "share": 1
+    }
+   ],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Migrated unchanged; description, domain and pathways added."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "excel",
+   "label": "Excel / Spreadsheets",
+   "description": "Spreadsheet analysis: formulas, lookups, pivot tables.",
+   "domain": "data",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "excel / spreadsheets",
+     "kind": "synonym"
+    },
+    {
+     "text": "excel",
+     "kind": "synonym",
+     "ambiguous": true,
+     "context": {
+      "require_any": [],
+      "reject": [
+       "\\bexcel(?:s|led|ling)? (?:in|at|as|within)\\b",
+       "\\bto excel\\b",
+       "\\bexcellen"
+      ]
+     }
+    },
+    {
+     "text": "ms excel",
+     "kind": "synonym"
+    },
+    {
+     "text": "microsoft excel",
+     "kind": "technology"
+    },
+    {
+     "text": "advanced excel",
+     "kind": "synonym"
+    },
+    {
+     "text": "spreadsheets",
+     "kind": "synonym"
+    },
+    {
+     "text": "google sheets",
+     "kind": "technology"
+    },
+    {
+     "text": "vlookup",
+     "kind": "synonym"
+    },
+    {
+     "text": "xlookup",
+     "kind": "synonym"
+    },
+    {
+     "text": "pivot tables",
+     "kind": "synonym"
+    },
+    {
+     "text": "pivot table",
+     "kind": "synonym"
+    },
+    {
+     "text": "excel formulas",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [
+    "Microsoft Excel",
+    "Google Sheets"
+   ],
+   "prerequisites": [],
+   "pathways": {
+    "data_analyst": "core"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "power_bi",
+   "label": "Power BI",
+   "description": "Building Power BI reports and models, including DAX and Power Query.",
+   "domain": "data",
+   "parent": "data_visualization",
+   "aliases": [
+    {
+     "text": "power bi",
+     "kind": "technology"
+    },
+    {
+     "text": "powerbi",
+     "kind": "synonym"
+    },
+    {
+     "text": "dax",
+     "kind": "technology"
+    },
+    {
+     "text": "power query",
+     "kind": "technology"
+    },
+    {
+     "text": "power-bi",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [
+    "Power BI",
+    "DAX",
+    "Power Query"
+   ],
+   "prerequisites": [
+    "excel"
+   ],
+   "pathways": {
+    "data_analyst": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Migrated unchanged; description, domain and pathways added."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "tableau",
+   "label": "Tableau",
+   "description": "Building Tableau dashboards.",
+   "domain": "data",
+   "parent": "data_visualization",
+   "aliases": [
+    {
+     "text": "tableau",
+     "kind": "technology"
+    },
+    {
+     "text": "tableau desktop",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [
+    "Tableau"
+   ],
+   "prerequisites": [
+    "excel"
+   ],
+   "pathways": {
+    "data_analyst": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Migrated unchanged; description, domain and pathways added."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "data_visualization",
+   "label": "Dashboards & visualisation",
+   "description": "Choosing and building charts and dashboards that answer the question asked.",
+   "domain": "data",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "dashboards & visualisation",
+     "kind": "spelling"
+    },
+    {
+     "text": "data visualization",
+     "kind": "spelling"
+    },
+    {
+     "text": "data visualisation",
+     "kind": "spelling"
+    },
+    {
+     "text": "dashboards",
+     "kind": "synonym"
+    },
+    {
+     "text": "dashboard",
+     "kind": "synonym"
+    },
+    {
+     "text": "dashboarding",
+     "kind": "synonym"
+    },
+    {
+     "text": "reporting",
+     "kind": "synonym",
+     "ambiguous": true,
+     "context": {
+      "require_any": [],
+      "reject": [
+       "\\breporting (?:to|manager|managers|line|lines|structures?|into|hierarchy)\\b",
+       "\\breports? to\\b",
+       "\\bfinancial reporting\\b",
+       "\\bregulatory reporting\\b",
+       "\\bincident reporting\\b",
+       "\\bbug reporting\\b"
+      ]
+     }
+    },
+    {
+     "text": "bi tools",
+     "kind": "synonym"
+    },
+    {
+     "text": "business intelligence",
+     "kind": "synonym"
+    },
+    {
+     "text": "looker",
+     "kind": "technology"
+    },
+    {
+     "text": "looker studio",
+     "kind": "technology"
+    },
+    {
+     "text": "data studio",
+     "kind": "synonym"
+    },
+    {
+     "text": "visualization tools",
+     "kind": "spelling"
+    },
+    {
+     "text": "qlik",
+     "kind": "technology"
+    },
+    {
+     "text": "metabase",
+     "kind": "technology"
+    }
+   ],
+   "related_technologies": [
+    "Looker",
+    "Looker Studio",
+    "Qlik",
+    "Metabase"
+   ],
+   "prerequisites": [],
+   "pathways": {
+    "data_analyst": "core",
+    "ml_engineer": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "python",
+   "label": "Python",
+   "description": "Writing Python programs: data types, control flow, functions, modules.",
+   "domain": "software",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "python",
+     "kind": "synonym"
+    },
+    {
+     "text": "python programming",
+     "kind": "synonym"
+    },
+    {
+     "text": "python3",
+     "kind": "synonym"
+    },
+    {
+     "text": "core python",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [
+    "Python 3"
+   ],
+   "prerequisites": [],
+   "pathways": {
+    "data_analyst": "supporting",
+    "backend_dev": "supporting",
+    "ml_engineer": "core"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": [
+     "be.order_api",
+     "ml.fraud_imbalanced"
+    ]
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Migrated unchanged; description, domain and pathways added."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "pandas",
+   "label": "Pandas / NumPy",
+   "description": "Analysing tabular data in Python with pandas and NumPy, and plotting it.",
+   "domain": "data",
+   "parent": "python",
+   "aliases": [
+    {
+     "text": "pandas / numpy",
+     "kind": "synonym"
+    },
+    {
+     "text": "pandas",
+     "kind": "technology"
+    },
+    {
+     "text": "numpy",
+     "kind": "technology"
+    },
+    {
+     "text": "python libraries",
+     "kind": "synonym"
+    },
+    {
+     "text": "data analysis libraries",
+     "kind": "synonym"
+    },
+    {
+     "text": "matplotlib",
+     "kind": "technology"
+    },
+    {
+     "text": "seaborn",
+     "kind": "technology"
+    },
+    {
+     "text": "jupyter",
+     "kind": "technology"
+    }
+   ],
+   "related_technologies": [
+    "pandas",
+    "NumPy",
+    "Matplotlib",
+    "seaborn",
+    "Jupyter"
+   ],
+   "prerequisites": [
+    "python"
+   ],
+   "pathways": {
+    "data_analyst": "supporting",
+    "ml_engineer": "core"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Migrated unchanged; description, domain and pathways added."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "statistics",
+   "label": "Statistics",
+   "description": "Descriptive and inferential statistics: distributions, hypothesis tests, regression, A/B tests.",
+   "domain": "data",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "statistics",
+     "kind": "synonym"
+    },
+    {
+     "text": "statistical analysis",
+     "kind": "synonym"
+    },
+    {
+     "text": "probability",
+     "kind": "synonym"
+    },
+    {
+     "text": "hypothesis testing",
+     "kind": "synonym"
+    },
+    {
+     "text": "a/b testing",
+     "kind": "synonym"
+    },
+    {
+     "text": "ab testing",
+     "kind": "synonym"
+    },
+    {
+     "text": "regression",
+     "kind": "synonym",
+     "ambiguous": true,
+     "context": {
+      "require_any": [
+       "statistic",
+       "linear",
+       "logistic",
+       "model",
+       "modeling",
+       "modelling",
+       "analysis",
+       "machine learning",
+       "ml",
+       "forecast",
+       "hypothesis"
+      ],
+      "reject": [
+       "\\bregression test",
+       "\\bnon-regression\\b",
+       "\\bregression suite"
+      ]
+     }
+    },
+    {
+     "text": "descriptive statistics",
+     "kind": "synonym"
+    },
+    {
+     "text": "inferential statistics",
+     "kind": "synonym"
+    },
+    {
+     "text": "statistical methods",
+     "kind": "synonym"
+    },
+    {
+     "text": "statistical",
+     "kind": "synonym"
+    },
+    {
+     "text": "statistical concepts",
+     "kind": "synonym"
+    },
+    {
+     "text": "statistical knowledge",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [],
+   "prerequisites": [
+    "math"
+   ],
+   "pathways": {
+    "data_analyst": "core",
+    "ml_engineer": "core"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "math",
+   "label": "Mathematics",
+   "description": "Mathematics used in analysis and ML: linear algebra, calculus, probability.",
+   "domain": "foundations",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "mathematics",
+     "kind": "synonym"
+    },
+    {
+     "text": "maths",
+     "kind": "synonym"
+    },
+    {
+     "text": "math",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "linear algebra",
+     "kind": "synonym"
+    },
+    {
+     "text": "calculus",
+     "kind": "synonym"
+    },
+    {
+     "text": "quantitative skills",
+     "kind": "synonym"
+    },
+    {
+     "text": "numerical skills",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [],
+   "prerequisites": [],
+   "pathways": {
+    "data_analyst": "supporting",
+    "ml_engineer": "core"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "etl",
+   "label": "ETL & data pipelines",
+   "description": "Building and operating data pipelines and warehouses (extract, transform, load).",
+   "domain": "data",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "etl & data pipelines",
+     "kind": "synonym"
+    },
+    {
+     "text": "etl",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "elt",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "data pipelines",
+     "kind": "synonym"
+    },
+    {
+     "text": "data pipeline",
+     "kind": "synonym"
+    },
+    {
+     "text": "airflow",
+     "kind": "technology"
+    },
+    {
+     "text": "dbt",
+     "kind": "technology"
+    },
+    {
+     "text": "data warehousing",
+     "kind": "synonym"
+    },
+    {
+     "text": "data warehouse",
+     "kind": "synonym"
+    },
+    {
+     "text": "ssis",
+     "kind": "technology"
+    }
+   ],
+   "related_technologies": [
+    "Airflow",
+    "dbt",
+    "SSIS"
+   ],
+   "prerequisites": [
+    "sql"
+   ],
+   "pathways": {
+    "data_analyst": "supporting",
+    "backend_dev": "supporting",
+    "ml_engineer": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "big_data",
+   "label": "Big data (Spark/Hadoop)",
+   "description": "Processing data at scale with distributed engines and streams.",
+   "domain": "data",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "big data (spark/hadoop)",
+     "kind": "synonym"
+    },
+    {
+     "text": "spark",
+     "kind": "technology"
+    },
+    {
+     "text": "pyspark",
+     "kind": "synonym"
+    },
+    {
+     "text": "hadoop",
+     "kind": "technology"
+    },
+    {
+     "text": "big data",
+     "kind": "synonym"
+    },
+    {
+     "text": "databricks",
+     "kind": "technology"
+    },
+    {
+     "text": "hive",
+     "kind": "technology",
+     "ambiguous": true,
+     "context": {
+      "require_any": [
+       "hadoop",
+       "spark",
+       "sql",
+       "big data",
+       "hdfs",
+       "presto",
+       "impala",
+       "data"
+      ],
+      "reject": []
+     }
+    },
+    {
+     "text": "kafka",
+     "kind": "technology"
+    }
+   ],
+   "related_technologies": [
+    "Spark",
+    "Hadoop",
+    "Databricks",
+    "Hive",
+    "Kafka"
+   ],
+   "prerequisites": [
+    "sql",
+    "python"
+   ],
+   "pathways": {
+    "data_analyst": "supporting",
+    "backend_dev": "supporting",
+    "ml_engineer": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "r_lang",
+   "label": "R",
+   "description": "Statistical programming in R.",
+   "domain": "data",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "r",
+     "kind": "technology",
+     "ambiguous": true,
+     "context": {
+      "require_any": [
+       "python",
+       "sql",
+       "statistic",
+       "programming",
+       "language",
+       "sas",
+       "spss",
+       "matlab",
+       "stata",
+       "data analysis",
+       "analytics",
+       "tools"
+      ],
+      "reject": [
+       "\bRs?&s?D\b",
+       "\bRs?ands?D\b"
+      ]
+     }
+    },
+    {
+     "text": "r programming",
+     "kind": "synonym"
+    },
+    {
+     "text": "rstudio",
+     "kind": "technology"
+    }
+   ],
+   "related_technologies": [
+    "R",
+    "RStudio"
+   ],
+   "prerequisites": [
+    "statistics"
+   ],
+   "pathways": {
+    "data_analyst": "supporting",
+    "ml_engineer": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "javascript",
+   "label": "JavaScript",
+   "description": "Writing JavaScript.",
+   "domain": "software",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "javascript",
+     "kind": "synonym"
+    },
+    {
+     "text": "js",
+     "kind": "abbreviation",
+     "ambiguous": true,
+     "context": {
+      "require_any": [
+       "html",
+       "css",
+       "react",
+       "node",
+       "typescript",
+       "frontend",
+       "front-end",
+       "web",
+       "angular",
+       "vue",
+       "sql",
+       "python",
+       "java",
+       "javascript",
+       "api",
+       "apis",
+       "programming",
+       "language",
+       "languages",
+       "developer",
+       "development",
+       "code",
+       "coding",
+       "backend",
+       "software",
+       "framework",
+       "stack",
+       "tools"
+      ],
+      "reject": []
+     }
+    },
+    {
+     "text": "es6",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "ecmascript",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [],
+   "prerequisites": [
+    "html_css"
+   ],
+   "pathways": {
+    "backend_dev": "supporting",
+    "frontend_fullstack": "core"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "typescript",
+   "label": "TypeScript",
+   "description": "Writing typed JavaScript with TypeScript.",
+   "domain": "software",
+   "parent": "javascript",
+   "aliases": [
+    {
+     "text": "typescript",
+     "kind": "synonym"
+    },
+    {
+     "text": "ts",
+     "kind": "abbreviation",
+     "ambiguous": true,
+     "context": {
+      "require_any": [
+       "javascript",
+       "js",
+       "react",
+       "node",
+       "angular",
+       "frontend",
+       "front-end",
+       "typescript"
+      ],
+      "reject": []
+     }
+    }
+   ],
+   "related_technologies": [],
+   "prerequisites": [
+    "javascript"
+   ],
+   "pathways": {
+    "backend_dev": "supporting",
+    "frontend_fullstack": "core"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "html_css",
+   "label": "HTML & CSS",
+   "description": "Semantic HTML and CSS layout, including responsive design.",
+   "domain": "software",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "html & css",
+     "kind": "synonym"
+    },
+    {
+     "text": "html",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "css",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "html5",
+     "kind": "synonym"
+    },
+    {
+     "text": "css3",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "html/css",
+     "kind": "synonym"
+    },
+    {
+     "text": "responsive design",
+     "kind": "synonym"
+    },
+    {
+     "text": "tailwind",
+     "kind": "synonym"
+    },
+    {
+     "text": "tailwind css",
+     "kind": "technology"
+    },
+    {
+     "text": "bootstrap",
+     "kind": "technology"
+    },
+    {
+     "text": "sass",
+     "kind": "technology"
+    },
+    {
+     "text": "scss",
+     "kind": "abbreviation"
+    }
+   ],
+   "related_technologies": [
+    "Tailwind CSS",
+    "Bootstrap",
+    "Sass"
+   ],
+   "prerequisites": [],
+   "pathways": {
+    "frontend_fullstack": "core"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Migrated unchanged; description, domain and pathways added."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "react",
+   "label": "React",
+   "description": "Building user interfaces with React and its ecosystem.",
+   "domain": "software",
+   "parent": "javascript",
+   "aliases": [
+    {
+     "text": "react",
+     "kind": "synonym"
+    },
+    {
+     "text": "reactjs",
+     "kind": "synonym"
+    },
+    {
+     "text": "react.js",
+     "kind": "synonym"
+    },
+    {
+     "text": "react js",
+     "kind": "synonym"
+    },
+    {
+     "text": "redux",
+     "kind": "technology"
+    },
+    {
+     "text": "next.js",
+     "kind": "technology"
+    },
+    {
+     "text": "nextjs",
+     "kind": "synonym"
+    },
+    {
+     "text": "react hooks",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [
+    "Redux",
+    "Next.js"
+   ],
+   "prerequisites": [
+    "javascript"
+   ],
+   "pathways": {
+    "frontend_fullstack": "core"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Migrated unchanged; description, domain and pathways added."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "frontend_frameworks",
+   "label": "Other frontend frameworks",
+   "description": "Building interfaces with frontend frameworks other than React.",
+   "domain": "software",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "other frontend frameworks",
+     "kind": "synonym"
+    },
+    {
+     "text": "angular",
+     "kind": "technology"
+    },
+    {
+     "text": "angularjs",
+     "kind": "synonym"
+    },
+    {
+     "text": "vue",
+     "kind": "technology"
+    },
+    {
+     "text": "vue.js",
+     "kind": "synonym"
+    },
+    {
+     "text": "vuejs",
+     "kind": "synonym"
+    },
+    {
+     "text": "svelte",
+     "kind": "technology"
+    }
+   ],
+   "related_technologies": [
+    "Angular",
+    "Vue",
+    "Svelte"
+   ],
+   "prerequisites": [
+    "javascript"
+   ],
+   "pathways": {
+    "frontend_fullstack": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Migrated unchanged; description, domain and pathways added."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "nodejs",
+   "label": "Node.js",
+   "description": "Server-side JavaScript with Node.js and its frameworks.",
+   "domain": "software",
+   "parent": "javascript",
+   "aliases": [
+    {
+     "text": "node.js",
+     "kind": "synonym"
+    },
+    {
+     "text": "node",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "nodejs",
+     "kind": "synonym"
+    },
+    {
+     "text": "express",
+     "kind": "technology"
+    },
+    {
+     "text": "express.js",
+     "kind": "synonym"
+    },
+    {
+     "text": "expressjs",
+     "kind": "synonym"
+    },
+    {
+     "text": "nestjs",
+     "kind": "technology"
+    }
+   ],
+   "related_technologies": [
+    "Express",
+    "NestJS"
+   ],
+   "prerequisites": [
+    "javascript"
+   ],
+   "pathways": {
+    "backend_dev": "core",
+    "frontend_fullstack": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Migrated unchanged; description, domain and pathways added."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "java",
+   "label": "Java",
+   "description": "Writing Java applications.",
+   "domain": "software",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "java",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "core java",
+     "kind": "synonym"
+    },
+    {
+     "text": "java 8",
+     "kind": "synonym"
+    },
+    {
+     "text": "java 11",
+     "kind": "synonym"
+    },
+    {
+     "text": "j2ee",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "jdbc",
+     "kind": "technology"
+    }
+   ],
+   "related_technologies": [
+    "Java 8+",
+    "JDBC"
+   ],
+   "prerequisites": [
+    "oop"
+   ],
+   "pathways": {
+    "backend_dev": "core"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Migrated unchanged; description, domain and pathways added."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "spring",
+   "label": "Spring Boot",
+   "description": "Building Java services with Spring and JPA/Hibernate.",
+   "domain": "software",
+   "parent": "java",
+   "aliases": [
+    {
+     "text": "spring boot",
+     "kind": "technology"
+    },
+    {
+     "text": "spring",
+     "kind": "synonym"
+    },
+    {
+     "text": "springboot",
+     "kind": "synonym"
+    },
+    {
+     "text": "spring framework",
+     "kind": "synonym"
+    },
+    {
+     "text": "hibernate",
+     "kind": "technology"
+    },
+    {
+     "text": "jpa",
+     "kind": "technology"
+    },
+    {
+     "text": "spring mvc",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [
+    "Spring Boot",
+    "Hibernate",
+    "JPA"
+   ],
+   "prerequisites": [
+    "java"
+   ],
+   "pathways": {
+    "backend_dev": "core"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Migrated unchanged; description, domain and pathways added."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "backend_languages",
+   "label": "Other backend languages",
+   "description": "Backend development in languages other than Java and JavaScript.",
+   "domain": "software",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "other backend languages",
+     "kind": "synonym"
+    },
+    {
+     "text": "golang",
+     "kind": "synonym"
+    },
+    {
+     "text": "go",
+     "kind": "technology",
+     "ambiguous": true,
+     "context": {
+      "require_any": [
+       "golang",
+       "sql",
+       "python",
+       "java",
+       "javascript",
+       "api",
+       "apis",
+       "programming",
+       "language",
+       "languages",
+       "developer",
+       "development",
+       "code",
+       "coding",
+       "backend",
+       "software",
+       "framework",
+       "stack",
+       "tools",
+       "java",
+       "rust",
+       "c++",
+       "c#",
+       "kotlin",
+       "node"
+      ],
+      "reject": [
+       "\\bgo[- ]to\\b",
+       "\\bgo[- ]live\\b",
+       "\\bon the go\\b",
+       "\\bgo beyond\\b",
+       "\\bgo[- ]getter\\b"
+      ]
+     }
+    },
+    {
+     "text": "c#",
+     "kind": "abbreviation"
+    },
+    {
+     "text": ".net",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "dotnet",
+     "kind": "synonym"
+    },
+    {
+     "text": "asp.net",
+     "kind": "synonym"
+    },
+    {
+     "text": "php",
+     "kind": "technology"
+    },
+    {
+     "text": "laravel",
+     "kind": "synonym"
+    },
+    {
+     "text": "ruby",
+     "kind": "technology"
+    },
+    {
+     "text": "rails",
+     "kind": "synonym"
+    },
+    {
+     "text": "django",
+     "kind": "technology"
+    },
+    {
+     "text": "flask",
+     "kind": "technology"
+    },
+    {
+     "text": "fastapi",
+     "kind": "technology"
+    },
+    {
+     "text": "c++",
+     "kind": "technology"
+    },
+    {
+     "text": "kotlin",
+     "kind": "technology"
+    }
+   ],
+   "related_technologies": [
+    "Go",
+    "C#/.NET",
+    "PHP",
+    "Ruby",
+    "Django",
+    "Flask",
+    "FastAPI",
+    "C++",
+    "Kotlin"
+   ],
+   "prerequisites": [
+    "oop"
+   ],
+   "pathways": {
+    "backend_dev": "core"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "rest_api",
+   "label": "REST APIs & HTTP",
+   "description": "Designing, building and consuming HTTP/REST APIs.",
+   "domain": "software",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "rest apis & http",
+     "kind": "synonym"
+    },
+    {
+     "text": "rest",
+     "kind": "technology",
+     "ambiguous": true,
+     "context": {
+      "require_any": [
+       "api",
+       "apis",
+       "http",
+       "service",
+       "services",
+       "json",
+       "endpoint",
+       "endpoints",
+       "soap",
+       "graphql",
+       "microservice"
+      ],
+      "reject": [
+       "\\bthe rest\\b",
+       "\\brest of\\b",
+       "\\brest assured\\b"
+      ]
+     }
+    },
+    {
+     "text": "rest api",
+     "kind": "synonym"
+    },
+    {
+     "text": "rest apis",
+     "kind": "synonym"
+    },
+    {
+     "text": "restful",
+     "kind": "synonym"
+    },
+    {
+     "text": "restful apis",
+     "kind": "synonym"
+    },
+    {
+     "text": "restful services",
+     "kind": "synonym"
+    },
+    {
+     "text": "api development",
+     "kind": "synonym"
+    },
+    {
+     "text": "apis",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "http",
+     "kind": "abbreviation",
+     "ambiguous": true,
+     "context": {
+      "require_any": [
+       "api",
+       "rest",
+       "protocol",
+       "web",
+       "request",
+       "server"
+      ],
+      "reject": [
+       "https?://"
+      ]
+     }
+    },
+    {
+     "text": "web services",
+     "kind": "synonym"
+    },
+    {
+     "text": "microservices",
+     "kind": "synonym"
+    },
+    {
+     "text": "graphql",
+     "kind": "technology"
+    },
+    {
+     "text": "json",
+     "kind": "abbreviation",
+     "ambiguous": true,
+     "context": {
+      "require_any": [
+       "api",
+       "rest",
+       "xml",
+       "data format",
+       "payload",
+       "parse",
+       "parsing"
+      ],
+      "reject": []
+     }
+    },
+    {
+     "text": "postman",
+     "kind": "technology"
+    }
+   ],
+   "related_technologies": [
+    "REST",
+    "GraphQL",
+    "Postman"
+   ],
+   "prerequisites": [],
+   "pathways": {
+    "backend_dev": "core",
+    "ml_engineer": "supporting",
+    "frontend_fullstack": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": [
+     "be.order_api"
+    ]
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "api_security",
+   "label": "API security: authentication & authorisation",
+   "description": "Rejecting unauthenticated requests and enforcing ownership so users cannot read or change other users' data.",
+   "domain": "software",
+   "parent": "rest_api",
+   "aliases": [
+    {
+     "text": "api security",
+     "kind": "synonym"
+    },
+    {
+     "text": "authentication",
+     "kind": "synonym"
+    },
+    {
+     "text": "authorization",
+     "kind": "spelling"
+    },
+    {
+     "text": "authorisation",
+     "kind": "spelling"
+    },
+    {
+     "text": "oauth2",
+     "kind": "technology"
+    },
+    {
+     "text": "jwt",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "access control",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [
+    "OAuth 2.0",
+    "JWT"
+   ],
+   "prerequisites": [
+    "rest_api"
+   ],
+   "pathways": {
+    "backend_dev": "core",
+    "frontend_fullstack": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": [
+     "be.order_api"
+    ]
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 1,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-30",
+    "change_note": "New: evidenced by be.order_api (auth and ownership cases); JWT and OAuth2 also appeared among unmapped market terms (docs/intel/DATA_QUALITY.md)."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "databases",
+   "label": "Database & schema design",
+   "description": "Designing database schemas and persistence layers for applications (tables, relations, indexes, ORMs).",
+   "domain": "software",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "database design",
+     "kind": "synonym"
+    },
+    {
+     "text": "databases",
+     "kind": "synonym"
+    },
+    {
+     "text": "database",
+     "kind": "synonym"
+    },
+    {
+     "text": "schema design",
+     "kind": "synonym"
+    },
+    {
+     "text": "orm",
+     "kind": "abbreviation"
+    }
+   ],
+   "related_technologies": [
+    "ORMs",
+    "migrations"
+   ],
+   "prerequisites": [
+    "sql"
+   ],
+   "pathways": {
+    "backend_dev": "core",
+    "frontend_fullstack": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "nosql",
+   "label": "NoSQL databases",
+   "description": "Working with non-relational stores (document, key-value, wide-column) and their trade-offs.",
+   "domain": "software",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "nosql",
+     "kind": "synonym"
+    },
+    {
+     "text": "no-sql",
+     "kind": "synonym"
+    },
+    {
+     "text": "mongodb",
+     "kind": "technology"
+    },
+    {
+     "text": "mongo db",
+     "kind": "synonym"
+    },
+    {
+     "text": "redis",
+     "kind": "technology"
+    },
+    {
+     "text": "dynamodb",
+     "kind": "technology"
+    },
+    {
+     "text": "cassandra",
+     "kind": "technology"
+    },
+    {
+     "text": "couchbase",
+     "kind": "synonym"
+    },
+    {
+     "text": "document databases",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [
+    "MongoDB",
+    "Redis",
+    "DynamoDB",
+    "Cassandra"
+   ],
+   "prerequisites": [
+    "databases"
+   ],
+   "pathways": {
+    "backend_dev": "supporting",
+    "ml_engineer": "supporting",
+    "frontend_fullstack": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 1,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-30",
+    "change_note": "New: split from an existing competency so distinct abilities are not merged."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "oop",
+   "label": "OOP & design",
+   "description": "Object-oriented design: classes, interfaces, design patterns, SOLID.",
+   "domain": "software",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "oop & design",
+     "kind": "synonym"
+    },
+    {
+     "text": "oop",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "oops",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "object oriented programming",
+     "kind": "synonym"
+    },
+    {
+     "text": "object-oriented programming",
+     "kind": "synonym"
+    },
+    {
+     "text": "design patterns",
+     "kind": "synonym"
+    },
+    {
+     "text": "solid principles",
+     "kind": "synonym"
+    },
+    {
+     "text": "low level design",
+     "kind": "synonym"
+    },
+    {
+     "text": "lld",
+     "kind": "abbreviation"
+    }
+   ],
+   "related_technologies": [],
+   "prerequisites": [],
+   "pathways": {
+    "backend_dev": "core",
+    "frontend_fullstack": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "system_design",
+   "label": "System design",
+   "description": "Designing systems for scale and reliability: components, data flow, trade-offs.",
+   "domain": "software",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "system design",
+     "kind": "synonym"
+    },
+    {
+     "text": "high level design",
+     "kind": "synonym"
+    },
+    {
+     "text": "hld",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "distributed systems",
+     "kind": "synonym"
+    },
+    {
+     "text": "scalable systems",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [],
+   "prerequisites": [
+    "oop",
+    "databases"
+   ],
+   "pathways": {
+    "backend_dev": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": [
+     "be.order_api"
+    ]
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 1,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-30",
+    "change_note": "New: split from an existing competency so distinct abilities are not merged."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "dsa",
+   "label": "Data structures & algorithms",
+   "description": "Data structures and algorithms, including complexity analysis.",
+   "domain": "foundations",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "data structures & algorithms",
+     "kind": "synonym"
+    },
+    {
+     "text": "data structures",
+     "kind": "synonym"
+    },
+    {
+     "text": "algorithms",
+     "kind": "synonym"
+    },
+    {
+     "text": "dsa",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "data structures and algorithms",
+     "kind": "synonym"
+    },
+    {
+     "text": "problem solving using dsa",
+     "kind": "synonym"
+    },
+    {
+     "text": "competitive programming",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [],
+   "prerequisites": [],
+   "pathways": {
+    "backend_dev": "core",
+    "ml_engineer": "supporting",
+    "frontend_fullstack": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Migrated unchanged; description, domain and pathways added."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "git",
+   "label": "Git & version control",
+   "description": "Version control with Git and collaborative workflows.",
+   "domain": "software",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "git & version control",
+     "kind": "synonym"
+    },
+    {
+     "text": "git",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "github",
+     "kind": "technology"
+    },
+    {
+     "text": "gitlab",
+     "kind": "technology"
+    },
+    {
+     "text": "version control",
+     "kind": "synonym"
+    },
+    {
+     "text": "bitbucket",
+     "kind": "technology"
+    }
+   ],
+   "related_technologies": [
+    "GitHub",
+    "GitLab",
+    "Bitbucket"
+   ],
+   "prerequisites": [],
+   "pathways": {
+    "data_analyst": "supporting",
+    "backend_dev": "core",
+    "ml_engineer": "supporting",
+    "frontend_fullstack": "core"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Migrated unchanged; description, domain and pathways added."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "testing",
+   "label": "Software testing",
+   "description": "Writing automated tests (unit, integration) and test-driven development.",
+   "domain": "software",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "software testing",
+     "kind": "synonym"
+    },
+    {
+     "text": "unit testing",
+     "kind": "synonym"
+    },
+    {
+     "text": "jest",
+     "kind": "technology"
+    },
+    {
+     "text": "junit",
+     "kind": "technology"
+    },
+    {
+     "text": "pytest",
+     "kind": "technology"
+    },
+    {
+     "text": "test driven development",
+     "kind": "synonym"
+    },
+    {
+     "text": "tdd",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "integration testing",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [
+    "JUnit",
+    "Jest",
+    "pytest"
+   ],
+   "prerequisites": [],
+   "pathways": {
+    "backend_dev": "core",
+    "frontend_fullstack": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "cloud",
+   "label": "Cloud (AWS/GCP/Azure)",
+   "description": "Using cloud platforms and their core services.",
+   "domain": "infrastructure",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "cloud (aws/gcp/azure)",
+     "kind": "synonym"
+    },
+    {
+     "text": "aws",
+     "kind": "technology"
+    },
+    {
+     "text": "azure",
+     "kind": "technology"
+    },
+    {
+     "text": "gcp",
+     "kind": "technology"
+    },
+    {
+     "text": "google cloud",
+     "kind": "synonym"
+    },
+    {
+     "text": "cloud",
+     "kind": "synonym",
+     "ambiguous": true,
+     "context": {
+      "require_any": [],
+      "reject": [
+       "\\bcloud kitchen",
+       "salesforce .{0,20}cloud",
+       "\\bpoint ?cloud",
+       "\\bspring cloud\\b",
+       "\\bword cloud",
+       "\\btag cloud"
+      ]
+     }
+    },
+    {
+     "text": "cloud computing",
+     "kind": "synonym"
+    },
+    {
+     "text": "ec2",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "s3",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "lambda",
+     "kind": "synonym",
+     "ambiguous": true,
+     "context": {
+      "require_any": [
+       "aws",
+       "serverless",
+       "cloud",
+       "s3",
+       "ec2",
+       "amazon"
+      ],
+      "reject": [
+       "lambda functions? in python",
+       "lambda expressions?"
+      ]
+     }
+    },
+    {
+     "text": "cloud platforms",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [
+    "AWS",
+    "Azure",
+    "GCP"
+   ],
+   "prerequisites": [],
+   "pathways": {
+    "backend_dev": "supporting",
+    "ml_engineer": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "devops",
+   "label": "Docker, CI/CD & Linux",
+   "description": "Containers, CI/CD and Linux operations.",
+   "domain": "infrastructure",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "docker, ci/cd & linux",
+     "kind": "synonym"
+    },
+    {
+     "text": "docker",
+     "kind": "technology"
+    },
+    {
+     "text": "kubernetes",
+     "kind": "technology"
+    },
+    {
+     "text": "k8s",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "ci/cd",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "cicd",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "jenkins",
+     "kind": "technology"
+    },
+    {
+     "text": "linux",
+     "kind": "technology"
+    },
+    {
+     "text": "unix",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "shell scripting",
+     "kind": "synonym"
+    },
+    {
+     "text": "bash",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "devops",
+     "kind": "synonym"
+    },
+    {
+     "text": "containers",
+     "kind": "synonym",
+     "ambiguous": true,
+     "context": {
+      "require_any": [
+       "docker",
+       "kubernetes",
+       "k8s",
+       "orchestration",
+       "deployment",
+       "devops"
+      ],
+      "reject": [
+       "shipping containers?"
+      ]
+     }
+    }
+   ],
+   "related_technologies": [
+    "Docker",
+    "Kubernetes",
+    "Jenkins",
+    "Linux"
+   ],
+   "prerequisites": [],
+   "pathways": {
+    "backend_dev": "supporting",
+    "ml_engineer": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "machine_learning",
+   "label": "Machine learning",
+   "description": "Applying supervised and unsupervised learning methods to real problems.",
+   "domain": "ml",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "machine learning",
+     "kind": "synonym"
+    },
+    {
+     "text": "ml",
+     "kind": "abbreviation",
+     "ambiguous": true,
+     "context": {
+      "require_any": [],
+      "reject": [
+       "\\bml\\b(?= of\\b)",
+       "\\b\\d+\\s?ml\\b"
+      ]
+     }
+    },
+    {
+     "text": "supervised learning",
+     "kind": "synonym"
+    },
+    {
+     "text": "unsupervised learning",
+     "kind": "synonym"
+    },
+    {
+     "text": "classification",
+     "kind": "synonym",
+     "ambiguous": true,
+     "context": {
+      "require_any": [
+       "model",
+       "models",
+       "machine learning",
+       "ml",
+       "algorithm",
+       "algorithms",
+       "regression",
+       "clustering",
+       "supervised",
+       "neural",
+       "image",
+       "text"
+      ],
+      "reject": [
+       "data classification",
+       "classification of (?:data|documents|records|expenses)",
+       "job classification",
+       "security classification"
+      ]
+     }
+    },
+    {
+     "text": "clustering",
+     "kind": "synonym",
+     "ambiguous": true,
+     "context": {
+      "require_any": [
+       "model",
+       "machine learning",
+       "ml",
+       "algorithm",
+       "algorithms",
+       "k-means",
+       "kmeans",
+       "unsupervised",
+       "segmentation",
+       "classification"
+      ],
+      "reject": [
+       "server clustering",
+       "database clustering",
+       "kubernetes"
+      ]
+     }
+    },
+    {
+     "text": "predictive modeling",
+     "kind": "spelling"
+    },
+    {
+     "text": "predictive modelling",
+     "kind": "spelling"
+    },
+    {
+     "text": "ml algorithms",
+     "kind": "synonym"
+    },
+    {
+     "text": "xgboost",
+     "kind": "technology"
+    }
+   ],
+   "related_technologies": [
+    "XGBoost"
+   ],
+   "prerequisites": [
+    "python",
+    "statistics"
+   ],
+   "pathways": {
+    "ml_engineer": "core"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": [
+     "ml.fraud_imbalanced"
+    ]
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "ml.feature_engineering",
+   "label": "Feature engineering",
+   "description": "Creating and selecting model inputs from raw data without leaking the target.",
+   "domain": "ml",
+   "parent": "machine_learning",
+   "aliases": [
+    {
+     "text": "feature engineering",
+     "kind": "synonym"
+    },
+    {
+     "text": "feature selection",
+     "kind": "synonym"
+    },
+    {
+     "text": "feature extraction",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [],
+   "prerequisites": [
+    "machine_learning",
+    "pandas"
+   ],
+   "pathways": {
+    "ml_engineer": "core"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": [
+     "ml.fraud_imbalanced"
+    ]
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 1,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-30",
+    "change_note": "New: split from an existing competency so distinct abilities are not merged."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "ml.model_evaluation",
+   "label": "Model evaluation & validation",
+   "description": "Choosing metrics and validation schemes and judging whether a model is good enough.",
+   "domain": "ml",
+   "parent": "machine_learning",
+   "aliases": [
+    {
+     "text": "model evaluation",
+     "kind": "synonym"
+    },
+    {
+     "text": "model validation",
+     "kind": "synonym"
+    },
+    {
+     "text": "cross-validation",
+     "kind": "synonym"
+    },
+    {
+     "text": "cross validation",
+     "kind": "synonym"
+    },
+    {
+     "text": "confusion matrix",
+     "kind": "synonym"
+    },
+    {
+     "text": "precision and recall",
+     "kind": "synonym"
+    },
+    {
+     "text": "roc auc",
+     "kind": "synonym"
+    },
+    {
+     "text": "roc-auc",
+     "kind": "synonym"
+    },
+    {
+     "text": "f1 score",
+     "kind": "synonym"
+    },
+    {
+     "text": "evaluation metrics",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [],
+   "prerequisites": [
+    "machine_learning",
+    "statistics"
+   ],
+   "pathways": {
+    "ml_engineer": "core"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": [
+     "ml.fraud_imbalanced"
+    ]
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 1,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-30",
+    "change_note": "New: split from an existing competency so distinct abilities are not merged."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "scikit_learn",
+   "label": "scikit-learn",
+   "description": "Building models with scikit-learn.",
+   "domain": "ml",
+   "parent": "machine_learning",
+   "aliases": [
+    {
+     "text": "scikit-learn",
+     "kind": "technology"
+    },
+    {
+     "text": "sklearn",
+     "kind": "synonym"
+    },
+    {
+     "text": "scikit learn",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [
+    "scikit-learn"
+   ],
+   "prerequisites": [
+    "machine_learning"
+   ],
+   "pathways": {
+    "ml_engineer": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Migrated unchanged; description, domain and pathways added."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "deep_learning",
+   "label": "Deep learning",
+   "description": "Neural network methods, including computer vision and sequence models.",
+   "domain": "ml",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "deep learning",
+     "kind": "synonym"
+    },
+    {
+     "text": "neural networks",
+     "kind": "synonym"
+    },
+    {
+     "text": "cnn",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "rnn",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "transformers",
+     "kind": "synonym",
+     "ambiguous": true,
+     "context": {
+      "require_any": [
+       "model",
+       "models",
+       "neural",
+       "deep learning",
+       "nlp",
+       "bert",
+       "gpt",
+       "llm",
+       "hugging",
+       "attention",
+       "pytorch",
+       "tensorflow"
+      ],
+      "reject": [
+       "electrical transformers?",
+       "power transformers?"
+      ]
+     }
+    },
+    {
+     "text": "computer vision",
+     "kind": "synonym"
+    },
+    {
+     "text": "opencv",
+     "kind": "technology"
+    }
+   ],
+   "related_technologies": [
+    "OpenCV"
+   ],
+   "prerequisites": [
+    "machine_learning"
+   ],
+   "pathways": {
+    "ml_engineer": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "dl_frameworks",
+   "label": "PyTorch / TensorFlow",
+   "description": "Training and running neural networks with deep-learning frameworks.",
+   "domain": "ml",
+   "parent": "deep_learning",
+   "aliases": [
+    {
+     "text": "pytorch / tensorflow",
+     "kind": "synonym"
+    },
+    {
+     "text": "pytorch",
+     "kind": "technology"
+    },
+    {
+     "text": "tensorflow",
+     "kind": "technology"
+    },
+    {
+     "text": "keras",
+     "kind": "technology"
+    },
+    {
+     "text": "jax",
+     "kind": "technology"
+    },
+    {
+     "text": "hugging face",
+     "kind": "technology"
+    },
+    {
+     "text": "huggingface",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [
+    "PyTorch",
+    "TensorFlow",
+    "Keras",
+    "JAX",
+    "Hugging Face"
+   ],
+   "prerequisites": [
+    "deep_learning"
+   ],
+   "pathways": {
+    "ml_engineer": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Migrated unchanged; description, domain and pathways added."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "nlp",
+   "label": "NLP",
+   "description": "Processing and modelling text.",
+   "domain": "ml",
+   "parent": "machine_learning",
+   "aliases": [
+    {
+     "text": "nlp",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "natural language processing",
+     "kind": "synonym"
+    },
+    {
+     "text": "text analytics",
+     "kind": "synonym"
+    },
+    {
+     "text": "spacy",
+     "kind": "technology"
+    },
+    {
+     "text": "nltk",
+     "kind": "technology"
+    }
+   ],
+   "related_technologies": [
+    "spaCy",
+    "NLTK"
+   ],
+   "prerequisites": [
+    "machine_learning"
+   ],
+   "pathways": {
+    "ml_engineer": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Migrated unchanged; description, domain and pathways added."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "genai",
+   "label": "LLM application development",
+   "description": "Building applications on large language models: prompting, RAG, fine-tuning, vector search.",
+   "domain": "ml",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "llms & genai",
+     "kind": "synonym"
+    },
+    {
+     "text": "llm",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "llms",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "large language models",
+     "kind": "synonym"
+    },
+    {
+     "text": "generative ai",
+     "kind": "synonym"
+    },
+    {
+     "text": "genai",
+     "kind": "synonym"
+    },
+    {
+     "text": "gen ai",
+     "kind": "synonym"
+    },
+    {
+     "text": "prompt engineering",
+     "kind": "synonym"
+    },
+    {
+     "text": "rag",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "retrieval augmented generation",
+     "kind": "synonym"
+    },
+    {
+     "text": "langchain",
+     "kind": "technology"
+    },
+    {
+     "text": "llamaindex",
+     "kind": "technology"
+    },
+    {
+     "text": "openai api",
+     "kind": "technology"
+    },
+    {
+     "text": "vector databases",
+     "kind": "technology"
+    },
+    {
+     "text": "fine-tuning",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [
+    "LangChain",
+    "LlamaIndex",
+    "OpenAI API",
+    "vector databases"
+   ],
+   "prerequisites": [
+    "python"
+   ],
+   "pathways": {
+    "backend_dev": "supporting",
+    "ml_engineer": "core"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "mlops",
+   "label": "MLOps & deployment",
+   "description": "Deploying, monitoring and maintaining models in production.",
+   "domain": "ml",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "mlops & deployment",
+     "kind": "synonym"
+    },
+    {
+     "text": "mlops",
+     "kind": "abbreviation"
+    },
+    {
+     "text": "model deployment",
+     "kind": "synonym"
+    },
+    {
+     "text": "mlflow",
+     "kind": "technology"
+    },
+    {
+     "text": "kubeflow",
+     "kind": "technology"
+    },
+    {
+     "text": "model monitoring",
+     "kind": "synonym"
+    },
+    {
+     "text": "sagemaker",
+     "kind": "technology"
+    },
+    {
+     "text": "vertex ai",
+     "kind": "technology"
+    }
+   ],
+   "related_technologies": [
+    "MLflow",
+    "Kubeflow",
+    "SageMaker",
+    "Vertex AI"
+   ],
+   "prerequisites": [
+    "machine_learning",
+    "devops"
+   ],
+   "pathways": {
+    "ml_engineer": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Migrated unchanged; description, domain and pathways added."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "ai_assisted_work",
+   "label": "Working with AI assistants",
+   "description": "Using AI assistants (chat assistants, code copilots) productively and checking their output.",
+   "domain": "professional",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "ai tools",
+     "kind": "synonym"
+    },
+    {
+     "text": "chatgpt",
+     "kind": "technology"
+    },
+    {
+     "text": "copilot",
+     "kind": "synonym"
+    },
+    {
+     "text": "github copilot",
+     "kind": "technology"
+    },
+    {
+     "text": "ai-assisted development",
+     "kind": "synonym"
+    },
+    {
+     "text": "ai assisted development",
+     "kind": "synonym"
+    },
+    {
+     "text": "ai-assisted coding",
+     "kind": "synonym"
+    }
+   ],
+   "related_technologies": [
+    "ChatGPT",
+    "GitHub Copilot"
+   ],
+   "prerequisites": [],
+   "pathways": {
+    "data_analyst": "supporting",
+    "backend_dev": "supporting",
+    "ml_engineer": "supporting",
+    "frontend_fullstack": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 1,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-30",
+    "change_note": "New: split from an existing competency so distinct abilities are not merged."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  },
+  {
+   "id": "agile",
+   "label": "Agile ways of working",
+   "description": "Working in agile teams (Scrum, Kanban) and the delivery lifecycle.",
+   "domain": "professional",
+   "parent": null,
+   "aliases": [
+    {
+     "text": "agile ways of working",
+     "kind": "synonym"
+    },
+    {
+     "text": "agile",
+     "kind": "synonym"
+    },
+    {
+     "text": "scrum",
+     "kind": "synonym"
+    },
+    {
+     "text": "jira",
+     "kind": "technology"
+    },
+    {
+     "text": "kanban",
+     "kind": "synonym"
+    },
+    {
+     "text": "sdlc",
+     "kind": "abbreviation"
+    }
+   ],
+   "related_technologies": [
+    "Jira"
+   ],
+   "prerequisites": [],
+   "pathways": {
+    "data_analyst": "supporting",
+    "backend_dev": "supporting",
+    "ml_engineer": "supporting",
+    "frontend_fullstack": "supporting"
+   },
+   "assessment": {
+    "assessable_sub_competencies": [],
+    "task_ids": []
+   },
+   "sub_competencies": [],
+   "status": "active",
+   "version": 2,
+   "provenance": {
+    "source": "meritly-curated",
+    "created": "2026-11-29",
+    "changed": "2026-11-30",
+    "change_note": "Aliases split out to distinct competencies or flagged ambiguous with context rules."
+   },
+   "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "last_verified": null
+  }
+ ]
+}

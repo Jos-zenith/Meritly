@@ -1,0 +1,196 @@
+{
+ "_fixture": "Recorded from the live ESCO API on 2026-11-30 (selectedVersion=v1.2.1); non-English labels removed to keep the file small.",
+ "url": "https://ec.europa.eu/esco/api/search?text=feature+selection&type=skill&limit=5&offset=0&language=en&selectedVersion=v1.2.1",
+ "body": {
+  "total": 433,
+  "offset": 0,
+  "limit": 5,
+  "text": "feature selection",
+  "language": "en",
+  "type": [
+   "skill"
+  ],
+  "isInScheme": null,
+  "facet": null,
+  "_links": {
+   "self": {
+    "href": "https://ec.europa.eu/esco/api/search?text=feature%20selection&type=skill&limit=5&offset=0&full=false&viewObsolete=false&language=en"
+   },
+   "next": {
+    "href": "https://ec.europa.eu/esco/api/search?text=feature%20selection&type=skill&limit=5&offset=1&full=false&viewObsolete=false&language=en"
+   }
+  },
+  "_embedded": {
+   "results": [
+    {
+     "className": "Skill",
+     "classId": "http://data.europa.eu/esco/model#Skill",
+     "uri": "http://data.europa.eu/esco/skill/3e2ab38a-4519-4bef-b762-a8bf4836a775",
+     "searchHit": "data feature selection",
+     "title": "perform dimensionality reduction",
+     "preferredLabel": {
+      "en": "perform dimensionality reduction"
+     },
+     "isTopConceptInScheme": [
+      "http://data.europa.eu/esco/concept-scheme/member-skills",
+      "http://data.europa.eu/esco/concept-scheme/6c930acd-c104-4ece-acf7-f44fd7333036"
+     ],
+     "isInScheme": [
+      "http://data.europa.eu/esco/concept-scheme/skills",
+      "http://data.europa.eu/esco/concept-scheme/member-skills",
+      "http://data.europa.eu/esco/concept-scheme/6c930acd-c104-4ece-acf7-f44fd7333036"
+     ],
+     "hasSkillType": [
+      "http://data.europa.eu/esco/skill-type/skill"
+     ],
+     "hasReuseLevel": [
+      "http://data.europa.eu/esco/skill-reuse-level/cross-sector"
+     ],
+     "broaderHierarchyConcept": [
+      "http://data.europa.eu/esco/skill/a8c3186b-c791-4d57-8f4f-4d12c7a5c6a7"
+     ],
+     "_links": {
+      "self": {
+       "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/3e2ab38a-4519-4bef-b762-a8bf4836a775&language=en",
+       "uri": "http://data.europa.eu/esco/skill/3e2ab38a-4519-4bef-b762-a8bf4836a775",
+       "title": "perform dimensionality reduction"
+      }
+     }
+    },
+    {
+     "className": "Skill",
+     "classId": "http://data.europa.eu/esco/model#Skill",
+     "uri": "http://data.europa.eu/esco/skill/f1d84ceb-f9bc-4b69-866d-426ee337f9af",
+     "searchHit": "The types of vehicles for the transportation of animals and their features, the selection of appropriate vehicles and their safe use, according to national and international regulations.",
+     "title": "animal transportation vehicles",
+     "preferredLabel": {
+      "en": "animal transportation vehicles"
+     },
+     "isInScheme": [
+      "http://data.europa.eu/esco/concept-scheme/skills",
+      "http://data.europa.eu/esco/concept-scheme/member-skills"
+     ],
+     "hasSkillType": [
+      "http://data.europa.eu/esco/skill-type/knowledge"
+     ],
+     "hasReuseLevel": [
+      "http://data.europa.eu/esco/skill-reuse-level/sector-specific"
+     ],
+     "broaderSkill": [
+      "http://data.europa.eu/esco/skill/4394a7e8-ffec-4062-b679-a2570260a84f"
+     ],
+     "broaderHierarchyConcept": [
+      "http://data.europa.eu/esco/isced-f/1041"
+     ],
+     "_links": {
+      "self": {
+       "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/f1d84ceb-f9bc-4b69-866d-426ee337f9af&language=en",
+       "uri": "http://data.europa.eu/esco/skill/f1d84ceb-f9bc-4b69-866d-426ee337f9af",
+       "title": "animal transportation vehicles"
+      }
+     }
+    },
+    {
+     "className": "Skill",
+     "classId": "http://data.europa.eu/esco/model#Skill",
+     "uri": "http://data.europa.eu/esco/skill/e31ff919-3923-481d-82b5-2008a695710a",
+     "searchHit": "features of sporting equipment",
+     "title": "features of sporting equipment",
+     "preferredLabel": {
+      "en": "features of sporting equipment"
+     },
+     "isTopConceptInScheme": [
+      "http://data.europa.eu/esco/concept-scheme/member-skills"
+     ],
+     "isInScheme": [
+      "http://data.europa.eu/esco/concept-scheme/skills",
+      "http://data.europa.eu/esco/concept-scheme/member-skills"
+     ],
+     "hasSkillType": [
+      "http://data.europa.eu/esco/skill-type/knowledge"
+     ],
+     "hasReuseLevel": [
+      "http://data.europa.eu/esco/skill-reuse-level/sector-specific"
+     ],
+     "broaderHierarchyConcept": [
+      "http://data.europa.eu/esco/isced-f/1014"
+     ],
+     "_links": {
+      "self": {
+       "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/e31ff919-3923-481d-82b5-2008a695710a&language=en",
+       "uri": "http://data.europa.eu/esco/skill/e31ff919-3923-481d-82b5-2008a695710a",
+       "title": "features of sporting equipment"
+      }
+     }
+    },
+    {
+     "className": "Skill",
+     "classId": "http://data.europa.eu/esco/model#Skill",
+     "uri": "http://data.europa.eu/esco/skill/67e27398-fa6c-4aa1-8de8-b03792bcf1e3",
+     "searchHit": "genetic selection programme",
+     "title": "genetic selection programme",
+     "preferredLabel": {
+      "en": "genetic selection programme"
+     },
+     "isTopConceptInScheme": [
+      "http://data.europa.eu/esco/concept-scheme/member-skills"
+     ],
+     "isInScheme": [
+      "http://data.europa.eu/esco/concept-scheme/skills",
+      "http://data.europa.eu/esco/concept-scheme/member-skills"
+     ],
+     "hasSkillType": [
+      "http://data.europa.eu/esco/skill-type/knowledge"
+     ],
+     "hasReuseLevel": [
+      "http://data.europa.eu/esco/skill-reuse-level/sector-specific"
+     ],
+     "broaderHierarchyConcept": [
+      "http://data.europa.eu/esco/isced-f/0512"
+     ],
+     "_links": {
+      "self": {
+       "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/67e27398-fa6c-4aa1-8de8-b03792bcf1e3&language=en",
+       "uri": "http://data.europa.eu/esco/skill/67e27398-fa6c-4aa1-8de8-b03792bcf1e3",
+       "title": "genetic selection programme"
+      }
+     }
+    },
+    {
+     "className": "Skill",
+     "classId": "http://data.europa.eu/esco/model#Skill",
+     "uri": "http://data.europa.eu/esco/skill/d2de37c7-7233-481b-8b1a-f4dfde11ca91",
+     "searchHit": "advise on merchandise features",
+     "title": "advise on merchandise features",
+     "preferredLabel": {
+      "en": "advise on merchandise features"
+     },
+     "isInScheme": [
+      "http://data.europa.eu/esco/concept-scheme/skills",
+      "http://data.europa.eu/esco/concept-scheme/member-skills"
+     ],
+     "hasSkillType": [
+      "http://data.europa.eu/esco/skill-type/skill"
+     ],
+     "hasReuseLevel": [
+      "http://data.europa.eu/esco/skill-reuse-level/sector-specific"
+     ],
+     "broaderSkill": [
+      "http://data.europa.eu/esco/skill/045f71e6-0699-4169-8a54-9c6b96f3174d",
+      "http://data.europa.eu/esco/skill/de7b8c6c-9ed4-4776-924c-4265dd1d9cde"
+     ],
+     "broaderHierarchyConcept": [
+      "http://data.europa.eu/esco/skill/62afcfdd-a2a6-4143-bafb-59c77e15a01c"
+     ],
+     "_links": {
+      "self": {
+       "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/d2de37c7-7233-481b-8b1a-f4dfde11ca91&language=en",
+       "uri": "http://data.europa.eu/esco/skill/d2de37c7-7233-481b-8b1a-f4dfde11ca91",
+       "title": "advise on merchandise features"
+      }
+     }
+    }
+   ]
+  }
+ }
+}

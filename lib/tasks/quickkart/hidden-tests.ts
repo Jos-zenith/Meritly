@@ -1,3 +1,4 @@
+import "server-only";
 /**
  * Hidden tests for the QuickKart SQL tasks.
  *
@@ -124,5 +125,4 @@ export const T2_TESTS: HiddenTest[] = [
   },
 ];
 
-/** The visible seed's dataset: every trap EXCEPT multi-row refunds (sample data rarely shows every edge case). */
-export const VISIBLE_TRAPS: Traps = { ...ALL_TRAPS, refunds: "single" };
+export { VISIBLE_TRAPS } from "./generate";

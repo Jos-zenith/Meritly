@@ -1,0 +1,3900 @@
+{
+ "id": "ms2-data_analyst-entry_plausible-in-20261129-65aedca4ed",
+ "schema": "meritly.market_snapshot/2",
+ "as_of": "2026-11-29T23:59:59Z",
+ "scope": {
+  "family": "data_analyst",
+  "segment": "entry_plausible",
+  "segment_label": "no explicit requirement above 2 years (explicit entry level + unstated)",
+  "geography": "India"
+ },
+ "window": {
+  "from": "2026-11-02",
+  "to": "2026-11-28"
+ },
+ "inputs": {
+  "batches": [
+   "linkedin_legacy:linkedin-2026-11-29-r1",
+   "linkedin_legacy:linkedin-2026-11-29-r2"
+  ],
+  "sources": {
+   "linkedin_legacy": 51
+  },
+  "licences": {
+   "unlicensed_scrape_legacy": 51
+  },
+  "text_completeness": {
+   "full": 51
+  },
+  "digest": "bb1385a154b069c30f29359e54ca50cfb9a5facd337a6abe3ad3b57edeb71ca3",
+  "posting_ids": [
+   "li-4291066608",
+   "li-4463365435",
+   "li-4465031640",
+   "li-4471914668",
+   "li-4476839826",
+   "li-4480011463",
+   "li-4482510546",
+   "li-4483584534",
+   "li-4483717355",
+   "li-4484858630",
+   "li-4485459405",
+   "li-4485471460",
+   "li-4486362187",
+   "li-4486839039",
+   "li-4486884978",
+   "li-4487354877",
+   "li-4487453835",
+   "li-4487454587",
+   "li-4487742847",
+   "li-4488220936",
+   "li-4488234141",
+   "li-4488300991",
+   "li-4489154506",
+   "li-4489419709",
+   "li-4489722751",
+   "li-4489798816",
+   "li-4490233608",
+   "li-4490382211",
+   "li-4490884520",
+   "li-4491291515",
+   "li-4492173492",
+   "li-4492467092",
+   "li-4492536637",
+   "li-4492541445",
+   "li-4492564172",
+   "li-4492789728",
+   "li-4493440083",
+   "li-4493809395",
+   "li-4493877060",
+   "li-4494113207",
+   "li-4494187595",
+   "li-4494212372",
+   "li-4494326161",
+   "li-4494624020",
+   "li-4494785652",
+   "li-4494790529",
+   "li-4495019505",
+   "li-4495076945",
+   "li-4495282914",
+   "li-4495514812",
+   "li-4495836829"
+  ]
+ },
+ "versions": {
+  "pipeline": "intel-pipeline@1.0.0",
+  "validator": "validate@1.1.0",
+  "dedupe": "dedupe@1.0.0",
+  "classifier": "family-classifier@1.0.0",
+  "experience": "experience@1.0.0",
+  "extractor": "skill-rules@2.0.0",
+  "mapping": "alias-map@1.0.0",
+  "demand": "demand-model@1.0.0",
+  "nco_extractor": "nco2015-concordance@1.0.0",
+  "competency_model": "2026.11.30-1"
+ },
+ "thresholds": {
+  "MIN_N": 20,
+  "MIN_N_CITY": 20,
+  "MIN_SUPPORT_FOR_CONFIDENT": 10,
+  "N_LOW": 50,
+  "N_MEDIUM": 100,
+  "MIN_COOC_BASE": 10,
+  "MIN_COOC_PAIR": 5
+ },
+ "n": 51,
+ "employers": 47,
+ "displayable": true,
+ "excluded": {
+  "duplicate": 11
+ },
+ "experience_mix": {
+  "unknown": 16,
+  "0_2": 29,
+  "fresher": 6
+ },
+ "competencies": [
+  {
+   "id": "data_visualization",
+   "label": "Dashboards & visualisation",
+   "postings": 40,
+   "share": 0.784,
+   "ci95": [
+    0.654,
+    0.875
+   ],
+   "required": 25,
+   "preferred": 7,
+   "mentioned": 8,
+   "employers": 39,
+   "entry": null,
+   "lift": {
+    "value": 4,
+    "rest_share": 0.195,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 10.5
+   },
+   "extraction": {
+    "high": 31,
+    "medium": 9,
+    "context_validated": 19,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 51 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4291066608",
+     "class": "mentioned",
+     "excerpt": "…ection of organisational technology capabilities, including business intelligence, data management, and data assurance that help our clients drive innovation, growth, and change wi…"
+    },
+    {
+     "posting_id": "li-4463365435",
+     "class": "mentioned",
+     "excerpt": "Support process improvement initiatives by bringing strong understanding of database maintenance and reporting logic."
+    },
+    {
+     "posting_id": "li-4465031640",
+     "class": "required",
+     "excerpt": "1–3 years of experience in reporting, data analysis or a similar role. Strong recent graduates are welcome to apply."
+    },
+    {
+     "posting_id": "li-4480011463",
+     "class": "required",
+     "excerpt": "Ability to write complex queries on SQL to manipulate, consolidate multiple data sources for the purpose of dashboarding and analysis."
+    },
+    {
+     "posting_id": "li-4482510546",
+     "class": "required",
+     "excerpt": "Strong skills in SQL, Excel, and BI tools (Tableau, Looker, Power BI, etc.)."
+    }
+   ],
+   "posting_ids": [
+    "li-4291066608",
+    "li-4463365435",
+    "li-4465031640",
+    "li-4480011463",
+    "li-4482510546",
+    "li-4483584534",
+    "li-4483717355",
+    "li-4485459405",
+    "li-4485471460",
+    "li-4486362187",
+    "li-4486839039",
+    "li-4486884978",
+    "li-4487354877",
+    "li-4487453835",
+    "li-4487454587",
+    "li-4487742847",
+    "li-4488234141",
+    "li-4488300991",
+    "li-4489154506",
+    "li-4489722751",
+    "li-4490233608",
+    "li-4490382211",
+    "li-4491291515",
+    "li-4492536637",
+    "li-4492541445",
+    "li-4492564172",
+    "li-4492789728",
+    "li-4493440083",
+    "li-4493809395",
+    "li-4493877060",
+    "li-4494187595",
+    "li-4494212372",
+    "li-4494326161",
+    "li-4494624020",
+    "li-4494790529",
+    "li-4495019505",
+    "li-4495076945",
+    "li-4495282914",
+    "li-4495514812",
+    "li-4495836829"
+   ]
+  },
+  {
+   "id": "problem_solving",
+   "label": "Problem framing & analytical thinking",
+   "postings": 34,
+   "share": 0.667,
+   "ci95": [
+    0.53,
+    0.78
+   ],
+   "required": 26,
+   "preferred": 3,
+   "mentioned": 5,
+   "employers": 33,
+   "entry": null,
+   "lift": {
+    "value": 1.3,
+    "rest_share": 0.532,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 11
+   },
+   "extraction": {
+    "high": 31,
+    "medium": 3,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 51 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4465031640",
+     "class": "required",
+     "excerpt": "Very strong attention to detail and the discipline to follow a process every time."
+    },
+    {
+     "posting_id": "li-4471914668",
+     "class": "required",
+     "excerpt": "Diligent, systematic, and pays attention to detail to ensure work accuracy and quality"
+    },
+    {
+     "posting_id": "li-4476839826",
+     "class": "required",
+     "excerpt": "Experience with data analysis and problem solving with data"
+    },
+    {
+     "posting_id": "li-4480011463",
+     "class": "required",
+     "excerpt": "Strong problem solving & analytical skills."
+    },
+    {
+     "posting_id": "li-4482510546",
+     "class": "mentioned",
+     "excerpt": "Root Cause Analysis (RCA): Work with engineering, banking, and product teams to resolve payment failures at the root level."
+    }
+   ],
+   "posting_ids": [
+    "li-4465031640",
+    "li-4471914668",
+    "li-4476839826",
+    "li-4480011463",
+    "li-4482510546",
+    "li-4486839039",
+    "li-4486884978",
+    "li-4487354877",
+    "li-4487453835",
+    "li-4487454587",
+    "li-4487742847",
+    "li-4488220936",
+    "li-4488234141",
+    "li-4488300991",
+    "li-4489154506",
+    "li-4489722751",
+    "li-4490233608",
+    "li-4490382211",
+    "li-4492173492",
+    "li-4492467092",
+    "li-4492536637",
+    "li-4492541445",
+    "li-4492564172",
+    "li-4493440083",
+    "li-4493809395",
+    "li-4493877060",
+    "li-4494113207",
+    "li-4494187595",
+    "li-4494212372",
+    "li-4494326161",
+    "li-4495076945",
+    "li-4495282914",
+    "li-4495514812",
+    "li-4495836829"
+   ]
+  },
+  {
+   "id": "sql",
+   "label": "SQL querying",
+   "postings": 31,
+   "share": 0.608,
+   "ci95": [
+    0.471,
+    0.73
+   ],
+   "required": 23,
+   "preferred": 6,
+   "mentioned": 2,
+   "employers": 29,
+   "entry": null,
+   "lift": {
+    "value": 1.2,
+    "rest_share": 0.519,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 10
+   },
+   "extraction": {
+    "high": 31,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 51 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4480011463",
+     "class": "required",
+     "excerpt": "Ability to write complex queries on SQL to manipulate, consolidate multiple data sources for the purpose of dashboarding and analysis."
+    },
+    {
+     "posting_id": "li-4482510546",
+     "class": "required",
+     "excerpt": "Strong skills in SQL, Excel, and BI tools (Tableau, Looker, Power BI, etc.)."
+    },
+    {
+     "posting_id": "li-4483584534",
+     "class": "required",
+     "excerpt": "Proficiency in SQL and Data Visualization Tools (e.g., Looker, Tableau, Power BI)."
+    },
+    {
+     "posting_id": "li-4484858630",
+     "class": "required",
+     "excerpt": "Experience with tools and technologies like SQL, Python, Pyspark, JSON."
+    },
+    {
+     "posting_id": "li-4485471460",
+     "class": "required",
+     "excerpt": "Technical Skills: Expertise in data ETL, SQL/BigQuery query writing, and visualization best practices. Proficiency in Google Cloud Platform (GCP), Advanced Excel, Tableau, and SQL…"
+    }
+   ],
+   "posting_ids": [
+    "li-4480011463",
+    "li-4482510546",
+    "li-4483584534",
+    "li-4484858630",
+    "li-4485471460",
+    "li-4486362187",
+    "li-4486839039",
+    "li-4486884978",
+    "li-4487742847",
+    "li-4489154506",
+    "li-4489419709",
+    "li-4489722751",
+    "li-4490233608",
+    "li-4490382211",
+    "li-4490884520",
+    "li-4491291515",
+    "li-4492173492",
+    "li-4492536637",
+    "li-4492541445",
+    "li-4492564172",
+    "li-4492789728",
+    "li-4493440083",
+    "li-4493809395",
+    "li-4493877060",
+    "li-4494187595",
+    "li-4494326161",
+    "li-4494624020",
+    "li-4495076945",
+    "li-4495282914",
+    "li-4495514812",
+    "li-4495836829"
+   ]
+  },
+  {
+   "id": "communication",
+   "label": "Stakeholder communication",
+   "postings": 30,
+   "share": 0.588,
+   "ci95": [
+    0.452,
+    0.712
+   ],
+   "required": 21,
+   "preferred": 3,
+   "mentioned": 6,
+   "employers": 28,
+   "entry": null,
+   "lift": {
+    "value": 1.2,
+    "rest_share": 0.494,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 10
+   },
+   "extraction": {
+    "high": 28,
+    "medium": 2,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 51 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4476839826",
+     "class": "required",
+     "excerpt": "Effective communication skills, both written and verbal"
+    },
+    {
+     "posting_id": "li-4482510546",
+     "class": "required",
+     "excerpt": "Excellent communication and interpersonal skills, with the ability to engage effectively with stakeholders at all levels."
+    },
+    {
+     "posting_id": "li-4483584534",
+     "class": "mentioned",
+     "excerpt": "Translate insights into clear, actionable recommendations and present findings to both technical and non-technical stakeholders."
+    },
+    {
+     "posting_id": "li-4485471460",
+     "class": "required",
+     "excerpt": "Soft Skills: Demonstrates clear written and verbal communication skills, along with strong collaboration abilities and a positive, constructive attitude."
+    },
+    {
+     "posting_id": "li-4486884978",
+     "class": "mentioned",
+     "excerpt": "Present findings that challenge the client's internal hypothesis when the data calls for it - with clarity, confidence, and respect"
+    }
+   ],
+   "posting_ids": [
+    "li-4476839826",
+    "li-4482510546",
+    "li-4483584534",
+    "li-4485471460",
+    "li-4486884978",
+    "li-4487454587",
+    "li-4487742847",
+    "li-4488220936",
+    "li-4489419709",
+    "li-4489798816",
+    "li-4490382211",
+    "li-4490884520",
+    "li-4491291515",
+    "li-4492173492",
+    "li-4492467092",
+    "li-4492536637",
+    "li-4492541445",
+    "li-4492564172",
+    "li-4493440083",
+    "li-4493809395",
+    "li-4493877060",
+    "li-4494113207",
+    "li-4494187595",
+    "li-4494326161",
+    "li-4494624020",
+    "li-4495019505",
+    "li-4495076945",
+    "li-4495282914",
+    "li-4495514812",
+    "li-4495836829"
+   ]
+  },
+  {
+   "id": "excel",
+   "label": "Excel / Spreadsheets",
+   "postings": 29,
+   "share": 0.569,
+   "ci95": [
+    0.433,
+    0.695
+   ],
+   "required": 24,
+   "preferred": 2,
+   "mentioned": 3,
+   "employers": 28,
+   "entry": null,
+   "lift": {
+    "value": 43.8,
+    "rest_share": 0.013,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 12
+   },
+   "extraction": {
+    "high": 11,
+    "medium": 18,
+    "context_validated": 28,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 51 postings in scope",
+     "most mentions come from patterns or context-validated ambiguous aliases",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4465031640",
+     "class": "required",
+     "excerpt": "Strong Excel skills."
+    },
+    {
+     "posting_id": "li-4471914668",
+     "class": "required",
+     "excerpt": "Expert skills using Excel, Power BI and similar tools."
+    },
+    {
+     "posting_id": "li-4476839826",
+     "class": "required",
+     "excerpt": "Proficient in Power Point, Word, and Excel."
+    },
+    {
+     "posting_id": "li-4480011463",
+     "class": "required",
+     "excerpt": "Strong working knowledge in Excel and visualization tools like PowerBI, Tableau, QlikView."
+    },
+    {
+     "posting_id": "li-4482510546",
+     "class": "required",
+     "excerpt": "Strong skills in SQL, Excel, and BI tools (Tableau, Looker, Power BI, etc.)."
+    }
+   ],
+   "posting_ids": [
+    "li-4465031640",
+    "li-4471914668",
+    "li-4476839826",
+    "li-4480011463",
+    "li-4482510546",
+    "li-4485459405",
+    "li-4485471460",
+    "li-4486884978",
+    "li-4487454587",
+    "li-4487742847",
+    "li-4488220936",
+    "li-4488234141",
+    "li-4488300991",
+    "li-4489154506",
+    "li-4489798816",
+    "li-4490233608",
+    "li-4490884520",
+    "li-4491291515",
+    "li-4492536637",
+    "li-4492564172",
+    "li-4492789728",
+    "li-4493809395",
+    "li-4494113207",
+    "li-4494187595",
+    "li-4494326161",
+    "li-4494790529",
+    "li-4495019505",
+    "li-4495076945",
+    "li-4495514812"
+   ]
+  },
+  {
+   "id": "power_bi",
+   "label": "Power BI",
+   "postings": 27,
+   "share": 0.529,
+   "ci95": [
+    0.395,
+    0.659
+   ],
+   "required": 16,
+   "preferred": 9,
+   "mentioned": 2,
+   "employers": 26,
+   "entry": null,
+   "lift": {
+    "value": 8.2,
+    "rest_share": 0.065,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 12
+   },
+   "extraction": {
+    "high": 26,
+    "medium": 1,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 51 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4463365435",
+     "class": "mentioned",
+     "excerpt": "Power BI Dashboarding"
+    },
+    {
+     "posting_id": "li-4465031640",
+     "class": "required",
+     "excerpt": "Some experience with Tableau, Power BI or a similar tool."
+    },
+    {
+     "posting_id": "li-4471914668",
+     "class": "required",
+     "excerpt": "Expert skills using Excel, Power BI and similar tools."
+    },
+    {
+     "posting_id": "li-4480011463",
+     "class": "required",
+     "excerpt": "Strong working knowledge in Excel and visualization tools like PowerBI, Tableau, QlikView."
+    },
+    {
+     "posting_id": "li-4482510546",
+     "class": "required",
+     "excerpt": "Strong skills in SQL, Excel, and BI tools (Tableau, Looker, Power BI, etc.)."
+    }
+   ],
+   "posting_ids": [
+    "li-4463365435",
+    "li-4465031640",
+    "li-4471914668",
+    "li-4480011463",
+    "li-4482510546",
+    "li-4483584534",
+    "li-4486362187",
+    "li-4486839039",
+    "li-4486884978",
+    "li-4487454587",
+    "li-4487742847",
+    "li-4489154506",
+    "li-4490233608",
+    "li-4491291515",
+    "li-4492173492",
+    "li-4492536637",
+    "li-4492564172",
+    "li-4492789728",
+    "li-4493440083",
+    "li-4493809395",
+    "li-4494187595",
+    "li-4494212372",
+    "li-4495019505",
+    "li-4495076945",
+    "li-4495282914",
+    "li-4495514812",
+    "li-4495836829"
+   ]
+  },
+  {
+   "id": "python",
+   "label": "Python",
+   "postings": 26,
+   "share": 0.51,
+   "ci95": [
+    0.377,
+    0.641
+   ],
+   "required": 16,
+   "preferred": 8,
+   "mentioned": 2,
+   "employers": 26,
+   "entry": null,
+   "lift": {
+    "value": 0.9,
+    "rest_share": 0.571,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 10
+   },
+   "extraction": {
+    "high": 25,
+    "medium": 1,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 51 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4480011463",
+     "class": "required",
+     "excerpt": "Understanding of data-analysis languages such as R, Python and in core statistical concepts is expected; Experience in building ML models is good-to-have, but not mandatory."
+    },
+    {
+     "posting_id": "li-4484858630",
+     "class": "required",
+     "excerpt": "Experience with tools and technologies like SQL, Python, Pyspark, JSON."
+    },
+    {
+     "posting_id": "li-4486362187",
+     "class": "preferred",
+     "excerpt": "(Good to have) Prior data modeling experience in R/Python and some classification and/or regression techniques"
+    },
+    {
+     "posting_id": "li-4486884978",
+     "class": "required",
+     "excerpt": "Solid foundation in at least one analytical tool: SQL, Python, R, Excel, or Alteryx"
+    },
+    {
+     "posting_id": "li-4487742847",
+     "class": "preferred",
+     "excerpt": "Exposure to SQL, Power BI, Tableau, Python, R, or similar tools preferred but not required."
+    }
+   ],
+   "posting_ids": [
+    "li-4480011463",
+    "li-4484858630",
+    "li-4486362187",
+    "li-4486884978",
+    "li-4487742847",
+    "li-4489154506",
+    "li-4489419709",
+    "li-4489722751",
+    "li-4490233608",
+    "li-4490382211",
+    "li-4491291515",
+    "li-4492173492",
+    "li-4492536637",
+    "li-4492541445",
+    "li-4492564172",
+    "li-4492789728",
+    "li-4493440083",
+    "li-4493809395",
+    "li-4493877060",
+    "li-4494326161",
+    "li-4494624020",
+    "li-4495019505",
+    "li-4495076945",
+    "li-4495282914",
+    "li-4495514812",
+    "li-4495836829"
+   ]
+  },
+  {
+   "id": "data_cleaning",
+   "label": "Data cleaning & validation",
+   "postings": 21,
+   "share": 0.412,
+   "ci95": [
+    0.288,
+    0.548
+   ],
+   "required": 8,
+   "preferred": 2,
+   "mentioned": 11,
+   "employers": 21,
+   "entry": null,
+   "lift": {
+    "value": 2.1,
+    "rest_share": 0.195,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 11
+   },
+   "extraction": {
+    "high": 16,
+    "medium": 5,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 51 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4463365435",
+     "class": "mentioned",
+     "excerpt": "Data Accuracy & Validation"
+    },
+    {
+     "posting_id": "li-4476839826",
+     "class": "mentioned",
+     "excerpt": "Perform various other tasks like monitoring project status, evaluating data quality, verifying survey accuracy, and preparing process documentation."
+    },
+    {
+     "posting_id": "li-4483584534",
+     "class": "mentioned",
+     "excerpt": "Ensure data quality and consistency across platforms, managing large and complex datasets."
+    },
+    {
+     "posting_id": "li-4485459405",
+     "class": "mentioned",
+     "excerpt": "Identify data discrepancies and ensure data accuracy."
+    },
+    {
+     "posting_id": "li-4486884978",
+     "class": "preferred",
+     "excerpt": "Proactively flag data quality issues or unexpected findings rather than waiting to be asked"
+    }
+   ],
+   "posting_ids": [
+    "li-4463365435",
+    "li-4476839826",
+    "li-4483584534",
+    "li-4485459405",
+    "li-4486884978",
+    "li-4487454587",
+    "li-4487742847",
+    "li-4488234141",
+    "li-4489154506",
+    "li-4489419709",
+    "li-4489722751",
+    "li-4490382211",
+    "li-4492173492",
+    "li-4492536637",
+    "li-4493440083",
+    "li-4493809395",
+    "li-4494187595",
+    "li-4494212372",
+    "li-4495076945",
+    "li-4495514812",
+    "li-4495836829"
+   ]
+  },
+  {
+   "id": "tableau",
+   "label": "Tableau",
+   "postings": 21,
+   "share": 0.412,
+   "ci95": [
+    0.288,
+    0.548
+   ],
+   "required": 14,
+   "preferred": 7,
+   "mentioned": 0,
+   "employers": 19,
+   "entry": null,
+   "lift": {
+    "value": 10.6,
+    "rest_share": 0.039,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 11
+   },
+   "extraction": {
+    "high": 21,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 51 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4465031640",
+     "class": "required",
+     "excerpt": "Some experience with Tableau, Power BI or a similar tool."
+    },
+    {
+     "posting_id": "li-4480011463",
+     "class": "required",
+     "excerpt": "Strong working knowledge in Excel and visualization tools like PowerBI, Tableau, QlikView."
+    },
+    {
+     "posting_id": "li-4482510546",
+     "class": "required",
+     "excerpt": "Strong skills in SQL, Excel, and BI tools (Tableau, Looker, Power BI, etc.)."
+    },
+    {
+     "posting_id": "li-4483584534",
+     "class": "required",
+     "excerpt": "Proficiency in SQL and Data Visualization Tools (e.g., Looker, Tableau, Power BI)."
+    },
+    {
+     "posting_id": "li-4485471460",
+     "class": "required",
+     "excerpt": "…al Skills: Expertise in data ETL, SQL/BigQuery query writing, and visualization best practices. Proficiency in Google Cloud Platform (GCP), Advanced Excel, Tableau, and SQL Server."
+    }
+   ],
+   "posting_ids": [
+    "li-4465031640",
+    "li-4480011463",
+    "li-4482510546",
+    "li-4483584534",
+    "li-4485471460",
+    "li-4486362187",
+    "li-4486884978",
+    "li-4487742847",
+    "li-4489154506",
+    "li-4490233608",
+    "li-4491291515",
+    "li-4492173492",
+    "li-4492564172",
+    "li-4493440083",
+    "li-4493809395",
+    "li-4494187595",
+    "li-4494624020",
+    "li-4495019505",
+    "li-4495076945",
+    "li-4495282914",
+    "li-4495836829"
+   ]
+  },
+  {
+   "id": "statistics",
+   "label": "Statistics",
+   "postings": 19,
+   "share": 0.373,
+   "ci95": [
+    0.253,
+    0.51
+   ],
+   "required": 11,
+   "preferred": 4,
+   "mentioned": 4,
+   "employers": 19,
+   "entry": null,
+   "lift": {
+    "value": 2,
+    "rest_share": 0.182,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 14
+   },
+   "extraction": {
+    "high": 17,
+    "medium": 2,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 51 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4471914668",
+     "class": "required",
+     "excerpt": "…Knowledge of Power Plant/Natural Gas Economics, Power Systems, Gas supply chain, Operation research/Optimization techniques, statistics, and Energy (Power &/ Gas) Markets/Industry"
+    },
+    {
+     "posting_id": "li-4476839826",
+     "class": "preferred",
+     "excerpt": "Experience with statistical software, such as SPSS, preferred. Familiarity with Forsta Visualizations (Dapresy) an asset."
+    },
+    {
+     "posting_id": "li-4480011463",
+     "class": "required",
+     "excerpt": "Understanding of data-analysis languages such as R, Python and in core statistical concepts is expected; Experience in building ML models is good-to-have, but not mandatory."
+    },
+    {
+     "posting_id": "li-4486362187",
+     "class": "required",
+     "excerpt": "Conceptual understanding of basic statistical concepts (Sampling, Distributions, Central tendency, Hypothesis testing etc)"
+    },
+    {
+     "posting_id": "li-4486839039",
+     "class": "mentioned",
+     "excerpt": "Prepare Freshdesk analyses, dashboards, and statistics to support workload monitoring, trend identification, and process improvement."
+    }
+   ],
+   "posting_ids": [
+    "li-4471914668",
+    "li-4476839826",
+    "li-4480011463",
+    "li-4486362187",
+    "li-4486839039",
+    "li-4487354877",
+    "li-4487453835",
+    "li-4489154506",
+    "li-4490233608",
+    "li-4490382211",
+    "li-4490884520",
+    "li-4491291515",
+    "li-4492173492",
+    "li-4492541445",
+    "li-4493877060",
+    "li-4494187595",
+    "li-4494624020",
+    "li-4495514812",
+    "li-4495836829"
+   ]
+  },
+  {
+   "id": "business_understanding",
+   "label": "Business logic & domain understanding",
+   "postings": 17,
+   "share": 0.333,
+   "ci95": [
+    0.22,
+    0.47
+   ],
+   "required": 7,
+   "preferred": 2,
+   "mentioned": 8,
+   "employers": 16,
+   "entry": null,
+   "lift": {
+    "value": 1.6,
+    "rest_share": 0.208,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 6
+   },
+   "extraction": {
+    "high": 15,
+    "medium": 2,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 51 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4482510546",
+     "class": "mentioned",
+     "excerpt": "Monitor Key Metrics: Define and track success rate KPIs, benchmark against industry standards, and ensure continuous improvements."
+    },
+    {
+     "posting_id": "li-4483584534",
+     "class": "required",
+     "excerpt": "Support the stakeholder requirements gathering process by validating stakeholder requirement forms and ensuring data source access"
+    },
+    {
+     "posting_id": "li-4485459405",
+     "class": "mentioned",
+     "excerpt": "Monitor key performance indicators (KPIs) and prepare dashboards."
+    },
+    {
+     "posting_id": "li-4485471460",
+     "class": "required",
+     "excerpt": "Develop & demonstrate basic knowledge of supply chain principles, processes, and key performance indicators (KPIs) to drive better solutions and analysis."
+    },
+    {
+     "posting_id": "li-4488234141",
+     "class": "mentioned",
+     "excerpt": "Track Key Performance Indicators (KPIs), prepare performance reports and dashboards."
+    }
+   ],
+   "posting_ids": [
+    "li-4482510546",
+    "li-4483584534",
+    "li-4485459405",
+    "li-4485471460",
+    "li-4488234141",
+    "li-4489419709",
+    "li-4489722751",
+    "li-4491291515",
+    "li-4492173492",
+    "li-4492789728",
+    "li-4493440083",
+    "li-4493877060",
+    "li-4494187595",
+    "li-4494212372",
+    "li-4495076945",
+    "li-4495282914",
+    "li-4495514812"
+   ]
+  },
+  {
+   "id": "r_lang",
+   "label": "R",
+   "postings": 12,
+   "share": 0.235,
+   "ci95": [
+    0.14,
+    0.368
+   ],
+   "required": 6,
+   "preferred": 4,
+   "mentioned": 2,
+   "employers": 12,
+   "entry": null,
+   "lift": {
+    "value": 4.5,
+    "rest_share": 0.052,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 12.5
+   },
+   "extraction": {
+    "high": 0,
+    "medium": 12,
+    "context_validated": 15,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 51 postings in scope",
+     "most mentions come from patterns or context-validated ambiguous aliases",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4480011463",
+     "class": "required",
+     "excerpt": "Understanding of data-analysis languages such as R, Python and in core statistical concepts is expected; Experience in building ML models is good-to-have, but not mandatory."
+    },
+    {
+     "posting_id": "li-4486362187",
+     "class": "preferred",
+     "excerpt": "(Good to have) Prior data modeling experience in R/Python and some classification and/or regression techniques"
+    },
+    {
+     "posting_id": "li-4486884978",
+     "class": "required",
+     "excerpt": "Solid foundation in at least one analytical tool: SQL, Python, R, Excel, or Alteryx"
+    },
+    {
+     "posting_id": "li-4487742847",
+     "class": "preferred",
+     "excerpt": "Exposure to SQL, Power BI, Tableau, Python, R, or similar tools preferred but not required."
+    },
+    {
+     "posting_id": "li-4490233608",
+     "class": "required",
+     "excerpt": "Some Python (Pandas) or R for analysis"
+    }
+   ],
+   "posting_ids": [
+    "li-4480011463",
+    "li-4486362187",
+    "li-4486884978",
+    "li-4487742847",
+    "li-4490233608",
+    "li-4491291515",
+    "li-4492173492",
+    "li-4493809395",
+    "li-4493877060",
+    "li-4495019505",
+    "li-4495076945",
+    "li-4495514812"
+   ]
+  },
+  {
+   "id": "databases",
+   "label": "Database & schema design",
+   "postings": 11,
+   "share": 0.216,
+   "ci95": [
+    0.125,
+    0.346
+   ],
+   "required": 5,
+   "preferred": 0,
+   "mentioned": 6,
+   "employers": 11,
+   "entry": null,
+   "lift": {
+    "value": 0.6,
+    "rest_share": 0.364,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-28",
+    "median_age_days": 10
+   },
+   "extraction": {
+    "high": 9,
+    "medium": 2,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 51 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4463365435",
+     "class": "required",
+     "excerpt": "Support process improvement initiatives by bringing strong understanding of database maintenance and reporting logic."
+    },
+    {
+     "posting_id": "li-4471914668",
+     "class": "mentioned",
+     "excerpt": "Maintaining large databases of energy related data. Data sources include data-providers, industry publications, regulatory agencies and web research."
+    },
+    {
+     "posting_id": "li-4485459405",
+     "class": "mentioned",
+     "excerpt": "Maintain Excel spreadsheets, trackers, and databases."
+    },
+    {
+     "posting_id": "li-4485471460",
+     "class": "mentioned",
+     "excerpt": "Create database queries and scripts using SQL and BigQuery for data manipulation and analysis."
+    },
+    {
+     "posting_id": "li-4487454587",
+     "class": "required",
+     "excerpt": "Digital proficiency — use Excel, PowerPoint, Power BI and database applications effectively."
+    }
+   ],
+   "posting_ids": [
+    "li-4463365435",
+    "li-4471914668",
+    "li-4485459405",
+    "li-4485471460",
+    "li-4487454587",
+    "li-4488234141",
+    "li-4489798816",
+    "li-4492564172",
+    "li-4495019505",
+    "li-4495514812",
+    "li-4495836829"
+   ]
+  },
+  {
+   "id": "machine_learning",
+   "label": "Machine learning",
+   "postings": 10,
+   "share": 0.196,
+   "ci95": [
+    0.11,
+    0.325
+   ],
+   "required": 2,
+   "preferred": 7,
+   "mentioned": 1,
+   "employers": 10,
+   "entry": null,
+   "lift": {
+    "value": 0.5,
+    "rest_share": 0.403,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 8
+   },
+   "extraction": {
+    "high": 5,
+    "medium": 5,
+    "context_validated": 5,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "medium",
+    "reasons": [
+     "n = 51 postings in scope",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4480011463",
+     "class": "required",
+     "excerpt": "Understanding of data-analysis languages such as R, Python and in core statistical concepts is expected; Experience in building ML models is good-to-have, but not mandatory."
+    },
+    {
+     "posting_id": "li-4486362187",
+     "class": "preferred",
+     "excerpt": "(Good to have) Prior data modeling experience in R/Python and some classification and/or regression techniques"
+    },
+    {
+     "posting_id": "li-4486839039",
+     "class": "preferred",
+     "excerpt": "Knowledge of AI, Machine Learning, Large Language Models (LLMs), Process Automation, or Generative AI tools."
+    },
+    {
+     "posting_id": "li-4492173492",
+     "class": "preferred",
+     "excerpt": "Good to Have : Optimization (MILP,OR), ML, Power BI, Tableau, SQL"
+    },
+    {
+     "posting_id": "li-4492541445",
+     "class": "preferred",
+     "excerpt": "Nice-to-Haves: Exposure to classification models, lightweight internal dashboards (HTML/JS), or lending/insurance underwriting logic."
+    }
+   ],
+   "posting_ids": [
+    "li-4480011463",
+    "li-4486362187",
+    "li-4486839039",
+    "li-4492173492",
+    "li-4492541445",
+    "li-4493809395",
+    "li-4494187595",
+    "li-4494212372",
+    "li-4495514812",
+    "li-4495836829"
+   ]
+  },
+  {
+   "id": "ai_assisted_work",
+   "label": "Working with AI assistants",
+   "postings": 9,
+   "share": 0.176,
+   "ci95": [
+    0.096,
+    0.303
+   ],
+   "required": 5,
+   "preferred": 2,
+   "mentioned": 2,
+   "employers": 9,
+   "entry": null,
+   "lift": {
+    "value": 1.7,
+    "rest_share": 0.104,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 10
+   },
+   "extraction": {
+    "high": 9,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 9 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4465031640",
+     "class": "required",
+     "excerpt": "Comfort with AI tools for productivity."
+    },
+    {
+     "posting_id": "li-4484858630",
+     "class": "required",
+     "excerpt": "Ability to research new tools and methods to improve functionality and enhance productivity including AI tools."
+    },
+    {
+     "posting_id": "li-4486839039",
+     "class": "preferred",
+     "excerpt": "Knowledge of AI, Machine Learning, Large Language Models (LLMs), Process Automation, or Generative AI tools."
+    },
+    {
+     "posting_id": "li-4489154506",
+     "class": "mentioned",
+     "excerpt": "Research food and commodity markets. Use approved AI tools to find, extract and summarise"
+    },
+    {
+     "posting_id": "li-4489798816",
+     "class": "required",
+     "excerpt": "Basic understanding of AI concepts (Generative AI tools and Agentic AI systems etc) with curiosity and enthusiasm for learning how AI tools can be used to improve processes and dri…"
+    }
+   ],
+   "posting_ids": [
+    "li-4465031640",
+    "li-4484858630",
+    "li-4486839039",
+    "li-4489154506",
+    "li-4489798816",
+    "li-4492536637",
+    "li-4492789728",
+    "li-4494326161",
+    "li-4495836829"
+   ]
+  },
+  {
+   "id": "etl",
+   "label": "ETL & data pipelines",
+   "postings": 7,
+   "share": 0.137,
+   "ci95": [
+    0.068,
+    0.257
+   ],
+   "required": 5,
+   "preferred": 2,
+   "mentioned": 0,
+   "employers": 7,
+   "entry": null,
+   "lift": {
+    "value": 1,
+    "rest_share": 0.143,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 6
+   },
+   "extraction": {
+    "high": 7,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 7 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4485471460",
+     "class": "required",
+     "excerpt": "Technical Skills: Expertise in data ETL, SQL/BigQuery query writing, and visualization best practices. Proficiency in Google Cloud Platform (GCP), Advanced Excel, Tableau, and SQL…"
+    },
+    {
+     "posting_id": "li-4486362187",
+     "class": "required",
+     "excerpt": "Basic understanding of data platforms and ETL processes"
+    },
+    {
+     "posting_id": "li-4489419709",
+     "class": "required",
+     "excerpt": "Data Warehouse - Intermediate"
+    },
+    {
+     "posting_id": "li-4493440083",
+     "class": "preferred",
+     "excerpt": "Cloud data warehouse exposure (BigQuery, Redshift, Snowflake) — a plus, not required"
+    },
+    {
+     "posting_id": "li-4494187595",
+     "class": "required",
+     "excerpt": "Experience with SQL or ETL"
+    }
+   ],
+   "posting_ids": [
+    "li-4485471460",
+    "li-4486362187",
+    "li-4489419709",
+    "li-4493440083",
+    "li-4494187595",
+    "li-4495282914",
+    "li-4495836829"
+   ]
+  },
+  {
+   "id": "data_modeling",
+   "label": "Data modelling",
+   "postings": 6,
+   "share": 0.118,
+   "ci95": [
+    0.055,
+    0.234
+   ],
+   "required": 2,
+   "preferred": 3,
+   "mentioned": 1,
+   "employers": 6,
+   "entry": null,
+   "lift": {
+    "value": 3,
+    "rest_share": 0.039,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 5
+   },
+   "extraction": {
+    "high": 6,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 6 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4486362187",
+     "class": "preferred",
+     "excerpt": "(Good to have) Prior data modeling experience in R/Python and some classification and/or regression techniques"
+    },
+    {
+     "posting_id": "li-4486839039",
+     "class": "preferred",
+     "excerpt": "Familiarity with SQL, data modeling, reporting, or workflow automation tools."
+    },
+    {
+     "posting_id": "li-4493877060",
+     "class": "mentioned",
+     "excerpt": "5. Data Modeling & Deep Dives"
+    },
+    {
+     "posting_id": "li-4494187595",
+     "class": "preferred",
+     "excerpt": "Good proficiency in SQL, ETL management, data modelling, and working with Big Data"
+    },
+    {
+     "posting_id": "li-4494212372",
+     "class": "required",
+     "excerpt": "Working knowledge of DAX queries and calculations, and strong data-modeling instincts."
+    }
+   ],
+   "posting_ids": [
+    "li-4486362187",
+    "li-4486839039",
+    "li-4493877060",
+    "li-4494187595",
+    "li-4494212372",
+    "li-4495514812"
+   ]
+  },
+  {
+   "id": "big_data",
+   "label": "Big data (Spark/Hadoop)",
+   "postings": 5,
+   "share": 0.098,
+   "ci95": [
+    0.043,
+    0.21
+   ],
+   "required": 4,
+   "preferred": 1,
+   "mentioned": 0,
+   "employers": 5,
+   "entry": null,
+   "lift": {
+    "value": 0.5,
+    "rest_share": 0.195,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-26",
+    "median_age_days": 6
+   },
+   "extraction": {
+    "high": 5,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 5 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4480011463",
+     "class": "required",
+     "excerpt": "Intuition for data and ability to handle big data sources."
+    },
+    {
+     "posting_id": "li-4484858630",
+     "class": "required",
+     "excerpt": "Experience with tools and technologies like SQL, Python, Pyspark, JSON."
+    },
+    {
+     "posting_id": "li-4494187595",
+     "class": "preferred",
+     "excerpt": "Good proficiency in SQL, ETL management, data modelling, and working with Big Data"
+    },
+    {
+     "posting_id": "li-4495282914",
+     "class": "required",
+     "excerpt": "Experience with data visualization tools such as Power BI, Tableau, Looker, or similar platforms and data warehouse platforms like Snowflake and Databricks."
+    },
+    {
+     "posting_id": "li-4495514812",
+     "class": "required",
+     "excerpt": "Working knowledge of Python/R, SQL, Databricks, Dataiku, visualization tools and Excel"
+    }
+   ],
+   "posting_ids": [
+    "li-4480011463",
+    "li-4484858630",
+    "li-4494187595",
+    "li-4495282914",
+    "li-4495514812"
+   ]
+  },
+  {
+   "id": "cloud",
+   "label": "Cloud (AWS/GCP/Azure)",
+   "postings": 5,
+   "share": 0.098,
+   "ci95": [
+    0.043,
+    0.21
+   ],
+   "required": 2,
+   "preferred": 3,
+   "mentioned": 0,
+   "employers": 5,
+   "entry": null,
+   "lift": {
+    "value": 0.2,
+    "rest_share": 0.584,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 5
+   },
+   "extraction": {
+    "high": 3,
+    "medium": 2,
+    "context_validated": 2,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 5 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4485471460",
+     "class": "required",
+     "excerpt": "…al Skills: Expertise in data ETL, SQL/BigQuery query writing, and visualization best practices. Proficiency in Google Cloud Platform (GCP), Advanced Excel, Tableau, and SQL Server."
+    },
+    {
+     "posting_id": "li-4493440083",
+     "class": "preferred",
+     "excerpt": "Cloud data warehouse exposure (BigQuery, Redshift, Snowflake) — a plus, not required"
+    },
+    {
+     "posting_id": "li-4494624020",
+     "class": "required",
+     "excerpt": "1+ years of experience using AWS SageMaker"
+    },
+    {
+     "posting_id": "li-4495514812",
+     "class": "preferred",
+     "excerpt": "Familiarity with cloud-based analytical environments and scalable analytical workflows."
+    },
+    {
+     "posting_id": "li-4495836829",
+     "class": "preferred",
+     "excerpt": "Cloud & Data Engineering: Familiarity with data pipelines, data warehousing concepts, or cloud platforms (AWS, GCP, Azure)."
+    }
+   ],
+   "posting_ids": [
+    "li-4485471460",
+    "li-4493440083",
+    "li-4494624020",
+    "li-4495514812",
+    "li-4495836829"
+   ]
+  },
+  {
+   "id": "genai",
+   "label": "LLM application development",
+   "postings": 4,
+   "share": 0.078,
+   "ci95": [
+    0.031,
+    0.185
+   ],
+   "required": 2,
+   "preferred": 2,
+   "mentioned": 0,
+   "employers": 4,
+   "entry": null,
+   "lift": {
+    "value": 0.2,
+    "rest_share": 0.377,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 9
+   },
+   "extraction": {
+    "high": 4,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 4 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4486839039",
+     "class": "preferred",
+     "excerpt": "Knowledge of AI, Machine Learning, Large Language Models (LLMs), Process Automation, or Generative AI tools."
+    },
+    {
+     "posting_id": "li-4489798816",
+     "class": "required",
+     "excerpt": "Basic understanding of AI concepts (Generative AI tools and Agentic AI systems etc) with curiosity and enthusiasm for learning how AI tools can be used to improve processes and dri…"
+    },
+    {
+     "posting_id": "li-4495514812",
+     "class": "required",
+     "excerpt": "Experience in utilizing GenAI and prompt engineering to query datasets, synthesize multi-source information, and accelerate the generation of preliminary commercial insights."
+    },
+    {
+     "posting_id": "li-4495836829",
+     "class": "preferred",
+     "excerpt": "GenAI Tools: Exposure to Generative AI tools, prompt engineering, or utilizing Large Language Models (LLMs) to support code development or data-driven tasks."
+    }
+   ],
+   "posting_ids": [
+    "li-4486839039",
+    "li-4489798816",
+    "li-4495514812",
+    "li-4495836829"
+   ]
+  },
+  {
+   "id": "pandas",
+   "label": "Pandas / NumPy",
+   "postings": 4,
+   "share": 0.078,
+   "ci95": [
+    0.031,
+    0.185
+   ],
+   "required": 4,
+   "preferred": 0,
+   "mentioned": 0,
+   "employers": 4,
+   "entry": null,
+   "lift": {
+    "value": 0.9,
+    "rest_share": 0.091,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 12.5
+   },
+   "extraction": {
+    "high": 4,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 4 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4490233608",
+     "class": "required",
+     "excerpt": "Some Python (Pandas) or R for analysis"
+    },
+    {
+     "posting_id": "li-4490382211",
+     "class": "required",
+     "excerpt": "Working knowledge of Python and data analysis libraries such as Pandas and NumPy to process, analyze, and interpret large datasets"
+    },
+    {
+     "posting_id": "li-4492541445",
+     "class": "required",
+     "excerpt": "Technical Stack: Strong proficiency in Python (pandas, numpy) and SQL, alongside spreadsheet modeling for rapid analysis."
+    },
+    {
+     "posting_id": "li-4495836829",
+     "class": "required",
+     "excerpt": "Programming & Databases: Core working proficiency in Python (specifically libraries like NumPy, Pandas, Scikit-learn) and SQL for data manipulation and analysis."
+    }
+   ],
+   "posting_ids": [
+    "li-4490233608",
+    "li-4490382211",
+    "li-4492541445",
+    "li-4495836829"
+   ]
+  },
+  {
+   "id": "dsa",
+   "label": "Data structures & algorithms",
+   "postings": 3,
+   "share": 0.059,
+   "ci95": [
+    0.02,
+    0.159
+   ],
+   "required": 1,
+   "preferred": 2,
+   "mentioned": 0,
+   "employers": 3,
+   "entry": null,
+   "lift": {
+    "value": 0.2,
+    "rest_share": 0.364,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 5
+   },
+   "extraction": {
+    "high": 3,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 3 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4483717355",
+     "class": "required",
+     "excerpt": "Deep understanding of data structures, relationships, and efficient transformations"
+    },
+    {
+     "posting_id": "li-4493440083",
+     "class": "preferred",
+     "excerpt": "…bility to optimize slow/high-compute queries — a strong plus signal (shows they understand data structures, not just syntax) but not a baseline expectation for 1–2 years experience"
+    },
+    {
+     "posting_id": "li-4495836829",
+     "class": "preferred",
+     "excerpt": "Machine Learning Basics: Familiarity with data mining, clustering, classification, feature engineering, and core machine learning algorithms."
+    }
+   ],
+   "posting_ids": [
+    "li-4483717355",
+    "li-4493440083",
+    "li-4495836829"
+   ]
+  },
+  {
+   "id": "math",
+   "label": "Mathematics",
+   "postings": 3,
+   "share": 0.059,
+   "ci95": [
+    0.02,
+    0.159
+   ],
+   "required": 3,
+   "preferred": 0,
+   "mentioned": 0,
+   "employers": 3,
+   "entry": null,
+   "lift": {
+    "value": 0.9,
+    "rest_share": 0.065,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 5
+   },
+   "extraction": {
+    "high": 3,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 3 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4491291515",
+     "class": "required",
+     "excerpt": "Strong foundation in mathematics and statistics: probability, distributions, regression and basic optimisation."
+    },
+    {
+     "posting_id": "li-4494624020",
+     "class": "required",
+     "excerpt": "BS or MS in Statistics, Economics, Mathematics, or another quantitative field with 3+ years of hands-on Analytics experience (Distance learning not valid) or in lieu of a degree wi…"
+    },
+    {
+     "posting_id": "li-4495836829",
+     "class": "required",
+     "excerpt": "…oundation: Strong understanding of statistical concepts (hypothesis testing, regression, time series analysis) and mathematical principles (linear algebra, calculus, optimization)."
+    }
+   ],
+   "posting_ids": [
+    "li-4491291515",
+    "li-4494624020",
+    "li-4495836829"
+   ]
+  },
+  {
+   "id": "sql.query_optimisation",
+   "label": "Query optimisation & performance",
+   "postings": 3,
+   "share": 0.059,
+   "ci95": [
+    0.02,
+    0.159
+   ],
+   "required": 0,
+   "preferred": 2,
+   "mentioned": 1,
+   "employers": 3,
+   "entry": null,
+   "lift": {
+    "value": 0.8,
+    "rest_share": 0.078,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-25",
+    "median_age_days": 11
+   },
+   "extraction": {
+    "high": 2,
+    "medium": 1,
+    "context_validated": 0,
+    "pattern": 4
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 3 supporting postings",
+     "most mentions come from patterns or context-validated ambiguous aliases",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4489722751",
+     "class": "mentioned",
+     "excerpt": "Write optimized SQL queries and automate data workflows with Python scripts."
+    },
+    {
+     "posting_id": "li-4492173492",
+     "class": "preferred",
+     "excerpt": "Good to Have : Optimization (MILP,OR), ML, Power BI, Tableau, SQL"
+    },
+    {
+     "posting_id": "li-4493440083",
+     "class": "preferred",
+     "excerpt": "Ability to optimize slow/high-compute queries — a strong plus signal (shows they understand data structures, not just syntax) but not a baseline expectation for 1–2 years experienc…"
+    }
+   ],
+   "posting_ids": [
+    "li-4489722751",
+    "li-4492173492",
+    "li-4493440083"
+   ]
+  },
+  {
+   "id": "agile",
+   "label": "Agile ways of working",
+   "postings": 2,
+   "share": 0.039,
+   "ci95": [
+    0.011,
+    0.132
+   ],
+   "required": 1,
+   "preferred": 1,
+   "mentioned": 0,
+   "employers": 2,
+   "entry": null,
+   "lift": {
+    "value": 0.1,
+    "rest_share": 0.273,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-25",
+    "median_age_days": 11.5
+   },
+   "extraction": {
+    "high": 2,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 2 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4471914668",
+     "class": "preferred",
+     "excerpt": "Strong organizational skills, familiarity with Agile/Sprint Best Practices."
+    },
+    {
+     "posting_id": "li-4494624020",
+     "class": "required",
+     "excerpt": "…xcellent oral and written communication skills with ability to collaborate, articulate and present solutions cutting across functional/agile teams in a simple yet compelling manner"
+    }
+   ],
+   "posting_ids": [
+    "li-4471914668",
+    "li-4494624020"
+   ]
+  },
+  {
+   "id": "databases.relational",
+   "label": "Relational database fundamentals",
+   "postings": 1,
+   "share": 0.02,
+   "ci95": [
+    0.003,
+    0.103
+   ],
+   "required": 0,
+   "preferred": 0,
+   "mentioned": 1,
+   "employers": 1,
+   "entry": null,
+   "lift": {
+    "value": 0.2,
+    "rest_share": 0.117,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-10",
+    "median_age_days": 20
+   },
+   "extraction": {
+    "high": 0,
+    "medium": 1,
+    "context_validated": 0,
+    "pattern": 1
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 1 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4489419709",
+     "class": "mentioned",
+     "excerpt": "Extract data directly from relational databases (e.g. Oracle, SQL Server), data warehouses, or other data stores using SQL;"
+    }
+   ],
+   "posting_ids": [
+    "li-4489419709"
+   ]
+  },
+  {
+   "id": "deep_learning",
+   "label": "Deep learning",
+   "postings": 1,
+   "share": 0.02,
+   "ci95": [
+    0.003,
+    0.103
+   ],
+   "required": 0,
+   "preferred": 0,
+   "mentioned": 1,
+   "employers": 1,
+   "entry": null,
+   "lift": {
+    "value": 0.1,
+    "rest_share": 0.143,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-26",
+    "median_age_days": 4
+   },
+   "extraction": {
+    "high": 0,
+    "medium": 1,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 1 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4495019505",
+     "class": "mentioned",
+     "excerpt": "& Non-Linear Optimization Techniques, RNN, CNN etc."
+    }
+   ],
+   "posting_ids": [
+    "li-4495019505"
+   ]
+  },
+  {
+   "id": "devops",
+   "label": "Docker, CI/CD & Linux",
+   "postings": 1,
+   "share": 0.02,
+   "ci95": [
+    0.003,
+    0.103
+   ],
+   "required": 0,
+   "preferred": 0,
+   "mentioned": 1,
+   "employers": 1,
+   "entry": null,
+   "lift": {
+    "value": 0,
+    "rest_share": 0.468,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-03",
+    "median_age_days": 27
+   },
+   "extraction": {
+    "high": 0,
+    "medium": 1,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 1 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4486839039",
+     "class": "mentioned",
+     "excerpt": "Independently test new developments reported as completed by the DevOps team and document results, gaps, defects, and follow-up requirements."
+    }
+   ],
+   "posting_ids": [
+    "li-4486839039"
+   ]
+  },
+  {
+   "id": "git",
+   "label": "Git & version control",
+   "postings": 1,
+   "share": 0.02,
+   "ci95": [
+    0.003,
+    0.103
+   ],
+   "required": 0,
+   "preferred": 1,
+   "mentioned": 0,
+   "employers": 1,
+   "entry": null,
+   "lift": {
+    "value": 0,
+    "rest_share": 0.403,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-09",
+    "median_age_days": 21
+   },
+   "extraction": {
+    "high": 1,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 1 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4489154506",
+     "class": "preferred",
+     "excerpt": "Exposure to time series, AutoML, Git or dashboards such as Power BI or Tableau. A food,"
+    }
+   ],
+   "posting_ids": [
+    "li-4489154506"
+   ]
+  },
+  {
+   "id": "html_css",
+   "label": "HTML & CSS",
+   "postings": 1,
+   "share": 0.02,
+   "ci95": [
+    0.003,
+    0.103
+   ],
+   "required": 0,
+   "preferred": 1,
+   "mentioned": 0,
+   "employers": 1,
+   "entry": null,
+   "lift": {
+    "value": 0.1,
+    "rest_share": 0.143,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-20",
+    "median_age_days": 10
+   },
+   "extraction": {
+    "high": 1,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 1 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4492541445",
+     "class": "preferred",
+     "excerpt": "Nice-to-Haves: Exposure to classification models, lightweight internal dashboards (HTML/JS), or lending/insurance underwriting logic."
+    }
+   ],
+   "posting_ids": [
+    "li-4492541445"
+   ]
+  },
+  {
+   "id": "javascript",
+   "label": "JavaScript",
+   "postings": 1,
+   "share": 0.02,
+   "ci95": [
+    0.003,
+    0.103
+   ],
+   "required": 0,
+   "preferred": 1,
+   "mentioned": 0,
+   "employers": 1,
+   "entry": null,
+   "lift": {
+    "value": 0.1,
+    "rest_share": 0.169,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-20",
+    "median_age_days": 10
+   },
+   "extraction": {
+    "high": 0,
+    "medium": 1,
+    "context_validated": 1,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 1 supporting postings",
+     "most mentions come from patterns or context-validated ambiguous aliases",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4492541445",
+     "class": "preferred",
+     "excerpt": "Nice-to-Haves: Exposure to classification models, lightweight internal dashboards (HTML/JS), or lending/insurance underwriting logic."
+    }
+   ],
+   "posting_ids": [
+    "li-4492541445"
+   ]
+  },
+  {
+   "id": "ml.feature_engineering",
+   "label": "Feature engineering",
+   "postings": 1,
+   "share": 0.02,
+   "ci95": [
+    0.003,
+    0.103
+   ],
+   "required": 0,
+   "preferred": 1,
+   "mentioned": 0,
+   "employers": 1,
+   "entry": null,
+   "lift": {
+    "value": 0.3,
+    "rest_share": 0.065,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 3
+   },
+   "extraction": {
+    "high": 1,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 1 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4495836829",
+     "class": "preferred",
+     "excerpt": "Machine Learning Basics: Familiarity with data mining, clustering, classification, feature engineering, and core machine learning algorithms."
+    }
+   ],
+   "posting_ids": [
+    "li-4495836829"
+   ]
+  },
+  {
+   "id": "mlops",
+   "label": "MLOps & deployment",
+   "postings": 1,
+   "share": 0.02,
+   "ci95": [
+    0.003,
+    0.103
+   ],
+   "required": 1,
+   "preferred": 0,
+   "mentioned": 0,
+   "employers": 1,
+   "entry": null,
+   "lift": {
+    "value": 0.1,
+    "rest_share": 0.143,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-25",
+    "median_age_days": 5
+   },
+   "extraction": {
+    "high": 1,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 1 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4494624020",
+     "class": "required",
+     "excerpt": "1+ years of experience using AWS SageMaker"
+    }
+   ],
+   "posting_ids": [
+    "li-4494624020"
+   ]
+  },
+  {
+   "id": "rest_api",
+   "label": "REST APIs & HTTP",
+   "postings": 1,
+   "share": 0.02,
+   "ci95": [
+    0.003,
+    0.103
+   ],
+   "required": 0,
+   "preferred": 0,
+   "mentioned": 1,
+   "employers": 1,
+   "entry": null,
+   "lift": {
+    "value": 0,
+    "rest_share": 0.506,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-24",
+    "median_age_days": 6
+   },
+   "extraction": {
+    "high": 0,
+    "medium": 1,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 1 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4494187595",
+     "class": "mentioned",
+     "excerpt": "…ing Retail, third party marketplaces, e-commerce platforms, web services for developers. Amazon’s global price perception is how the population perceives Amazon’s pricing compared…"
+    }
+   ],
+   "posting_ids": [
+    "li-4494187595"
+   ]
+  },
+  {
+   "id": "scikit_learn",
+   "label": "scikit-learn",
+   "postings": 1,
+   "share": 0.02,
+   "ci95": [
+    0.003,
+    0.103
+   ],
+   "required": 1,
+   "preferred": 0,
+   "mentioned": 0,
+   "employers": 1,
+   "entry": null,
+   "lift": {
+    "value": 0.2,
+    "rest_share": 0.091,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-27",
+    "median_age_days": 3
+   },
+   "extraction": {
+    "high": 1,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 1 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4495836829",
+     "class": "required",
+     "excerpt": "Programming & Databases: Core working proficiency in Python (specifically libraries like NumPy, Pandas, Scikit-learn) and SQL for data manipulation and analysis."
+    }
+   ],
+   "posting_ids": [
+    "li-4495836829"
+   ]
+  },
+  {
+   "id": "sql.window_functions",
+   "label": "SQL window functions",
+   "postings": 1,
+   "share": 0.02,
+   "ci95": [
+    0.003,
+    0.103
+   ],
+   "required": 1,
+   "preferred": 0,
+   "mentioned": 0,
+   "employers": 1,
+   "entry": null,
+   "lift": {
+    "value": 1.5,
+    "rest_share": 0.013,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-25",
+    "median_age_days": 5
+   },
+   "extraction": {
+    "high": 1,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 1 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4493440083",
+     "class": "required",
+     "excerpt": "Strong SQL skills — must be able to write and reason through joins, aggregations, window functions unaided (this is core to the role, not learnable on the job in this timeframe)"
+    }
+   ],
+   "posting_ids": [
+    "li-4493440083"
+   ]
+  },
+  {
+   "id": "testing",
+   "label": "Software testing",
+   "postings": 1,
+   "share": 0.02,
+   "ci95": [
+    0.003,
+    0.103
+   ],
+   "required": 1,
+   "preferred": 0,
+   "mentioned": 0,
+   "employers": 1,
+   "entry": null,
+   "lift": {
+    "value": 0.1,
+    "rest_share": 0.169,
+    "rest_n": 77,
+    "note": null
+   },
+   "freshness": {
+    "newest": "2026-11-03",
+    "median_age_days": 27
+   },
+   "extraction": {
+    "high": 1,
+    "medium": 0,
+    "context_validated": 0,
+    "pattern": 0
+   },
+   "confidence": {
+    "level": "low",
+    "reasons": [
+     "n = 51 postings in scope",
+     "only 1 supporting postings",
+     "includes legacy scraped postings (licence not cleared)"
+    ]
+   },
+   "evidence": [
+    {
+     "posting_id": "li-4486839039",
+     "class": "required",
+     "excerpt": "Ability to perform structured software testing and clearly document findings, defects, and recommendations."
+    }
+   ],
+   "posting_ids": [
+    "li-4486839039"
+   ]
+  }
+ ],
+ "cooccurrence": [
+  {
+   "a": "data_visualization",
+   "b": "problem_solving",
+   "both": 28,
+   "a_postings": 40,
+   "p_b_given_a": 0.7
+  },
+  {
+   "a": "data_visualization",
+   "b": "sql",
+   "both": 27,
+   "a_postings": 40,
+   "p_b_given_a": 0.675
+  },
+  {
+   "a": "data_visualization",
+   "b": "power_bi",
+   "both": 25,
+   "a_postings": 40,
+   "p_b_given_a": 0.625
+  },
+  {
+   "a": "problem_solving",
+   "b": "data_visualization",
+   "both": 28,
+   "a_postings": 34,
+   "p_b_given_a": 0.824
+  },
+  {
+   "a": "problem_solving",
+   "b": "communication",
+   "both": 22,
+   "a_postings": 34,
+   "p_b_given_a": 0.647
+  },
+  {
+   "a": "problem_solving",
+   "b": "sql",
+   "both": 22,
+   "a_postings": 34,
+   "p_b_given_a": 0.647
+  },
+  {
+   "a": "sql",
+   "b": "data_visualization",
+   "both": 27,
+   "a_postings": 31,
+   "p_b_given_a": 0.871
+  },
+  {
+   "a": "sql",
+   "b": "python",
+   "both": 25,
+   "a_postings": 31,
+   "p_b_given_a": 0.806
+  },
+  {
+   "a": "sql",
+   "b": "communication",
+   "both": 23,
+   "a_postings": 31,
+   "p_b_given_a": 0.742
+  },
+  {
+   "a": "communication",
+   "b": "sql",
+   "both": 23,
+   "a_postings": 30,
+   "p_b_given_a": 0.767
+  },
+  {
+   "a": "communication",
+   "b": "data_visualization",
+   "both": 22,
+   "a_postings": 30,
+   "p_b_given_a": 0.733
+  },
+  {
+   "a": "communication",
+   "b": "problem_solving",
+   "both": 22,
+   "a_postings": 30,
+   "p_b_given_a": 0.733
+  },
+  {
+   "a": "excel",
+   "b": "data_visualization",
+   "both": 23,
+   "a_postings": 29,
+   "p_b_given_a": 0.793
+  },
+  {
+   "a": "excel",
+   "b": "problem_solving",
+   "both": 21,
+   "a_postings": 29,
+   "p_b_given_a": 0.724
+  },
+  {
+   "a": "excel",
+   "b": "communication",
+   "both": 19,
+   "a_postings": 29,
+   "p_b_given_a": 0.655
+  },
+  {
+   "a": "power_bi",
+   "b": "data_visualization",
+   "both": 25,
+   "a_postings": 27,
+   "p_b_given_a": 0.926
+  },
+  {
+   "a": "power_bi",
+   "b": "problem_solving",
+   "both": 21,
+   "a_postings": 27,
+   "p_b_given_a": 0.778
+  },
+  {
+   "a": "power_bi",
+   "b": "sql",
+   "both": 21,
+   "a_postings": 27,
+   "p_b_given_a": 0.778
+  },
+  {
+   "a": "python",
+   "b": "sql",
+   "both": 25,
+   "a_postings": 26,
+   "p_b_given_a": 0.962
+  },
+  {
+   "a": "python",
+   "b": "data_visualization",
+   "both": 23,
+   "a_postings": 26,
+   "p_b_given_a": 0.885
+  },
+  {
+   "a": "python",
+   "b": "communication",
+   "both": 19,
+   "a_postings": 26,
+   "p_b_given_a": 0.731
+  },
+  {
+   "a": "data_cleaning",
+   "b": "data_visualization",
+   "both": 18,
+   "a_postings": 21,
+   "p_b_given_a": 0.857
+  },
+  {
+   "a": "data_cleaning",
+   "b": "problem_solving",
+   "both": 17,
+   "a_postings": 21,
+   "p_b_given_a": 0.81
+  },
+  {
+   "a": "data_cleaning",
+   "b": "communication",
+   "both": 15,
+   "a_postings": 21,
+   "p_b_given_a": 0.714
+  },
+  {
+   "a": "tableau",
+   "b": "data_visualization",
+   "both": 20,
+   "a_postings": 21,
+   "p_b_given_a": 0.952
+  },
+  {
+   "a": "tableau",
+   "b": "power_bi",
+   "both": 19,
+   "a_postings": 21,
+   "p_b_given_a": 0.905
+  },
+  {
+   "a": "tableau",
+   "b": "sql",
+   "both": 19,
+   "a_postings": 21,
+   "p_b_given_a": 0.905
+  },
+  {
+   "a": "statistics",
+   "b": "data_visualization",
+   "both": 15,
+   "a_postings": 19,
+   "p_b_given_a": 0.789
+  },
+  {
+   "a": "statistics",
+   "b": "problem_solving",
+   "both": 15,
+   "a_postings": 19,
+   "p_b_given_a": 0.789
+  },
+  {
+   "a": "statistics",
+   "b": "sql",
+   "both": 15,
+   "a_postings": 19,
+   "p_b_given_a": 0.789
+  },
+  {
+   "a": "business_understanding",
+   "b": "data_visualization",
+   "both": 15,
+   "a_postings": 17,
+   "p_b_given_a": 0.882
+  },
+  {
+   "a": "business_understanding",
+   "b": "sql",
+   "both": 14,
+   "a_postings": 17,
+   "p_b_given_a": 0.824
+  },
+  {
+   "a": "business_understanding",
+   "b": "communication",
+   "both": 12,
+   "a_postings": 17,
+   "p_b_given_a": 0.706
+  },
+  {
+   "a": "r_lang",
+   "b": "python",
+   "both": 12,
+   "a_postings": 12,
+   "p_b_given_a": 1
+  },
+  {
+   "a": "r_lang",
+   "b": "data_visualization",
+   "both": 11,
+   "a_postings": 12,
+   "p_b_given_a": 0.917
+  },
+  {
+   "a": "r_lang",
+   "b": "power_bi",
+   "both": 11,
+   "a_postings": 12,
+   "p_b_given_a": 0.917
+  },
+  {
+   "a": "databases",
+   "b": "data_visualization",
+   "both": 9,
+   "a_postings": 11,
+   "p_b_given_a": 0.818
+  },
+  {
+   "a": "databases",
+   "b": "excel",
+   "both": 9,
+   "a_postings": 11,
+   "p_b_given_a": 0.818
+  },
+  {
+   "a": "databases",
+   "b": "communication",
+   "both": 7,
+   "a_postings": 11,
+   "p_b_given_a": 0.636
+  },
+  {
+   "a": "machine_learning",
+   "b": "data_visualization",
+   "both": 9,
+   "a_postings": 10,
+   "p_b_given_a": 0.9
+  },
+  {
+   "a": "machine_learning",
+   "b": "power_bi",
+   "both": 9,
+   "a_postings": 10,
+   "p_b_given_a": 0.9
+  },
+  {
+   "a": "machine_learning",
+   "b": "problem_solving",
+   "both": 9,
+   "a_postings": 10,
+   "p_b_given_a": 0.9
+  }
+ ],
+ "cities": [
+  {
+   "city": "Bengaluru",
+   "n": 15,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Mumbai",
+   "n": 9,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Gurugram",
+   "n": 5,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Pune",
+   "n": 5,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Hyderabad",
+   "n": 4,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Chennai",
+   "n": 2,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Coimbatore",
+   "n": 2,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Delhi",
+   "n": 2,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Kochi",
+   "n": 1,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Kolkata",
+   "n": 1,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Lucknow",
+   "n": 1,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Noida",
+   "n": 1,
+   "displayable": false,
+   "top": []
+  },
+  {
+   "city": "Udupi",
+   "n": 1,
+   "displayable": false,
+   "top": []
+  }
+ ],
+ "priority_weights": [
+  {
+   "skill": "data_visualization",
+   "label": "Dashboards & visualisation",
+   "weight": 61,
+   "band": "High",
+   "support": 40,
+   "jd_ids": [
+    "li-4291066608",
+    "li-4463365435",
+    "li-4465031640",
+    "li-4480011463",
+    "li-4482510546",
+    "li-4483584534",
+    "li-4483717355",
+    "li-4485459405",
+    "li-4485471460",
+    "li-4486362187",
+    "li-4486839039",
+    "li-4486884978",
+    "li-4487354877",
+    "li-4487453835",
+    "li-4487454587",
+    "li-4487742847",
+    "li-4488234141",
+    "li-4488300991",
+    "li-4489154506",
+    "li-4489722751",
+    "li-4490233608",
+    "li-4490382211",
+    "li-4491291515",
+    "li-4492536637",
+    "li-4492541445",
+    "li-4492564172",
+    "li-4492789728",
+    "li-4493440083",
+    "li-4493809395",
+    "li-4493877060",
+    "li-4494187595",
+    "li-4494212372",
+    "li-4494326161",
+    "li-4494624020",
+    "li-4494790529",
+    "li-4495019505",
+    "li-4495076945",
+    "li-4495282914",
+    "li-4495514812",
+    "li-4495836829"
+   ],
+   "required_count": 25,
+   "preferred_count": 7
+  },
+  {
+   "skill": "problem_solving",
+   "label": "Problem framing & analytical thinking",
+   "weight": 57,
+   "band": "Medium",
+   "support": 34,
+   "jd_ids": [
+    "li-4465031640",
+    "li-4471914668",
+    "li-4476839826",
+    "li-4480011463",
+    "li-4482510546",
+    "li-4486839039",
+    "li-4486884978",
+    "li-4487354877",
+    "li-4487453835",
+    "li-4487454587",
+    "li-4487742847",
+    "li-4488220936",
+    "li-4488234141",
+    "li-4488300991",
+    "li-4489154506",
+    "li-4489722751",
+    "li-4490233608",
+    "li-4490382211",
+    "li-4492173492",
+    "li-4492467092",
+    "li-4492536637",
+    "li-4492541445",
+    "li-4492564172",
+    "li-4493440083",
+    "li-4493809395",
+    "li-4493877060",
+    "li-4494113207",
+    "li-4494187595",
+    "li-4494212372",
+    "li-4494326161",
+    "li-4495076945",
+    "li-4495282914",
+    "li-4495514812",
+    "li-4495836829"
+   ],
+   "required_count": 26,
+   "preferred_count": 3
+  },
+  {
+   "skill": "sql",
+   "label": "SQL querying",
+   "weight": 53,
+   "band": "Medium",
+   "support": 31,
+   "jd_ids": [
+    "li-4480011463",
+    "li-4482510546",
+    "li-4483584534",
+    "li-4484858630",
+    "li-4485471460",
+    "li-4486362187",
+    "li-4486839039",
+    "li-4486884978",
+    "li-4487742847",
+    "li-4489154506",
+    "li-4489419709",
+    "li-4489722751",
+    "li-4490233608",
+    "li-4490382211",
+    "li-4490884520",
+    "li-4491291515",
+    "li-4492173492",
+    "li-4492536637",
+    "li-4492541445",
+    "li-4492564172",
+    "li-4492789728",
+    "li-4493440083",
+    "li-4493809395",
+    "li-4493877060",
+    "li-4494187595",
+    "li-4494326161",
+    "li-4494624020",
+    "li-4495076945",
+    "li-4495282914",
+    "li-4495514812",
+    "li-4495836829"
+   ],
+   "required_count": 23,
+   "preferred_count": 6
+  },
+  {
+   "skill": "excel",
+   "label": "Excel / Spreadsheets",
+   "weight": 51,
+   "band": "Medium",
+   "support": 29,
+   "jd_ids": [
+    "li-4465031640",
+    "li-4471914668",
+    "li-4476839826",
+    "li-4480011463",
+    "li-4482510546",
+    "li-4485459405",
+    "li-4485471460",
+    "li-4486884978",
+    "li-4487454587",
+    "li-4487742847",
+    "li-4488220936",
+    "li-4488234141",
+    "li-4488300991",
+    "li-4489154506",
+    "li-4489798816",
+    "li-4490233608",
+    "li-4490884520",
+    "li-4491291515",
+    "li-4492536637",
+    "li-4492564172",
+    "li-4492789728",
+    "li-4493809395",
+    "li-4494113207",
+    "li-4494187595",
+    "li-4494326161",
+    "li-4494790529",
+    "li-4495019505",
+    "li-4495076945",
+    "li-4495514812"
+   ],
+   "required_count": 24,
+   "preferred_count": 2
+  },
+  {
+   "skill": "communication",
+   "label": "Stakeholder communication",
+   "weight": 49,
+   "band": "Medium",
+   "support": 30,
+   "jd_ids": [
+    "li-4476839826",
+    "li-4482510546",
+    "li-4483584534",
+    "li-4485471460",
+    "li-4486884978",
+    "li-4487454587",
+    "li-4487742847",
+    "li-4488220936",
+    "li-4489419709",
+    "li-4489798816",
+    "li-4490382211",
+    "li-4490884520",
+    "li-4491291515",
+    "li-4492173492",
+    "li-4492467092",
+    "li-4492536637",
+    "li-4492541445",
+    "li-4492564172",
+    "li-4493440083",
+    "li-4493809395",
+    "li-4493877060",
+    "li-4494113207",
+    "li-4494187595",
+    "li-4494326161",
+    "li-4494624020",
+    "li-4495019505",
+    "li-4495076945",
+    "li-4495282914",
+    "li-4495514812",
+    "li-4495836829"
+   ],
+   "required_count": 21,
+   "preferred_count": 3
+  },
+  {
+   "skill": "power_bi",
+   "label": "Power BI",
+   "weight": 41,
+   "band": "Medium",
+   "support": 27,
+   "jd_ids": [
+    "li-4463365435",
+    "li-4465031640",
+    "li-4471914668",
+    "li-4480011463",
+    "li-4482510546",
+    "li-4483584534",
+    "li-4486362187",
+    "li-4486839039",
+    "li-4486884978",
+    "li-4487454587",
+    "li-4487742847",
+    "li-4489154506",
+    "li-4490233608",
+    "li-4491291515",
+    "li-4492173492",
+    "li-4492536637",
+    "li-4492564172",
+    "li-4492789728",
+    "li-4493440083",
+    "li-4493809395",
+    "li-4494187595",
+    "li-4494212372",
+    "li-4495019505",
+    "li-4495076945",
+    "li-4495282914",
+    "li-4495514812",
+    "li-4495836829"
+   ],
+   "required_count": 16,
+   "preferred_count": 9
+  },
+  {
+   "skill": "python",
+   "label": "Python",
+   "weight": 41,
+   "band": "Medium",
+   "support": 26,
+   "jd_ids": [
+    "li-4480011463",
+    "li-4484858630",
+    "li-4486362187",
+    "li-4486884978",
+    "li-4487742847",
+    "li-4489154506",
+    "li-4489419709",
+    "li-4489722751",
+    "li-4490233608",
+    "li-4490382211",
+    "li-4491291515",
+    "li-4492173492",
+    "li-4492536637",
+    "li-4492541445",
+    "li-4492564172",
+    "li-4492789728",
+    "li-4493440083",
+    "li-4493809395",
+    "li-4493877060",
+    "li-4494326161",
+    "li-4494624020",
+    "li-4495019505",
+    "li-4495076945",
+    "li-4495282914",
+    "li-4495514812",
+    "li-4495836829"
+   ],
+   "required_count": 16,
+   "preferred_count": 8
+  },
+  {
+   "skill": "tableau",
+   "label": "Tableau",
+   "weight": 35,
+   "band": "Medium",
+   "support": 21,
+   "jd_ids": [
+    "li-4465031640",
+    "li-4480011463",
+    "li-4482510546",
+    "li-4483584534",
+    "li-4485471460",
+    "li-4486362187",
+    "li-4486884978",
+    "li-4487742847",
+    "li-4489154506",
+    "li-4490233608",
+    "li-4491291515",
+    "li-4492173492",
+    "li-4492564172",
+    "li-4493440083",
+    "li-4493809395",
+    "li-4494187595",
+    "li-4494624020",
+    "li-4495019505",
+    "li-4495076945",
+    "li-4495282914",
+    "li-4495836829"
+   ],
+   "required_count": 14,
+   "preferred_count": 7
+  },
+  {
+   "skill": "statistics",
+   "label": "Statistics",
+   "weight": 28,
+   "band": "Low",
+   "support": 19,
+   "jd_ids": [
+    "li-4471914668",
+    "li-4476839826",
+    "li-4480011463",
+    "li-4486362187",
+    "li-4486839039",
+    "li-4487354877",
+    "li-4487453835",
+    "li-4489154506",
+    "li-4490233608",
+    "li-4490382211",
+    "li-4490884520",
+    "li-4491291515",
+    "li-4492173492",
+    "li-4492541445",
+    "li-4493877060",
+    "li-4494187595",
+    "li-4494624020",
+    "li-4495514812",
+    "li-4495836829"
+   ],
+   "required_count": 11,
+   "preferred_count": 4
+  },
+  {
+   "skill": "data_cleaning",
+   "label": "Data cleaning & validation",
+   "weight": 24,
+   "band": "Low",
+   "support": 21,
+   "jd_ids": [
+    "li-4463365435",
+    "li-4476839826",
+    "li-4483584534",
+    "li-4485459405",
+    "li-4486884978",
+    "li-4487454587",
+    "li-4487742847",
+    "li-4488234141",
+    "li-4489154506",
+    "li-4489419709",
+    "li-4489722751",
+    "li-4490382211",
+    "li-4492173492",
+    "li-4492536637",
+    "li-4493440083",
+    "li-4493809395",
+    "li-4494187595",
+    "li-4494212372",
+    "li-4495076945",
+    "li-4495514812",
+    "li-4495836829"
+   ],
+   "required_count": 8,
+   "preferred_count": 2
+  },
+  {
+   "skill": "business_understanding",
+   "label": "Business logic & domain understanding",
+   "weight": 21,
+   "band": "Low",
+   "support": 17,
+   "jd_ids": [
+    "li-4482510546",
+    "li-4483584534",
+    "li-4485459405",
+    "li-4485471460",
+    "li-4488234141",
+    "li-4489419709",
+    "li-4489722751",
+    "li-4491291515",
+    "li-4492173492",
+    "li-4492789728",
+    "li-4493440083",
+    "li-4493877060",
+    "li-4494187595",
+    "li-4494212372",
+    "li-4495076945",
+    "li-4495282914",
+    "li-4495514812"
+   ],
+   "required_count": 7,
+   "preferred_count": 2
+  },
+  {
+   "skill": "r_lang",
+   "label": "R",
+   "weight": 17,
+   "band": "Low",
+   "support": 12,
+   "jd_ids": [
+    "li-4480011463",
+    "li-4486362187",
+    "li-4486884978",
+    "li-4487742847",
+    "li-4490233608",
+    "li-4491291515",
+    "li-4492173492",
+    "li-4493809395",
+    "li-4493877060",
+    "li-4495019505",
+    "li-4495076945",
+    "li-4495514812"
+   ],
+   "required_count": 6,
+   "preferred_count": 4
+  },
+  {
+   "skill": "databases",
+   "label": "Database & schema design",
+   "weight": 14,
+   "band": "Low",
+   "support": 11,
+   "jd_ids": [
+    "li-4463365435",
+    "li-4471914668",
+    "li-4485459405",
+    "li-4485471460",
+    "li-4487454587",
+    "li-4488234141",
+    "li-4489798816",
+    "li-4492564172",
+    "li-4495019505",
+    "li-4495514812",
+    "li-4495836829"
+   ],
+   "required_count": 5,
+   "preferred_count": 0
+  },
+  {
+   "skill": "ai_assisted_work",
+   "label": "Working with AI assistants",
+   "weight": 13,
+   "band": "Low",
+   "support": 9,
+   "jd_ids": [
+    "li-4465031640",
+    "li-4484858630",
+    "li-4486839039",
+    "li-4489154506",
+    "li-4489798816",
+    "li-4492536637",
+    "li-4492789728",
+    "li-4494326161",
+    "li-4495836829"
+   ],
+   "required_count": 5,
+   "preferred_count": 2
+  },
+  {
+   "skill": "machine_learning",
+   "label": "Machine learning",
+   "weight": 12,
+   "band": "Low",
+   "support": 10,
+   "jd_ids": [
+    "li-4480011463",
+    "li-4486362187",
+    "li-4486839039",
+    "li-4492173492",
+    "li-4492541445",
+    "li-4493809395",
+    "li-4494187595",
+    "li-4494212372",
+    "li-4495514812",
+    "li-4495836829"
+   ],
+   "required_count": 2,
+   "preferred_count": 7
+  },
+  {
+   "skill": "etl",
+   "label": "ETL & data pipelines",
+   "weight": 12,
+   "band": "Low",
+   "support": 7,
+   "jd_ids": [
+    "li-4485471460",
+    "li-4486362187",
+    "li-4489419709",
+    "li-4493440083",
+    "li-4494187595",
+    "li-4495282914",
+    "li-4495836829"
+   ],
+   "required_count": 5,
+   "preferred_count": 2
+  },
+  {
+   "skill": "big_data",
+   "label": "Big data (Spark/Hadoop)",
+   "weight": 9,
+   "band": "Low",
+   "support": 5,
+   "jd_ids": [
+    "li-4480011463",
+    "li-4484858630",
+    "li-4494187595",
+    "li-4495282914",
+    "li-4495514812"
+   ],
+   "required_count": 4,
+   "preferred_count": 1
+  },
+  {
+   "skill": "data_modeling",
+   "label": "Data modelling",
+   "weight": 8,
+   "band": "Low",
+   "support": 6,
+   "jd_ids": [
+    "li-4486362187",
+    "li-4486839039",
+    "li-4493877060",
+    "li-4494187595",
+    "li-4494212372",
+    "li-4495514812"
+   ],
+   "required_count": 2,
+   "preferred_count": 3
+  },
+  {
+   "skill": "pandas",
+   "label": "Pandas / NumPy",
+   "weight": 8,
+   "band": "Low",
+   "support": 4,
+   "jd_ids": [
+    "li-4490233608",
+    "li-4490382211",
+    "li-4492541445",
+    "li-4495836829"
+   ],
+   "required_count": 4,
+   "preferred_count": 0
+  },
+  {
+   "skill": "cloud",
+   "label": "Cloud (AWS/GCP/Azure)",
+   "weight": 7,
+   "band": "Low",
+   "support": 5,
+   "jd_ids": [
+    "li-4485471460",
+    "li-4493440083",
+    "li-4494624020",
+    "li-4495514812",
+    "li-4495836829"
+   ],
+   "required_count": 2,
+   "preferred_count": 3
+  },
+  {
+   "skill": "genai",
+   "label": "LLM application development",
+   "weight": 6,
+   "band": "Low",
+   "support": 4,
+   "jd_ids": [
+    "li-4486839039",
+    "li-4489798816",
+    "li-4495514812",
+    "li-4495836829"
+   ],
+   "required_count": 2,
+   "preferred_count": 2
+  },
+  {
+   "skill": "math",
+   "label": "Mathematics",
+   "weight": 6,
+   "band": "Low",
+   "support": 3,
+   "jd_ids": [
+    "li-4491291515",
+    "li-4494624020",
+    "li-4495836829"
+   ],
+   "required_count": 3,
+   "preferred_count": 0
+  },
+  {
+   "skill": "dsa",
+   "label": "Data structures & algorithms",
+   "weight": 4,
+   "band": "Low",
+   "support": 3,
+   "jd_ids": [
+    "li-4483717355",
+    "li-4493440083",
+    "li-4495836829"
+   ],
+   "required_count": 1,
+   "preferred_count": 2
+  },
+  {
+   "skill": "sql.query_optimisation",
+   "label": "Query optimisation & performance",
+   "weight": 3,
+   "band": "Low",
+   "support": 3,
+   "jd_ids": [
+    "li-4489722751",
+    "li-4492173492",
+    "li-4493440083"
+   ],
+   "required_count": 0,
+   "preferred_count": 2
+  },
+  {
+   "skill": "agile",
+   "label": "Agile ways of working",
+   "weight": 3,
+   "band": "Low",
+   "support": 2,
+   "jd_ids": [
+    "li-4471914668",
+    "li-4494624020"
+   ],
+   "required_count": 1,
+   "preferred_count": 1
+  },
+  {
+   "skill": "mlops",
+   "label": "MLOps & deployment",
+   "weight": 2,
+   "band": "Low",
+   "support": 1,
+   "jd_ids": [
+    "li-4494624020"
+   ],
+   "required_count": 1,
+   "preferred_count": 0
+  },
+  {
+   "skill": "scikit_learn",
+   "label": "scikit-learn",
+   "weight": 2,
+   "band": "Low",
+   "support": 1,
+   "jd_ids": [
+    "li-4495836829"
+   ],
+   "required_count": 1,
+   "preferred_count": 0
+  },
+  {
+   "skill": "sql.window_functions",
+   "label": "SQL window functions",
+   "weight": 2,
+   "band": "Low",
+   "support": 1,
+   "jd_ids": [
+    "li-4493440083"
+   ],
+   "required_count": 1,
+   "preferred_count": 0
+  },
+  {
+   "skill": "testing",
+   "label": "Software testing",
+   "weight": 2,
+   "band": "Low",
+   "support": 1,
+   "jd_ids": [
+    "li-4486839039"
+   ],
+   "required_count": 1,
+   "preferred_count": 0
+  },
+  {
+   "skill": "databases.relational",
+   "label": "Relational database fundamentals",
+   "weight": 1,
+   "band": "Low",
+   "support": 1,
+   "jd_ids": [
+    "li-4489419709"
+   ],
+   "required_count": 0,
+   "preferred_count": 0
+  },
+  {
+   "skill": "deep_learning",
+   "label": "Deep learning",
+   "weight": 1,
+   "band": "Low",
+   "support": 1,
+   "jd_ids": [
+    "li-4495019505"
+   ],
+   "required_count": 0,
+   "preferred_count": 0
+  },
+  {
+   "skill": "git",
+   "label": "Git & version control",
+   "weight": 1,
+   "band": "Low",
+   "support": 1,
+   "jd_ids": [
+    "li-4489154506"
+   ],
+   "required_count": 0,
+   "preferred_count": 1
+  },
+  {
+   "skill": "html_css",
+   "label": "HTML & CSS",
+   "weight": 1,
+   "band": "Low",
+   "support": 1,
+   "jd_ids": [
+    "li-4492541445"
+   ],
+   "required_count": 0,
+   "preferred_count": 1
+  },
+  {
+   "skill": "javascript",
+   "label": "JavaScript",
+   "weight": 1,
+   "band": "Low",
+   "support": 1,
+   "jd_ids": [
+    "li-4492541445"
+   ],
+   "required_count": 0,
+   "preferred_count": 1
+  },
+  {
+   "skill": "ml.feature_engineering",
+   "label": "Feature engineering",
+   "weight": 1,
+   "band": "Low",
+   "support": 1,
+   "jd_ids": [
+    "li-4495836829"
+   ],
+   "required_count": 0,
+   "preferred_count": 1
+  },
+  {
+   "skill": "rest_api",
+   "label": "REST APIs & HTTP",
+   "weight": 1,
+   "band": "Low",
+   "support": 1,
+   "jd_ids": [
+    "li-4494187595"
+   ],
+   "required_count": 0,
+   "preferred_count": 0
+  },
+  {
+   "skill": "devops",
+   "label": "Docker, CI/CD & Linux",
+   "weight": 0,
+   "band": "Low",
+   "support": 1,
+   "jd_ids": [
+    "li-4486839039"
+   ],
+   "required_count": 0,
+   "preferred_count": 0
+  }
+ ],
+ "notes": [
+  "Counts describe the postings collected for this snapshot only, not the Indian job market as a whole.",
+  "Posting counts are unique postings after de-duplication; 11 duplicates were excluded."
+ ]
+}

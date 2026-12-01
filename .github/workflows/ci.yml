@@ -1,0 +1,77 @@
+# Quality gates (Persona 08). Deterministic only: no model API key, no Judge0, no Supabase project;
+# AI runs through the offline evaluation and test doubles, and the app runs on the local store.
+# Jobs that need external services (pnpm ai:eval --live, assess:probe, Supabase) are not here on
+# purpose: run them in a separate, manually triggered workflow with secrets once those exist.
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  NODE_VERSION: "22"
+  NEXT_TELEMETRY_DISABLED: "1"
+
+jobs:
+  checks:
+    name: Typecheck, unit/integration, data and content gates
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with: { version: 10.28.2 }
+      - uses: actions/setup-node@v4
+        with: { node-version: "${{ env.NODE_VERSION }}", cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - name: Secret scan
+        run: pnpm qa:secrets
+      - name: Typecheck
+        run: pnpm typecheck
+      - name: Unit + integration tests (includes migrations on PGlite, RLS, design freeze, QA regressions)
+        run: pnpm test
+      - name: Assessment registry and private-suite validation
+        run: pnpm assess:validate
+      - name: Evidence model validation
+        run: pnpm evidence:validate
+      - name: AI offline evaluation (dev set; holdout is never run in CI)
+        run: pnpm ai:eval
+      - name: Dependency audit (gate on critical; high is reported, see docs/qa/SECURITY.md)
+        run: |
+          pnpm audit --prod --audit-level=critical
+          pnpm audit --prod --audit-level=high || echo "::warning::High-severity advisories in production dependencies (tracked in docs/qa/DEFECTS.md)"
+
+  build-e2e:
+    name: Build, bundle check, end-to-end and security journeys, data invariants
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    needs: checks
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with: { version: 10.28.2 }
+      - uses: actions/setup-node@v4
+        with: { node-version: "${{ env.NODE_VERSION }}", cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - name: Build
+        run: pnpm build
+      - name: Hidden-content bundle check (answer keys, hidden suites, prompts, keys never in client bundles)
+        run: pnpm assess:bundle-check
+      - name: Seed the read-only demo account
+        run: pnpm seed
+      - run: pnpm exec playwright install --with-deps chromium
+      - name: End-to-end (journeys, security, experience, backend contracts)
+        run: pnpm e2e
+      - name: Data invariants over everything the run produced
+        run: pnpm qa:invariants
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with: { name: playwright-results, path: test-results/, retention-days: 7 }

@@ -16,7 +16,7 @@ export function GenerateProject({ readOnly }: { readOnly: boolean }) {
         router.push(`/assess/${r.taskId}?project=${r.projectId}`);
       }}>{busy ? "Generating dataset + brief…" : "Generate a project"}</Button>
       {readOnly && <span className="text-sm text-ink-soft">Exit the demo to generate your own.</span>}
-      {err && <span className="text-sm text-orange-ink">{err}</span>}
+      {err && <span role="alert" className="text-sm text-orange-ink">{err}</span>}
     </div>
   );
 }

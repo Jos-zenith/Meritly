@@ -1,8 +1,8 @@
 /**
  * Task definitions (data only). Grading logic lives in lib/grader.
  */
-import { T1_TESTS, T2_TESTS, HiddenTest } from "./quickkart/hidden-tests";
-import { T1_COLUMNS, T2_COLUMNS } from "./quickkart/oracle";
+/* PUBLIC task definitions (shipped to the browser). Hidden tests live server-side in lib/assessment/suites. */
+import { T1_COLUMNS, T2_COLUMNS } from "./quickkart/columns";
 
 
 export type TaskKind = "sql" | "writing" | "audit" | "taste";
@@ -20,7 +20,8 @@ export interface SqlTask {
   rules: string[];
   expectedColumns: string[];
   starter: string;
-  tests: HiddenTest[];
+  /** number of scored hidden tests (count only; the tests themselves are server-only) */
+  hiddenTestCount: number;
 }
 
 export interface WritingTask {
@@ -73,7 +74,7 @@ export const T1: SqlTask = {
   ],
   expectedColumns: T1_COLUMNS,
   starter: `-- Return one row per valid order\nSELECT order_id, customer_id, status, created_at\nFROM orders;\n`,
-  tests: T1_TESTS,
+  hiddenTestCount: 5,
 };
 
 export const T2: SqlTask = {
@@ -98,7 +99,7 @@ export const T2: SqlTask = {
   ],
   expectedColumns: T2_COLUMNS,
   starter: `-- October 2026 net revenue by category\nSELECT p.category, SUM(oi.qty * oi.unit_price) AS net_revenue\nFROM order_items oi\nJOIN products p ON p.product_id = oi.product_id\nGROUP BY p.category;\n`,
-  tests: T2_TESTS,
+  hiddenTestCount: 7,
 };
 
 export const T3: WritingTask = {

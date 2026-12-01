@@ -1,105 +1,114 @@
 # Meritly
 
-### Aptitude meets applicability
-
-**Real job descriptions become practical work tasks. Meritly grades what a student can actually do, keeps the evidence, and shows where they stand, what to do next, and what they have proved.**
+**Aptitude meets applicability.** Meritly turns real job descriptions into graded work samples and keeps a verifiable record of what a student has actually demonstrated.
 
 > ChatGPT can tell you you're ready. Meritly shows you whether you are.
 
-▶ **Demo video:** _add link before submission_ · **Live app:** _add Vercel URL_ · Built for the UnsaidTalks "AI-Powered Career Development Platform" challenge.
+**Demo video:** _add link_ · **Live app:** _add URL_ · Built for the UnsaidTalks "AI-Powered Career Development Platform" challenge.
 
----
+## Project Overview
 
-## The problem
-
-<!-- Fill in what each figure measures, with the source link and publication date, before submitting. -->
-- **Indeed Fresher Hiring Report 2026:** 70% / 49% / 61% _(add what each figure measures + link)_
-- **India Skills Report 2026:** 56.35% employability (Mercer Mettl's Graduate Skill Index 2025 reports 42.6%) _(add links)_
-- **NASSCOM–Indeed, May 2026:** 86% say AI has changed roles _(add link)_
-
-Students get confident claims from chatbots and generic courses, but no evidence of what they can do, measured against what jobs actually ask for.
-
-## The proof loop
+Students preparing for their first tech job get plenty of advice and almost no evidence. Entry-level job descriptions ask for specific, testable things: clean SQL on messy data, explaining a number to a stakeholder, spotting what an AI tool got wrong. Meritly tests exactly those things, grades the result in code, and turns each pass into evidence.
 
 ```
-Real JDs ──► Competency graph ──► Work-sample task ──► Hidden-test grading (deterministic)
-                                                              │
-Passport ◄── New evidence ◄── Viva / AI-output audit ◄── Evidence-producing roadmap ◄── Gap map ◄── Evidence ladder
+Real JDs ─► Competency model ─► Work sample ─► Hidden-test grading (deterministic)
+                                                        │
+Passport ◄── Readiness ◄── Gap map ◄── Evidence ◄── Viva / reviewed AI evaluation
+                              └──► Roadmap (re-plans when evidence changes)
 ```
 
-1. **Market**: 155 fresher-level JDs scraped from LinkedIn (29 Nov 2026), turned into a weighted competency graph per role. Every weight links to the JDs behind it. You can paste any JD and see which of its requirements you have evidence for.
-2. **Assess**: 5–12 minute SQL tasks on messy "QuickKart" data. Your query runs on **3 datasets you never saw**. Each hidden test switches on exactly one trap (duplicates, NULLs, refund fan-out…), so a failure names one mistake.
-3. **Evidence ladder**: L0 claimed → L1 recalled → L2 applied → L3 defended, with **AI-verified ✓** as a separate badge. Unassessed, failed and stale are different states; claims count for nothing.
-4. **Gap map**: "Demonstrated 61 · Coverage 39% · 1 critical unassessed". Never a single "% job-ready". Every number opens the artefact behind it.
-5. **Roadmap**: week by week, sized to your hours. Every item produces evidence (retests, graded projects, viva, audit).
-6. **Viva + AI-output audit**: defend your own query against three questions that quote it, and find the bugs planted in an AI-written query.
-7. **Passport**: a public, consent-gated page of levels, dates and the actual work.
+## Key Features
 
-## Where AI is used, and where it deliberately isn't
-
-| Job | Who | Guard |
-|---|---|---|
-| JD extraction, paste-a-JD | LLM, FAST tier (`claude-haiku-5-5`) | Every skill must quote the JD verbatim or it is dropped. Batch, cached. Rule-based fallback. |
-| Roadmap wording, project briefs, taste-task reasons | LLM, FAST tier | May not add, remove or reorder items (IDs validated one-to-one). Template fallback. |
-| T3 written answer, audit explanations | LLM, JUDGE tier (`claude-sonnet-5-5`) | Analytic rubric; verbatim evidence quotes; two independent runs; disagreement → low confidence → no evidence upgrade |
-| Viva questions + scoring | LLM, JUDGE tier, streamed | Questions must quote the submission (verified); grounded template fallback; double-judged |
-| **SQL grading, defect detection, dataset generation** | **Deterministic** | sql.js + TypeScript oracle, trap-isolated hidden tests, witness datasets |
-| **Market weights, evidence levels, readiness, roadmap scheduling** | **Deterministic** | Pure, unit-tested functions |
-
-Cost and latency are logged per call (`llm_calls`) and shown at `/how-it-works`, or run `pnpm llm:stats`. **This repo's current snapshot was built without an API key**, so extraction is rule-based and labelled as such. See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the hand-audited accuracy (94% of skill entries correct on a 10-JD sample).
-
-## Data provenance
-
-- **Collected:** 29 Nov 2026, two throttled rounds (11:14–11:44 UTC) using the open-source [`linkedin-jobs-api`](https://github.com/VishwaGauravIn/linkedin-jobs-api) package (LinkedIn guest search: India, "entry level", "past month"). The package waits 2–3 s between pages and 1–1.5 s between descriptions, backing off on HTTP 429; our runner adds 30 s between queries.
-- **Pipeline:** 328 raw postings → 50 duplicates removed (11 near-duplicates at Jaccard ≥ 0.85) → 123 non-fresher postings dropped (senior titles, > 2 years' experience) → **155 kept**: Data Analyst 50, Backend 21, AI/ML 22, Frontend/Full Stack 20, other 42. Posted 30 Oct – 29 Nov 2026.
-- **Committed:** `data/jd/jd_structured.jsonl` holds title, company, location, dates, URL, extracted competencies and a PII-scrubbed excerpt of at most 200 characters. **Not committed:** raw scraper output and full JD text (`data/jd/raw/` is gitignored). Emails, phone numbers, profile links and recruiter names are scrubbed (tested).
-- **Snapshots:** `data/market/snapshots.json` keeps every build, so the market page shows a real diff between the two scrape rounds (e.g. "+18 Data Analyst JDs; Python 58 → 50"). The app runs from this committed snapshot with no scraper and no database.
-
-## The brief's 7 capabilities
-
-| Capability | Where |
+| Capability | What Meritly does |
 |---|---|
-| Discover career paths | `/discover`: 3 four-minute taste tasks + role cards built from real JDs; deterministic ranking. Handles "Not sure". |
-| Assess skills | `/assess`: hidden-test work samples; `/audit`; `/viva` |
-| Identify skill gaps | `/gaps`: evidence heatmap (AI-verified as its own column), priority = weight × severity |
-| Personalised AI roadmap | `/roadmap`: week-by-week table (Timeline · Focus · Activity · Evidence required · Status), sized to your hours and weeks |
-| Discover practical projects | "Generate a project": new seeded dataset + brief, graded by the same hidden tests |
-| Track progress | Append-only evidence ledger; statuses recomputed live; the roadmap re-plans and says why |
-| Prepare for opportunities | Paste-a-JD evidence match, viva practice, public passport |
+| Discover career paths | Role maps built from 146 real fresher job descriptions, with source, date and sample size on every number. Unsure students start with three 4-minute taste tasks. |
+| Assess skills | SQL work samples graded on hidden datasets the student never sees; each hidden check isolates one trap (duplicates, NULLs, refund fan-out). Equivalent solutions pass. Backend and ML code assessments run when an execution service is configured. |
+| Identify skill gaps | A readiness state per pathway (for example "Building foundations"), explained with counts and critical requirements first, never a percentage. Missing evidence is shown as "not yet demonstrated", not as inability. |
+| Evidence levels | L1 Foundational · L2 Independent application · L3 Strong and transferable. Foundation tasks cap at L1; L3 needs a defended viva accepted by a reviewer. |
+| Personalised roadmap | Week by week, sized to the student's hours. It re-plans itself when new evidence arrives and says why. |
+| Viva | An adaptive oral defence that quotes the student's own submission and probes the checks they failed. |
+| Passport | Shareable, consent-gated claims, each with an id anyone can verify; share links can be revoked. |
 
-The brief's sample inputs can be typed into the onboarding quick-fill (a deterministic parser, no AI): *"B.Tech CS 2nd year, interests AI and problem solving, skills Python and basic maths, goal Not sure"*, *"Full Stack Developer with HTML, CSS and JS"*, *"AI/ML Engineer with Python and maths, 10 hours a week, 12 weeks"* (all covered by tests).
+**Try it:** click **Try as Priya** on the home page for a read-only demo account produced by the real grader.
 
-## Setup
+## Tech Stack
+
+- **App:** Next.js 15 (App Router), TypeScript (strict), Tailwind CSS 4, Monaco editor
+- **Data and auth:** Supabase Postgres with row-level security (migrations in `supabase/migrations`), or a local file store for development
+- **Grading:** sql.js (SQLite in WebAssembly) in worker threads with time and memory limits; Judge0 for code assessments
+- **AI:** Anthropic Claude via `@anthropic-ai/sdk`, behind a provider seam with Zod-validated outputs
+- **Quality:** Vitest (361 tests, including migrations run on PGlite), Playwright (28 end-to-end, journey and security tests), GitHub Actions CI
+- **Hosting:** Vercel and Supabase
+
+## How to Run
+
+Requires Node 22 and pnpm.
 
 ```bash
-pnpm i
-cp .env.example .env.local      # every key is optional
-pnpm seed                       # creates demo persona Priya by running the real grader
-pnpm dev                        # http://localhost:3000
+pnpm install
+cp .env.example .env.local   # every key is optional for local use
+pnpm seed                    # creates the demo account "Priya" by running the real grader
+pnpm dev                     # http://localhost:3000
 ```
 
-- **No keys at all:** everything deterministic works, with a local file store (`.data/`). AI features show an honest "unavailable" state, and template/rule fallbacks are labelled.
-- **`ANTHROPIC_API_KEY`:** turns on LLM extraction, rubric/viva judging and phrasing. Models are set with `LLM_FAST_MODEL` / `LLM_JUDGE_MODEL`.
-- **Supabase** (`NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`): run `supabase/migrations/0001_init.sql`, enable *Anonymous sign-ins*, then `pnpm seed`. Required for Vercel, whose filesystem is not persistent.
-- **`SEED_SECRET`:** HMAC secret for attempt datasets (set it in production).
-- **Refresh market data:** either the Apify LinkedIn actor (`APIFY_TOKEN` + `APIFY_ACTOR_ID` in `.env.local`, run input in `scripts/apify-input.json`): `pnpm scrape:apify` (or `pnpm scrape:apify -- --dataset <id>` to download an existing run's dataset without paying for a new run); or the `linkedin-jobs-api` runner (`pnpm scrape`, `pnpm scrape -- --round 2`). Then `pnpm market` (ingest → extract → graph). Scripts read `.env.local` automatically.
-- **Tests:** `pnpm test` (Vitest: 70 tests covering engine, grader, market, guards, parser) · `pnpm build && pnpm e2e` (Playwright happy path; `E2E_BASE_URL=… pnpm e2e` against a deployment).
+| Command | Purpose |
+|---|---|
+| `pnpm test` | Unit and integration tests |
+| `pnpm build && pnpm e2e` | End-to-end tests against a production build |
+| `pnpm typecheck` | TypeScript |
+| `pnpm qa:invariants`, `pnpm qa:secrets` | Data-integrity rules over the store; secret scan |
+| `pnpm ai:check` | Live check of the AI connection |
 
-## AI tools, APIs, models and services used
+- **Without keys**, everything deterministic works: tasks, grading, gap map, roadmap and Passport. AI features show a clear "unavailable" state instead of invented results.
+- **`ANTHROPIC_API_KEY`** enables AI features. Set a spend limit with the provider first.
+- **Deployment** needs Supabase (`NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, migrations 0001–0006 applied) and `SEED_SECRET` (32+ characters). The local store refuses to run in production. All variables are described in `.env.example`.
 
-- **Anthropic Claude API** (`@anthropic-ai/sdk`): `claude-haiku-5-5` (FAST tier), `claude-sonnet-5-5` (JUDGE tier).
-- **Claude Code** (Anthropic) was used as a coding assistant to build this project.
-- **LinkedIn public job listings** via the `linkedin-jobs-api` npm package (scraper).
-- **Supabase** (Postgres, anonymous auth, RLS) · **Vercel** (hosting).
-- **sql.js** (SQLite/WASM) · Next.js 15 · Tailwind CSS 4 · Monaco Editor (`@monaco-editor/react`, loaded from jsDelivr) · Recharts · Zod · Vitest · Playwright.
-- Fonts: Bricolage Grotesque, IBM Plex Sans/Mono (SIL OFL, self-hosted).
-- Free learning resources linked in roadmaps: SQLBolt, Mode, Kaggle Learn, SQLite docs, Microsoft Learn, and others (see `lib/tasks/projects.ts`).
+## AI Tools Used
 
-## Limitations (honest)
+AI reads and writes language; plain, tested code does the grading.
 
-- **One full role.** Only Data Analyst has graded work samples. The other roles get market maps and roadmaps, and Meritly never pretends to have assessed them.
-- **AI scoring is uncalibrated.** The rubric and viva judges are guarded (verbatim quotes, double judging, low-confidence holds) but have not been calibrated against human graders.
-- **The current market snapshot uses rule-based extraction** (no API key at build time). Its hand-audited accuracy is in `docs/ARCHITECTURE.md`. Rebuild with a key to use the LLM extractor.
-- **Small, single-day sample** (155 JDs, India, LinkedIn only) with recency decay. It is a signal, not a census.
-- **Evidence is not a hiring guarantee.** It shows what someone did, on which tasks, when.
-- L1 concept checks were cut (per the brief's cut order).
+| Where | Model tier | Contribution | Guard |
+|---|---|---|---|
+| Reading job descriptions | Fast (Claude Haiku) | Requirements, preferred skills, ambiguities | Every mapping must quote the JD; the rule-based matcher wins conflicts |
+| Roadmap wording | Fast | Explains why each step matters | May not add, remove or reorder steps; template fallback |
+| Explanation review and viva scoring | Judge (Claude Sonnet) | Rubric scores with quoted evidence | Two independent runs; injected instructions flagged; results stay provisional until a person accepts them |
+| Viva questions | Judge | Questions grounded in the student's own code | Quotes checked against the submission; template fallback |
+
+**Never AI:** SQL grading, dataset generation, evidence levels, readiness, roadmap scheduling. The same answer always gets the same score.
+
+**Building the project:** Claude Code (Anthropic) was used as a coding assistant throughout, under the author's direction and review.
+
+**Data:** the job-description sample was collected on 29 Nov 2026 from LinkedIn public listings (India, entry level). That collector is now disabled because the site's terms prohibit scraping; refreshes use licensed sources (ESCO, NCO 2015; O\*NET and Adzuna adapters need keys). Only extracted fields and short PII-scrubbed excerpts are committed.
+
+## Demo Link
+
+- **Demo video:** _add link_
+- **Live app:** _add URL_
+- **Locally:** follow *How to Run*, then click **Try as Priya**.
+
+## Project Structure
+
+```
+app/            Pages and API routes (Next.js App Router)
+components/     React components; components/ui is the design-system kit
+lib/            Domain logic, one folder per subsystem:
+                  assessment, grader, evidence, ai, llm, intel, market, db, services, …
+data/           Committed data: competency model, pathways, taxonomy, market snapshots, AI eval sets
+supabase/       Database migrations (0001–0006)
+scripts/        CLI tasks by area: market, intel, assess, ai, evidence, qa, ux, demo
+tests/          Vitest unit and integration tests
+e2e/            Playwright end-to-end, journey and security tests
+e2e-ux/         Screenshot capture for UX reviews (separate Playwright config)
+docs/           Design, verification and readiness reports; start at docs/README.md
+```
+
+## Status and limitations
+
+A working MVP, verified locally, **not yet production-ready**. The release decision and its conditions are in [docs/qa/READINESS.md](docs/qa/READINESS.md). In short:
+- The Supabase path and live AI have not been exercised in a deployed environment.
+- Only the Data Analyst pathway is fully assessable.
+- AI scoring is guarded but not calibrated against human graders.
+- The market sample is small: 146 job descriptions, one day, India.
+- Evidence shows what someone did; it is not a hiring guarantee.
+
+More detail: [docs/README.md](docs/README.md).

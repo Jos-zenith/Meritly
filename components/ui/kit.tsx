@@ -14,8 +14,9 @@ export function PillCard({ tone = "ink", size = "lg", href, className, children,
   return <div className={cls} {...rest}>{children}</div>;
 }
 
-export function CardTitle({ children, className }: { children: ReactNode; className?: string }) {
-  return <h3 className={cn("card-title display text-[clamp(1.6rem,2.6vw,2.35rem)] text-center", className)}>{children}</h3>;
+/** Card heading. `as` sets the heading level for document structure; the styling is identical. */
+export function CardTitle({ children, className, as: Tag = "h3" }: { children: ReactNode; className?: string; as?: "h2" | "h3" }) {
+  return <Tag className={cn("card-title display text-[clamp(1.6rem,2.6vw,2.35rem)] text-center", className)}>{children}</Tag>;
 }
 
 export function Tag({ tone = "ink", solid, children, className, title }: { tone?: Tone; solid?: boolean; children: ReactNode; className?: string; title?: string }) {
@@ -66,7 +67,7 @@ export function FilterBar({ children }: { children: ReactNode }) {
   return (
     <div className="mb-12 flex flex-col gap-3 md:flex-row md:items-center md:gap-6">
       <span className="eyebrow shrink-0 text-ink">Filter by</span>
-      <div className="grid flex-1 gap-3 md:grid-cols-2">{children}</div>
+      <div className="grid grid-cols-1 flex-1 gap-3 md:grid-cols-2">{children}</div>
     </div>
   );
 }

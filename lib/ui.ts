@@ -27,7 +27,7 @@ export const STATE_TONE: Record<GapState | "defended", ToneName> = {
 
 export const STATE_LABEL: Record<GapState, string> = {
   strength: "Applied",
-  weakness: "Demonstrated weakness",
+  weakness: "Not yet demonstrated",
   unassessed: "Unassessed",
   recalled: "Recalled",
   stale: "Stale (> 60 days)",

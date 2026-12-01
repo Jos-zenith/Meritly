@@ -1,0 +1,5167 @@
+{
+ "source": "ESCO web service API",
+ "base_url": "https://ec.europa.eu/esco/api",
+ "version": "v1.2.1",
+ "retrieved_from": "2026-11-30T07:24:08.416Z",
+ "retrieved_to": "2026-11-30T07:29:36.068Z",
+ "licence": "CC BY 4.0 (European Commission reuse policy, Decision 2011/833/EU; credit 'ESCO, European Commission', indicate changes)",
+ "note": "Reference taxonomy (EU). Not a measure of Indian hiring demand.",
+ "selection": [
+  {
+   "pathway": "data_analyst",
+   "uri": "http://data.europa.eu/esco/occupation/d3edb8f8-3a06-47a0-8fb9-9b212c006aa2",
+   "relation": "close",
+   "reason": "ESCO 'data analyst'"
+  },
+  {
+   "pathway": "data_analyst",
+   "uri": "http://data.europa.eu/esco/occupation/fe0fa514-b48d-4a53-9757-a283c0baacf0",
+   "relation": "related",
+   "reason": "'ICT business analyst': business-facing analysis roles"
+  },
+  {
+   "pathway": "data_analyst",
+   "uri": "http://data.europa.eu/esco/occupation/ac8b3cd1-a127-4e6a-8208-5cfcf7111955",
+   "relation": "related",
+   "reason": "'statistician': statistics-heavy analyst roles"
+  },
+  {
+   "pathway": "ml_engineer",
+   "uri": "http://data.europa.eu/esco/occupation/35553663-deab-4d9a-bf22-15c1625d28e8",
+   "relation": "close",
+   "reason": "ESCO 'artificial intelligence engineer'"
+  },
+  {
+   "pathway": "ml_engineer",
+   "uri": "http://data.europa.eu/esco/occupation/258e46f9-0075-4a2e-adae-1ff0477e0f30",
+   "relation": "related",
+   "reason": "'data scientist': Indian 'Data Scientist' postings overlap the AI/ML pathway"
+  },
+  {
+   "pathway": "ml_engineer",
+   "uri": "http://data.europa.eu/esco/occupation/1c5a45b9-440e-4726-b565-16a952abd341",
+   "relation": "narrow",
+   "reason": "'computer vision engineer': a specialisation"
+  },
+  {
+   "pathway": "backend_dev",
+   "uri": "http://data.europa.eu/esco/occupation/f2b15a0e-e65a-438a-affb-29b9d50b77d1",
+   "relation": "broad",
+   "reason": "'software developer': broader than backend"
+  },
+  {
+   "pathway": "backend_dev",
+   "uri": "http://data.europa.eu/esco/occupation/a7c1d23d-aeca-4bee-9a08-5993ed98b135",
+   "relation": "related",
+   "reason": "'ICT system developer'"
+  },
+  {
+   "pathway": "backend_dev",
+   "uri": "http://data.europa.eu/esco/occupation/b11e1742-5e28-4270-b081-b0193d85ee7d",
+   "relation": "related",
+   "reason": "'database developer'"
+  },
+  {
+   "pathway": "frontend_fullstack",
+   "uri": "http://data.europa.eu/esco/occupation/c40a2919-48a9-40ea-b506-1f34f693496d",
+   "relation": "close",
+   "reason": "ESCO 'web developer'"
+  },
+  {
+   "pathway": "frontend_fullstack",
+   "uri": "http://data.europa.eu/esco/occupation/866c7813-2c03-47d7-9bdc-192cfbace57c",
+   "relation": "close",
+   "reason": "ESCO 'user interface developer'"
+  }
+ ],
+ "occupations": [
+  {
+   "scheme": "esco_occupation",
+   "uri": "http://data.europa.eu/esco/occupation/d3edb8f8-3a06-47a0-8fb9-9b212c006aa2",
+   "code": "2511.3",
+   "label": "data analyst",
+   "alt_labels": [
+    "battery data analyst",
+    "battery materials data analyst",
+    "battery module performance data analyst",
+    "business data analyst",
+    "data storage analyst",
+    "data warehouse analyst",
+    "data warehousing analyst",
+    "mine electrification data analyst"
+   ],
+   "description": "Data analysts import, inspect, clean, transform, validate, model, or interpret collections of data with regard to the business goals of the company. They ensure that the data sources and repositories provide consistent and reliable data. Data analysts use different algorithms and IT tools as demanded by the situation and the current data. They might prepare reports in the form of visualisations such as graphs, charts, and dashboards.",
+   "isco_groups": [
+    {
+     "uri": "http://data.europa.eu/esco/isco/C2511",
+     "code": "2511",
+     "title": "Systems analysts"
+    }
+   ],
+   "essential_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/03ff0d53-573a-47a0-a0ad-1995815a4339",
+     "title": "information structure",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/07889c08-7220-47c8-96f7-6068fbea00dc",
+     "title": "normalise data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/143769cb-b61e-47d8-a61e-eedfbec1016c",
+     "title": "business intelligence",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1b70a55d-b8a4-49fc-96c6-15ab4cff2522",
+     "title": "use data processing techniques",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1e77e42a-181f-4b48-8e74-201ce50ffc29",
+     "title": "interpret current data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+     "title": "data mining",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2daec0e6-f0c1-43e8-8178-aedba99130ec",
+     "title": "establish data processes",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/31c69100-b612-4a61-8db5-fd314318854c",
+     "title": "execute analytical mathematical calculations",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/327d15c8-29ff-4ad4-a4fe-6536d777a45f",
+     "title": "documentation types",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/348b74cd-49ce-4844-8bdf-ec188b497213",
+     "title": "visual presentation techniques",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/382c11ed-20d5-4ae7-b60e-15fec527fa6c",
+     "title": "apply statistical analysis techniques",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4216e465-7baa-4884-a241-54b197bb9278",
+     "title": "perform data mining",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4463a721-69f3-413d-8321-43e3af13a4f1",
+     "title": "use databases",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/46ec0033-3c71-415e-bcff-b065675ba2dc",
+     "title": "integrate ICT data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/47a49cd6-097d-457a-9f7b-c290c14930d5",
+     "title": "analyse big data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/48db96bf-3314-45c6-bad8-fdb6e20e5639",
+     "title": "data engineering",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4a193795-fa63-414e-9f2e-bfdb3924571e",
+     "title": "handle data samples",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/50b100ea-74fd-4706-99db-3e4ca55e51b8",
+     "title": "perform data cleansing",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/54c9c155-9293-4329-8ed2-2e76e8b519d4",
+     "title": "define data quality criteria",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/629685b8-5f9e-4522-8cff-b3e2c4ec625a",
+     "title": "digital data processing"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/65e58886-bd1e-4c5b-8ca5-8d9b353c8aa1",
+     "title": "data visualisation software",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/696e3b5b-8b61-45af-ae4c-3ab700f197ec",
+     "title": "information extraction",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/713fb616-118e-40bc-9366-4a69879a49d5",
+     "title": "implement data quality processes",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/79e29b8b-47d1-470d-b7b1-32506bfe7d9a",
+     "title": "collect ICT data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
+     "title": "statistics",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/93aaf65c-5aad-4e6f-a7ba-ce9bf7c0e6e6",
+     "title": "information categorisation",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/98a1dec3-8138-4f46-a596-5e2a83b884b9",
+     "title": "business analytics",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+     "title": "resource description framework query language",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586",
+     "title": "query languages",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9ff9db9d-d14b-426e-83f3-e7449af6c79f",
+     "title": "manage data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a56dec32-05ef-45de-a256-ee6741f356db",
+     "title": "information confidentiality",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c5e8abde-d2ba-4e8e-a65e-720b71180666",
+     "title": "unstructured data",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/cc7370dd-69fa-4c67-a96f-d4d135d38700",
+     "title": "data quality assessment",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e9575f7f-053a-439e-8074-f93df3334e92",
+     "title": "data ethics",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01",
+     "title": "data science",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+     "title": "data models",
+     "skillType": "knowledge"
+    }
+   ],
+   "optional_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/0c766ca3-9364-4203-916b-fed16e4814c1",
+     "title": "gather data for forensic purposes",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/11c56452-fcec-4b00-9695-cca4728e5048",
+     "title": "marketing analytics",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1605025e-a179-421f-8f35-5b07d182a6b2",
+     "title": "web analytics",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1973c966-f236-40c9-b2d4-5d71a89019be",
+     "title": "use spreadsheets software",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1b7c716e-af95-4cda-a42f-6479c8b139f5",
+     "title": "MDX",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1bba98a7-92b9-450b-9235-e0c905f8f3c4",
+     "title": "information architecture",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/33e584f9-ff7a-4979-bfc0-5a3a374a145a",
+     "title": "social network analysis",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3f4dab51-572b-4e2c-85ef-3b4c3f7094e1",
+     "title": "XQuery",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576",
+     "title": "database",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/45f1ae17-c20d-40fc-9307-7d33b6ca9213",
+     "title": "image recognition",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/57231a22-4da7-49c8-97b8-75672feadf1e",
+     "title": "manage quantitative data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5da8018b-ae85-4cde-ad93-0394369018f3",
+     "title": "SPARQL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/611ed16b-99bf-4840-9cab-f55d1d286e0a",
+     "title": "store digital data and systems",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/68ef0e4d-5542-4e64-84f4-752cce5a3c22",
+     "title": "statistical modeling techniques",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7159e587-c7cb-4ec0-a662-03e1dee2cccb",
+     "title": "research design",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8b0f73ff-d36b-4196-bb83-464c3a6ef07d",
+     "title": "game theory",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9fc400ac-8ed2-4aff-915f-aa4f2609ec7b",
+     "title": "multidisciplinary research",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a1eef0f4-133f-464a-a8f1-68fe3e8cc1b4",
+     "title": "healthcare analytics",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a57a54b6-2f2e-43e4-9621-b52f4a63cb08",
+     "title": "LDAP",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a7f0fbe0-c546-4f30-8e41-34a58c64567e",
+     "title": "data storage",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a80fb090-63f4-4b05-83a5-2f090deb7757",
+     "title": "manage data collection systems",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b0a3bb25-a02f-43ed-ab1f-994fa66a424a",
+     "title": "online analytical processing",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/bd14968e-e409-45af-b362-3495ed7b10e0",
+     "title": "cloud technologies",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/be20d05c-f6b4-4580-9fcf-f00f4baab562",
+     "title": "make data-driven decisions",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c3e36d05-8ae8-447f-bb2b-6f9409f85389",
+     "title": "deliver visual presentation of data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c544a9f3-5945-4b54-afed-de0697852817",
+     "title": "report analysis results",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c7d24594-0c11-4b27-9039-fe0bb903da8e",
+     "title": "LINQ",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d3286405-49f8-4e8a-8046-a4376b4e7963",
+     "title": "manage cloud data and storage",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e46291c7-52b9-4174-bd59-178884861038",
+     "title": "Hadoop",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f597f772-24d3-4cec-813c-cf5a7027c794",
+     "title": "N1QL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+     "title": "create data models",
+     "skillType": "skill"
+    }
+   ],
+   "version": "v1.2.1",
+   "retrieved_at": "2026-11-30T07:38:00.158Z",
+   "source_url": "https://ec.europa.eu/esco/api/resource/occupation?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2Fd3edb8f8-3a06-47a0-8fb9-9b212c006aa2&language=en&selectedVersion=v1.2.1"
+  },
+  {
+   "scheme": "esco_occupation",
+   "uri": "http://data.europa.eu/esco/occupation/fe0fa514-b48d-4a53-9757-a283c0baacf0",
+   "code": "2511.9",
+   "label": "ICT business analyst",
+   "alt_labels": [
+    "ICT business analysts",
+    "IT business analyst",
+    "business process specialist",
+    "requirement engineer"
+   ],
+   "description": "ICT business analysts are in charge of analysing and designing an organisation's processes and systems, assessing the business model and its integration with technology. They also identify change needs, assess the impact of the change, capture and document requirements and then ensure that these requirements are delivered whilst supporting the business through the implementation process.",
+   "isco_groups": [
+    {
+     "uri": "http://data.europa.eu/esco/isco/C2511",
+     "code": "2511",
+     "title": "Systems analysts"
+    }
+   ],
+   "essential_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/07e51c60-763a-4335-b4ec-70a15f66d328",
+     "title": "propose ICT solutions to business problems",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0e0c9c11-b39e-43cf-ba95-2fe646f5de64",
+     "title": "identify customer requirements",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0ee94c0a-3716-494a-95a2-dcbab9e58be2",
+     "title": "business requirements techniques",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2d6d4784-0992-48e7-b100-22d7229b3f0a",
+     "title": "translate requirements into visual design",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/397da142-ab35-48fe-b154-7c38f447adfb",
+     "title": "digital systems",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3c03ee71-4a23-448f-b79e-81fd75d27dca",
+     "title": "apply change management",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/48b68726-0fd6-4e03-a5eb-82236516ee7a",
+     "title": "provide cost benefit analysis reports",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4913d0c0-133a-4c46-aac3-f5d4989a982e",
+     "title": "product usage risks analysis",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/56042303-972b-41be-9310-58467599ff7e",
+     "title": "analyse business processes",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6a7792a9-888a-46ad-afc9-2c0d94c8fde6",
+     "title": "create business process models",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9714735d-6f60-440b-bdbc-aaf45ebcbe78",
+     "title": "analyse the context of an organisation",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/98301d4a-2cc3-439d-8d7f-0b6ac76302bb",
+     "title": "business process modelling",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a846cb9e-c152-41e7-bd34-45e7ff941e3b",
+     "title": "legal requirements of ICT products",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a8797f21-1af0-4c5e-98ca-bf1442929363",
+     "title": "interact with users to gather requirements",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b04f377b-ee80-4b38-aca1-19d266a23b17",
+     "title": "analyse business requirements",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b9bf9e17-ae47-417b-bbb1-e8b7c263ccac",
+     "title": "identify legal requirements",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d9e5349e-8791-49c2-8ba4-839fdd1606c2",
+     "title": "define technical requirements",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f7b5d916-52f0-4865-b6a6-e1a3b711cb5e",
+     "title": "implement strategic planning",
+     "skillType": "skill"
+    }
+   ],
+   "optional_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/09f2f811-a3fb-4de3-a70f-6420a6935575",
+     "title": "systems development life-cycle",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0daaf096-1639-461c-bf1a-bbeea77e6b67",
+     "title": "internal risk management policy",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/143769cb-b61e-47d8-a61e-eedfbec1016c",
+     "title": "business intelligence",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1bba98a7-92b9-450b-9235-e0c905f8f3c4",
+     "title": "information architecture",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2c28fc20-8a60-4311-8899-5ef8729c05b3",
+     "title": "design process",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2fb8480e-de3c-462b-b169-e8bbb344da68",
+     "title": "innovation processes",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/31c69100-b612-4a61-8db5-fd314318854c",
+     "title": "execute analytical mathematical calculations",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/348b74cd-49ce-4844-8bdf-ec188b497213",
+     "title": "visual presentation techniques",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/385479b7-5da5-4367-9763-0d15b41bb65b",
+     "title": "provide user documentation",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3c76296d-4bbd-44ba-8eaa-95bf275f79b7",
+     "title": "manage ICT project",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3ce1fe19-7f9e-4070-941d-651673a5693b",
+     "title": "decision support systems",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/696e3b5b-8b61-45af-ae4c-3ab700f197ec",
+     "title": "information extraction",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/79f24a62-7718-46e1-9b41-37be0560a5ca",
+     "title": "organisational resilience",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/93aaf65c-5aad-4e6f-a7ba-ce9bf7c0e6e6",
+     "title": "information categorisation",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/bd14968e-e409-45af-b362-3495ed7b10e0",
+     "title": "cloud technologies",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/bd698bbe-7003-4508-b422-46c2ff4d5e95",
+     "title": "business strategy concepts",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c5e8abde-d2ba-4e8e-a65e-720b71180666",
+     "title": "unstructured data",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ccdbd9bb-4faf-403c-a968-e8bf487f8a53",
+     "title": "business ICT systems",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e5609f89-0daf-40bb-bd6b-94f5d7498131",
+     "title": "ICT market",
+     "skillType": "knowledge"
+    }
+   ],
+   "version": "v1.2.1",
+   "retrieved_at": "2026-11-30T07:38:00.169Z",
+   "source_url": "https://ec.europa.eu/esco/api/resource/occupation?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2Ffe0fa514-b48d-4a53-9757-a283c0baacf0&language=en&selectedVersion=v1.2.1"
+  },
+  {
+   "scheme": "esco_occupation",
+   "uri": "http://data.europa.eu/esco/occupation/ac8b3cd1-a127-4e6a-8208-5cfcf7111955",
+   "code": "2120.6",
+   "label": "statistician",
+   "alt_labels": [
+    "senior statistician",
+    "statistic research associate",
+    "statistic research scientist",
+    "statistical data analyst",
+    "statistical research analyst",
+    "statistical research scientist",
+    "statistical researcher",
+    "statistical scholar",
+    "statistical science researcher",
+    "statistical scientist",
+    "statisticians",
+    "statistics analyst",
+    "statistics research analyst",
+    "statistics research scientist",
+    "statistics researcher",
+    "statistics scholar",
+    "statistics science researcher",
+    "statistics scientist",
+    "statistics specialist"
+   ],
+   "description": "Statisticians collect, tabulate, and, most importantly, analyse quantitative information coming from a varied array of fields. They interpret and analyse statistical studies on fields such as health, demographics, finance, business, etc. and advise based on patterns and drawn analysis.",
+   "isco_groups": [
+    {
+     "uri": "http://data.europa.eu/esco/isco/C2120",
+     "code": "2120",
+     "title": "Mathematicians, actuaries and statisticians"
+    }
+   ],
+   "essential_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/00b9a3aa-7070-4bb5-8020-f228a97cf42f",
+     "title": "draft scientific or academic papers and technical documentation",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/06670261-ea6b-4b52-a915-c7d4ff837f74",
+     "title": "identify statistical patterns",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0760bfac-9a03-427a-ad84-ccd33a2f2ae8",
+     "title": "mathematical modelling",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/08b04e53-ed25-41a2-9f90-0b9cd939ba3d",
+     "title": "manage research data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0d6714c6-720e-4985-9791-5ab85d28da79",
+     "title": "gather data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/20a8fe89-d4eb-4698-8521-8881c13377e0",
+     "title": "interact professionally in research and professional environments",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2b1e2927-3542-48da-9063-02925e7562c1",
+     "title": "disseminate results to the scientific community",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2b34764d-637c-48f5-aa70-31e15c965db6",
+     "title": "operate open source software",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2b92a5b2-6758-4ee3-9fb4-b6387a55cc8f",
+     "title": "perform data analysis",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2de4572a-4724-4f76-afc2-72a568a264ac",
+     "title": "speak different languages",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/31c69100-b612-4a61-8db5-fd314318854c",
+     "title": "execute analytical mathematical calculations",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/382c11ed-20d5-4ae7-b60e-15fec527fa6c",
+     "title": "apply statistical analysis techniques",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/39f67488-cfd3-4370-8d7e-da98163102d9",
+     "title": "evaluate research activities",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4134622c-c3fb-4a41-beb6-6d58ba5107db",
+     "title": "demonstrate disciplinary expertise",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4339176e-3acd-4f7f-a5d9-445bee3d23f2",
+     "title": "mathematics",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4d39b27a-b34f-4c89-8d46-df844d42f728",
+     "title": "increase the impact of science on policy and society",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4f5c1208-62fd-4e5a-a51e-306c06947e11",
+     "title": "manage findable accessible interoperable and reusable data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4fabca9a-7435-4f33-b1da-3cdb00340fdc",
+     "title": "perform scientific research",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/518dc04d-092d-4fa1-bd82-88b7a9278ef7",
+     "title": "manage intellectual property rights",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5f0082ab-2131-49b5-94d6-a1821daf57d6",
+     "title": "apply for research funding",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/629685b8-5f9e-4522-8cff-b3e2c4ec625a",
+     "title": "digital data processing"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6360a934-cc87-4954-9656-b32db20592e3",
+     "title": "quantitative analysis",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/68ef0e4d-5542-4e64-84f4-752cce5a3c22",
+     "title": "statistical modeling techniques",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7159e587-c7cb-4ec0-a662-03e1dee2cccb",
+     "title": "research design",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/74e49482-75e8-4637-bdb1-fff868d02f7a",
+     "title": "scientific literature",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7a34b3d9-bd3b-4f4e-a0f6-f97439901cb7",
+     "title": "apply scientific methods",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
+     "title": "statistics",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8316979b-df5a-4dc7-98ef-61ec6a10df84",
+     "title": "conduct quantitative research",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/833289fa-3646-4010-9d9e-93ba8c9ef2d8",
+     "title": "apply research ethics and scientific integrity principles in research activities",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/872a1632-f1db-4feb-bb27-0a6a359b7591",
+     "title": "promote open innovation in research",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/979cf728-896f-4f2c-8fa8-2698ca0d4930",
+     "title": "publish academic research",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/988f4ac3-a37c-4b0a-a40f-4e0e56b5919e",
+     "title": "promote the transfer of knowledge",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9a58cd26-58eb-4a1c-b1b6-64037fe9cfa1",
+     "title": "think abstractly",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a584a638-a2c0-4b3c-bdf3-a64f87225be9",
+     "title": "mentor individuals",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a8d24a95-47b3-4f88-92e7-06600bcd3612",
+     "title": "manage personal professional development",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ad59afe4-6f8a-4bc4-acfd-0f228277508a",
+     "title": "statistical analysis system software",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c3c2420c-ce9a-4371-8eed-1db479c3a562",
+     "title": "write scientific publications",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/cc61f9e5-d4fc-470e-8606-1ce865ff8386",
+     "title": "develop professional network with researchers and scientists",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/cc7370dd-69fa-4c67-a96f-d4d135d38700",
+     "title": "data quality assessment",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/cd50d616-1f8b-481e-983f-68d2674ff82d",
+     "title": "integrate gender dimension in research",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/cd5efa8c-e44d-4cbc-91c6-796018dbed68",
+     "title": "perform project management",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/da930e2f-6047-4616-a598-bba8ecef3039",
+     "title": "manage open publications",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e9575f7f-053a-439e-8074-f93df3334e92",
+     "title": "data ethics",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ed3f3dba-3a35-4ed5-b113-67f4d10ef4c8",
+     "title": "scientific research methodology",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01",
+     "title": "data science",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f2d57f41-43b4-4f5b-8100-3df5c21eda50",
+     "title": "process data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f715be1d-5fc4-49d3-82a5-0b8090d12849",
+     "title": "synthesise information",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f7b071bf-4882-4cfc-ae0a-7e0e0ab94c61",
+     "title": "conduct research across disciplines",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fa642fc3-5cc5-41cf-8926-6617a8b976a7",
+     "title": "promote the participation of citizens in scientific and research activities",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ff64e9fc-36dd-4035-872a-83aa41dc1ad9",
+     "title": "communicate with a non-scientific audience",
+     "skillType": "skill"
+    }
+   ],
+   "optional_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/0823ccef-813f-4f22-afef-ac0d68615e8f",
+     "title": "computer simulation",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0ee7b0d6-db98-4785-9948-f2ef415d155a",
+     "title": "write research proposals",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/11c56452-fcec-4b00-9695-cca4728e5048",
+     "title": "marketing analytics",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1973c966-f236-40c9-b2d4-5d71a89019be",
+     "title": "use spreadsheets software",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/20f57a7f-b90e-4403-8c77-5ddd89b5835b",
+     "title": "prepare lesson content",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/29fb0fb5-dfc4-4098-ac9b-3a712000f48f",
+     "title": "manage database",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/33e584f9-ff7a-4979-bfc0-5a3a374a145a",
+     "title": "social network analysis",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/38d49d88-9069-467b-b29e-3cae739bdd4d",
+     "title": "build predictive models",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3c35dfa4-6dae-45a5-ae0a-f6a45923a95f",
+     "title": "biometrics",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/47a49cd6-097d-457a-9f7b-c290c14930d5",
+     "title": "analyse big data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4cd85845-f31c-4306-994d-e12d45114d83",
+     "title": "teach in academic or vocational contexts",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4f060129-8b75-4d58-a8dd-515bd8fef349",
+     "title": "develop financial statistics reports",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/54924a2c-daca-40d3-9716-4b38ceb04f38",
+     "title": "algorithms",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/57231a22-4da7-49c8-97b8-75672feadf1e",
+     "title": "manage quantitative data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5f00bf83-f776-4488-b312-6725f8b6783a",
+     "title": "conduct public surveys",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/79c36c91-28a5-44b7-ab9b-7093b2d4b21e",
+     "title": "advise on financial matters",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/810134a4-3c40-4140-b8ca-6d6e8d0dc0f1",
+     "title": "develop scientific theories",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8770350e-746f-4adb-9556-18ca68104be6",
+     "title": "market research",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/91a36728-ce00-4293-bdac-4e24eced9c86",
+     "title": "opinion poll",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9fc400ac-8ed2-4aff-915f-aa4f2609ec7b",
+     "title": "multidisciplinary research",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a1eef0f4-133f-464a-a8f1-68fe3e8cc1b4",
+     "title": "healthcare analytics",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a56dec32-05ef-45de-a256-ee6741f356db",
+     "title": "information confidentiality",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b363bb5f-2c79-40af-94da-33e06f9dee9f",
+     "title": "apply blended learning",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/bb165899-d95f-4433-95f2-173fefd716d2",
+     "title": "develop statistical software",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/be727774-46d7-43d7-aee9-1a51b5cd8c71",
+     "title": "carry out statistical forecasts",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c3e36d05-8ae8-447f-bb2b-6f9409f85389",
+     "title": "deliver visual presentation of data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c94dd931-f568-48e2-9a1c-922f1ce21f67",
+     "title": "demography",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d0f2f8a7-d935-4a6d-8e54-dcc3e5e2cbeb",
+     "title": "present reports",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d39a5880-7d0a-4573-9f70-a75ff875bf83",
+     "title": "provide lesson materials",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d6179c4b-ff5a-4bbb-a3c8-e0acf0de1f56",
+     "title": "assist scientific research",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/db77825e-0f3e-47d0-abdb-356794484272",
+     "title": "use mathematical tools and equipment",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/dbdd03ec-f64f-4916-8a86-cc71d765cc20",
+     "title": "advise on legislative acts",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ef30e7f8-1ef0-4a6f-87ac-d6a701125305",
+     "title": "set theory",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f73ed9e8-65c6-450d-9f19-8f3f8266689c",
+     "title": "design questionnaires",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f88cb903-83a2-44a3-98a8-e72180ec37a9",
+     "title": "plan research process",
+     "skillType": "skill"
+    }
+   ],
+   "version": "v1.2.1",
+   "retrieved_at": "2026-11-30T07:38:00.172Z",
+   "source_url": "https://ec.europa.eu/esco/api/resource/occupation?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2Fac8b3cd1-a127-4e6a-8208-5cfcf7111955&language=en&selectedVersion=v1.2.1"
+  },
+  {
+   "scheme": "esco_occupation",
+   "uri": "http://data.europa.eu/esco/occupation/35553663-deab-4d9a-bf22-15c1625d28e8",
+   "code": "2511.11",
+   "label": "artificial intelligence engineer",
+   "alt_labels": [
+    "AI system designer",
+    "ICT intelligent systems designer",
+    "artificial intelligence designer",
+    "designer of intelligent systems",
+    "intelligent system designer",
+    "intelligent systems designers",
+    "intelligent systems developer",
+    "intelligent systems engineer",
+    "linked data engineer",
+    "machine learning engineer",
+    "machine learning systems designer",
+    "semantic technologies engineer"
+   ],
+   "description": "Artificial intelligence engineer apply methods of artificial intelligence in engineering, robotics and computer science to design programs which simulate intelligence including thinking models, cognitive and knowledge-based systems, problem solving, and decision making. They also integrate structured knowledge into computer systems (ontologies, knowledge bases) in order to solve complex problems normally requiring a high level of human expertise or artificial intelligence methods.",
+   "isco_groups": [
+    {
+     "uri": "http://data.europa.eu/esco/isco/C2511",
+     "code": "2511",
+     "title": "Systems analysts"
+    }
+   ],
+   "essential_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/03ff0d53-573a-47a0-a0ad-1995815a4339",
+     "title": "information structure",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0823ccef-813f-4f22-afef-ac0d68615e8f",
+     "title": "computer simulation",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/09f2f811-a3fb-4de3-a70f-6420a6935575",
+     "title": "systems development life-cycle",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1a4cc54f-1e53-442b-a6d2-1682dc8ef8f9",
+     "title": "creatively use digital technologies",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1b70a55d-b8a4-49fc-96c6-15ab4cff2522",
+     "title": "use data processing techniques",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1bba98a7-92b9-450b-9235-e0c905f8f3c4",
+     "title": "information architecture",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+     "title": "computer programming",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+     "title": "data mining",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2c28fc20-8a60-4311-8899-5ef8729c05b3",
+     "title": "design process",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/348b74cd-49ce-4844-8bdf-ec188b497213",
+     "title": "visual presentation techniques",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/47a49cd6-097d-457a-9f7b-c290c14930d5",
+     "title": "analyse big data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/54924a2c-daca-40d3-9716-4b38ceb04f38",
+     "title": "algorithms",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5608d5a0-6d5e-43b7-be37-616501729bb4",
+     "title": "artificial neural networks",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/629685b8-5f9e-4522-8cff-b3e2c4ec625a",
+     "title": "digital data processing"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/696e3b5b-8b61-45af-ae4c-3ab700f197ec",
+     "title": "information extraction",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7482a123-e801-48de-9733-262125671410",
+     "title": "task algorithmisation",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8c4c49d4-9708-433f-8ca7-bf2c5211ee49",
+     "title": "develop creative ideas",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/906323f4-00c4-4c3b-ab5a-8af77be3456e",
+     "title": "create data sets",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/93aaf65c-5aad-4e6f-a7ba-ce9bf7c0e6e6",
+     "title": "information categorisation",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/98301d4a-2cc3-439d-8d7f-0b6ac76302bb",
+     "title": "business process modelling",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+     "title": "resource description framework query language",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b04f377b-ee80-4b38-aca1-19d266a23b17",
+     "title": "analyse business requirements",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/bb165899-d95f-4433-95f2-173fefd716d2",
+     "title": "develop statistical software",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c3e36d05-8ae8-447f-bb2b-6f9409f85389",
+     "title": "deliver visual presentation of data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c5e8abde-d2ba-4e8e-a65e-720b71180666",
+     "title": "unstructured data",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/cbe2c304-1e7d-489a-97d9-a7d3e37a9db6",
+     "title": "apply ICT systems theory",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+     "title": "Python (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d9e5349e-8791-49c2-8ba4-839fdd1606c2",
+     "title": "define technical requirements",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e465a154-93f7-4973-9ce1-31659fe16dd2",
+     "title": "principles of artificial intelligence",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01",
+     "title": "data science",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+     "title": "data models",
+     "skillType": "knowledge"
+    }
+   ],
+   "optional_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/000f1d3d-220f-4789-9c0a-cc742521fb02",
+     "title": "Haskell",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/034c29fa-c3ba-45ea-b8f3-bf8e3705e386",
+     "title": "Erlang",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/03a74eee-2dc6-4147-8667-5cdeb65f122d",
+     "title": "manage ICT data classification",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/04f1b938-d4d4-4cb1-a863-982af76b9d93",
+     "title": "SAS language",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0a9acb6b-1139-4be9-b431-3a80a959f2f4",
+     "title": "Agile project management",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0ccdfe98-f845-4598-84a1-3dca66e9d9a3",
+     "title": "Ruby (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0cd6dcf1-5778-42a5-b685-4d01ae4a4871",
+     "title": "Common Lisp",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0dc7aa1b-b5af-4f4b-81ce-ee22ed8b6926",
+     "title": "assess ICT knowledge",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0de61385-de6d-4146-ba32-1cc1bc102220",
+     "title": "Lisp",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413",
+     "title": "Visual Basic",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/143769cb-b61e-47d8-a61e-eedfbec1016c",
+     "title": "business intelligence",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+     "title": "Java (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2bde42ae-e776-41c1-9ded-b07b30bfe985",
+     "title": "Prolog (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/300d432b-f457-4cd3-9cb1-1858c7d14954",
+     "title": "OpenEdge Advanced Business Language",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/38d49d88-9069-467b-b29e-3cae739bdd4d",
+     "title": "build predictive models",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7",
+     "title": "JavaScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3e2ab38a-4519-4bef-b762-a8bf4836a775",
+     "title": "perform dimensionality reduction",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/401eb8d8-6daa-4f8b-90ad-60afc71eb4f8",
+     "title": "Perl",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/41bf7ede-fc84-4a57-8c89-b548d11b0ba1",
+     "title": "manage business knowledge",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/42ed3bfb-1a01-4c8b-9758-fc6438865734",
+     "title": "Smalltalk (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+     "title": "PHP",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/47b9bbcf-356c-4782-83a4-7f5a1b2b51a3",
+     "title": "Assembly (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+     "title": "C#",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4d30ad07-9e39-4899-81dd-02b280f162f9",
+     "title": "apply systemic design thinking",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/505e4ef3-7ce4-437d-b7b4-5c608f71c258",
+     "title": "build recommender systems",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b",
+     "title": "R",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/52cf3037-ab53-4806-85ed-7fd21ea7f6a1",
+     "title": "Groovy",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/553ad092-b799-44c9-a94c-65a84fdc7526",
+     "title": "identify processes for re-engineering",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5da8018b-ae85-4cde-ad93-0394369018f3",
+     "title": "SPARQL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6c08403c-a5bb-4868-b8c2-b7d039c0e511",
+     "title": "design database scheme",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/726abd5a-d23c-44b9-abb0-f22bbe95f1d3",
+     "title": "operational research",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7b0d5000-00da-4864-b776-6de49a87a669",
+     "title": "computer vision",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8369c2d6-c100-4cf6-bd83-9668d8678433",
+     "title": "utilise machine learning",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8369ede5-4200-4a44-be2e-bc60ef959259",
+     "title": "Microsoft Visual C++",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68",
+     "title": "TypeScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/98a1dec3-8138-4f46-a596-5e2a83b884b9",
+     "title": "business analytics",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/993b1e23-f2de-4bd8-b33f-f86dde1c8e9d",
+     "title": "CoffeeScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9973a5a2-7822-4161-99e9-95c781eb63f8",
+     "title": "Objective-C",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9ef0f3a0-9ce2-4ef1-a987-0366b5cb2dbe",
+     "title": "database development tools",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a4d336a6-9ffd-402a-91cc-f359716ba4e0",
+     "title": "ML (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b0096dc5-2e2d-4bc1-8172-05bf486c3968",
+     "title": "design application interfaces",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b633eb55-8f1f-4ae6-ab4c-2022ffe2cb7f",
+     "title": "C++",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/bb99af26-71ff-4dca-bde7-1eb1f6194426",
+     "title": "SAP R3",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/be80acfc-b6f2-4411-9b8d-b19d9cd2556a",
+     "title": "Swift (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/bec4359e-cb92-468f-a997-8fb28e32fba9",
+     "title": "ICT project management methodologies",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c3a03c5a-c260-4c26-9b9a-873abb396f4d",
+     "title": "MATLAB",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c7d24594-0c11-4b27-9039-fe0bb903da8e",
+     "title": "LINQ",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d56fc2b5-4b0a-4e7e-9bde-a33736f6ff18",
+     "title": "Scratch (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d5a59ca8-2e91-472e-8571-d12ce4478679",
+     "title": "Process-based management",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/da6393d5-a53c-4863-abc7-51f36281d74e",
+     "title": "lean project management",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/dc72ad0a-c5dc-4abd-bc0d-ca43e82162e1",
+     "title": "build business relationships",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/dcdd5ddf-82a6-4ac3-8edc-d4b23cae9a88",
+     "title": "VBScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/def007fa-5fed-4a5f-91a2-b0d7e3db1be1",
+     "title": "COBOL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e8b89eb6-51e8-4c3a-babb-88b2e110376b",
+     "title": "Pascal (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ecc4552a-92c5-4222-b18d-faf5ac841080",
+     "title": "deep learning",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f597f772-24d3-4cec-813c-cf5a7027c794",
+     "title": "N1QL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fda917eb-0d6a-4371-8c93-2a10bf950966",
+     "title": "manage ICT semantic integration",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ffddfc7c-a9dd-449f-9e96-882dc447c8b6",
+     "title": "Scala",
+     "skillType": "knowledge"
+    }
+   ],
+   "version": "v1.2.1",
+   "retrieved_at": "2026-11-30T07:38:00.174Z",
+   "source_url": "https://ec.europa.eu/esco/api/resource/occupation?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2F35553663-deab-4d9a-bf22-15c1625d28e8&language=en&selectedVersion=v1.2.1"
+  },
+  {
+   "scheme": "esco_occupation",
+   "uri": "http://data.europa.eu/esco/occupation/258e46f9-0075-4a2e-adae-1ff0477e0f30",
+   "code": "2511.4",
+   "label": "data scientist",
+   "alt_labels": [
+    "data expert",
+    "data research scientist",
+    "electromobility data scientist",
+    "research data scientist"
+   ],
+   "description": "Data scientists find and interpret rich data sources, manage large amounts of data, merge data sources, ensure consistency of data-sets, and create visualisations to aid in understanding data. They build mathematical models using data, present and communicate data insights and findings to specialists and scientists in their team and if required, to a non-expert audience, and recommend ways to apply the data.",
+   "isco_groups": [
+    {
+     "uri": "http://data.europa.eu/esco/isco/C2511",
+     "code": "2511",
+     "title": "Systems analysts"
+    }
+   ],
+   "essential_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/00b9a3aa-7070-4bb5-8020-f228a97cf42f",
+     "title": "draft scientific or academic papers and technical documentation",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0760bfac-9a03-427a-ad84-ccd33a2f2ae8",
+     "title": "mathematical modelling",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/07889c08-7220-47c8-96f7-6068fbea00dc",
+     "title": "normalise data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/08b04e53-ed25-41a2-9f90-0b9cd939ba3d",
+     "title": "manage research data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1b70a55d-b8a4-49fc-96c6-15ab4cff2522",
+     "title": "use data processing techniques",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1e77e42a-181f-4b48-8e74-201ce50ffc29",
+     "title": "interpret current data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/20a8fe89-d4eb-4698-8521-8881c13377e0",
+     "title": "interact professionally in research and professional environments",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+     "title": "data mining",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2b1e2927-3542-48da-9063-02925e7562c1",
+     "title": "disseminate results to the scientific community",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2b34764d-637c-48f5-aa70-31e15c965db6",
+     "title": "operate open source software",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2daec0e6-f0c1-43e8-8178-aedba99130ec",
+     "title": "establish data processes",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2de4572a-4724-4f76-afc2-72a568a264ac",
+     "title": "speak different languages",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/31c69100-b612-4a61-8db5-fd314318854c",
+     "title": "execute analytical mathematical calculations",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/348b74cd-49ce-4844-8bdf-ec188b497213",
+     "title": "visual presentation techniques",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/39f67488-cfd3-4370-8d7e-da98163102d9",
+     "title": "evaluate research activities",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4134622c-c3fb-4a41-beb6-6d58ba5107db",
+     "title": "demonstrate disciplinary expertise",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4463a721-69f3-413d-8321-43e3af13a4f1",
+     "title": "use databases",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/48db96bf-3314-45c6-bad8-fdb6e20e5639",
+     "title": "data engineering",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4a193795-fa63-414e-9f2e-bfdb3924571e",
+     "title": "handle data samples",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4d39b27a-b34f-4c89-8d46-df844d42f728",
+     "title": "increase the impact of science on policy and society",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4f5c1208-62fd-4e5a-a51e-306c06947e11",
+     "title": "manage findable accessible interoperable and reusable data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4fabca9a-7435-4f33-b1da-3cdb00340fdc",
+     "title": "perform scientific research",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/505e4ef3-7ce4-437d-b7b4-5c608f71c258",
+     "title": "build recommender systems",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/50b100ea-74fd-4706-99db-3e4ca55e51b8",
+     "title": "perform data cleansing",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/518dc04d-092d-4fa1-bd82-88b7a9278ef7",
+     "title": "manage intellectual property rights",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5f0082ab-2131-49b5-94d6-a1821daf57d6",
+     "title": "apply for research funding",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6360a934-cc87-4954-9656-b32db20592e3",
+     "title": "quantitative analysis",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/65e58886-bd1e-4c5b-8ca5-8d9b353c8aa1",
+     "title": "data visualisation software",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/68ef0e4d-5542-4e64-84f4-752cce5a3c22",
+     "title": "statistical modeling techniques",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/696e3b5b-8b61-45af-ae4c-3ab700f197ec",
+     "title": "information extraction",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6c08403c-a5bb-4868-b8c2-b7d039c0e511",
+     "title": "design database scheme",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/713fb616-118e-40bc-9366-4a69879a49d5",
+     "title": "implement data quality processes",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/74e49482-75e8-4637-bdb1-fff868d02f7a",
+     "title": "scientific literature",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/79e29b8b-47d1-470d-b7b1-32506bfe7d9a",
+     "title": "collect ICT data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
+     "title": "statistics",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/833289fa-3646-4010-9d9e-93ba8c9ef2d8",
+     "title": "apply research ethics and scientific integrity principles in research activities",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/872a1632-f1db-4feb-bb27-0a6a359b7591",
+     "title": "promote open innovation in research",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/93aaf65c-5aad-4e6f-a7ba-ce9bf7c0e6e6",
+     "title": "information categorisation",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/979cf728-896f-4f2c-8fa8-2698ca0d4930",
+     "title": "publish academic research",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/988f4ac3-a37c-4b0a-a40f-4e0e56b5919e",
+     "title": "promote the transfer of knowledge",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+     "title": "resource description framework query language",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9a58cd26-58eb-4a1c-b1b6-64037fe9cfa1",
+     "title": "think abstractly",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586",
+     "title": "query languages",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a584a638-a2c0-4b3c-bdf3-a64f87225be9",
+     "title": "mentor individuals",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a80fb090-63f4-4b05-83a5-2f090deb7757",
+     "title": "manage data collection systems",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a8d24a95-47b3-4f88-92e7-06600bcd3612",
+     "title": "manage personal professional development",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b0a3bb25-a02f-43ed-ab1f-994fa66a424a",
+     "title": "online analytical processing",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c3c2420c-ce9a-4371-8eed-1db479c3a562",
+     "title": "write scientific publications",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c3e36d05-8ae8-447f-bb2b-6f9409f85389",
+     "title": "deliver visual presentation of data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c544a9f3-5945-4b54-afed-de0697852817",
+     "title": "report analysis results",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/cc61f9e5-d4fc-470e-8606-1ce865ff8386",
+     "title": "develop professional network with researchers and scientists",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/cd50d616-1f8b-481e-983f-68d2674ff82d",
+     "title": "integrate gender dimension in research",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/cd5efa8c-e44d-4cbc-91c6-796018dbed68",
+     "title": "perform project management",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/da930e2f-6047-4616-a598-bba8ecef3039",
+     "title": "manage open publications",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e9575f7f-053a-439e-8074-f93df3334e92",
+     "title": "data ethics",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01",
+     "title": "data science",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f6ac6241-adb2-4ce2-b35f-09832cbb11ea",
+     "title": "empirical analysis",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f715be1d-5fc4-49d3-82a5-0b8090d12849",
+     "title": "synthesise information",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f7b071bf-4882-4cfc-ae0a-7e0e0ab94c61",
+     "title": "conduct research across disciplines",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f9670490-8aa4-4540-b121-d440a8294aab",
+     "title": "develop data processing applications",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fa642fc3-5cc5-41cf-8926-6617a8b976a7",
+     "title": "promote the participation of citizens in scientific and research activities",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+     "title": "data models",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ff64e9fc-36dd-4035-872a-83aa41dc1ad9",
+     "title": "communicate with a non-scientific audience",
+     "skillType": "skill"
+    }
+   ],
+   "optional_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/03a74eee-2dc6-4147-8667-5cdeb65f122d",
+     "title": "manage ICT data classification",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0823ccef-813f-4f22-afef-ac0d68615e8f",
+     "title": "computer simulation",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/11c56452-fcec-4b00-9695-cca4728e5048",
+     "title": "marketing analytics",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/143769cb-b61e-47d8-a61e-eedfbec1016c",
+     "title": "business intelligence",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1973c966-f236-40c9-b2d4-5d71a89019be",
+     "title": "use spreadsheets software",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1b7c716e-af95-4cda-a42f-6479c8b139f5",
+     "title": "MDX",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/33e584f9-ff7a-4979-bfc0-5a3a374a145a",
+     "title": "social network analysis",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3f4dab51-572b-4e2c-85ef-3b4c3f7094e1",
+     "title": "XQuery",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4216e465-7baa-4884-a241-54b197bb9278",
+     "title": "perform data mining",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/45f1ae17-c20d-40fc-9307-7d33b6ca9213",
+     "title": "image recognition",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/46ec0033-3c71-415e-bcff-b065675ba2dc",
+     "title": "integrate ICT data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4cd85845-f31c-4306-994d-e12d45114d83",
+     "title": "teach in academic or vocational contexts",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4d85b881-e490-4b4c-897a-2faa4ef53956",
+     "title": "manage ICT data architecture",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/54c9c155-9293-4329-8ed2-2e76e8b519d4",
+     "title": "define data quality criteria",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5b26f08b-88bc-45f0-b901-530d7786466b",
+     "title": "scientific computing",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5da8018b-ae85-4cde-ad93-0394369018f3",
+     "title": "SPARQL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7159e587-c7cb-4ec0-a662-03e1dee2cccb",
+     "title": "research design",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7e796b51-49d7-4e73-95af-2e7323763f15",
+     "title": "design database in the cloud",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8f6ed69b-29d0-4c01-81ba-f05920a185f3",
+     "title": "digital curation",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/98a1dec3-8138-4f46-a596-5e2a83b884b9",
+     "title": "business analytics",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9fc400ac-8ed2-4aff-915f-aa4f2609ec7b",
+     "title": "multidisciplinary research",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9ff9db9d-d14b-426e-83f3-e7449af6c79f",
+     "title": "manage data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a1eef0f4-133f-464a-a8f1-68fe3e8cc1b4",
+     "title": "healthcare analytics",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a57a54b6-2f2e-43e4-9621-b52f4a63cb08",
+     "title": "LDAP",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b363bb5f-2c79-40af-94da-33e06f9dee9f",
+     "title": "apply blended learning",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/be20d05c-f6b4-4580-9fcf-f00f4baab562",
+     "title": "make data-driven decisions",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c5e8abde-d2ba-4e8e-a65e-720b71180666",
+     "title": "unstructured data",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c7d24594-0c11-4b27-9039-fe0bb903da8e",
+     "title": "LINQ",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/cc7370dd-69fa-4c67-a96f-d4d135d38700",
+     "title": "data quality assessment",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d38871eb-b988-495e-8fca-345677b597a8",
+     "title": "state estimation",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e46291c7-52b9-4174-bd59-178884861038",
+     "title": "Hadoop",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e464363b-8346-421d-9035-52118b76d8c8",
+     "title": "computational biology",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f597f772-24d3-4cec-813c-cf5a7027c794",
+     "title": "N1QL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+     "title": "create data models",
+     "skillType": "skill"
+    }
+   ],
+   "version": "v1.2.1",
+   "retrieved_at": "2026-11-30T07:38:00.176Z",
+   "source_url": "https://ec.europa.eu/esco/api/resource/occupation?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2F258e46f9-0075-4a2e-adae-1ff0477e0f30&language=en&selectedVersion=v1.2.1"
+  },
+  {
+   "scheme": "esco_occupation",
+   "uri": "http://data.europa.eu/esco/occupation/1c5a45b9-440e-4726-b565-16a952abd341",
+   "code": "2511.2",
+   "label": "computer vision engineer",
+   "alt_labels": [
+    "computer vision applied scientist",
+    "computer vision expert",
+    "computer vision project engineer",
+    "computer vision specialist",
+    "smart technics computer vision engineer"
+   ],
+   "description": "Computer vision engineers research, design, develop, and train artificial intelligence algorithms and machine learning primitives that understand the content of digital images based on a large amount of data. They apply this understanding to solve different real-world problems such as security, autonomous driving, robotic manufacturing, digital image classification, medical image processing and diagnosis, etc.",
+   "isco_groups": [
+    {
+     "uri": "http://data.europa.eu/esco/isco/C2511",
+     "code": "2511",
+     "title": "Systems analysts"
+    }
+   ],
+   "essential_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/07889c08-7220-47c8-96f7-6068fbea00dc",
+     "title": "normalise data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0823ccef-813f-4f22-afef-ac0d68615e8f",
+     "title": "computer simulation",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0d282d6e-8cb9-4339-8e7d-cfafed96b5ed",
+     "title": "conduct literature research",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/172020d1-e151-445b-8173-e2a5fb16fe51",
+     "title": "utilise computer-aided software engineering tools",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1e77e42a-181f-4b48-8e74-201ce50ffc29",
+     "title": "interpret current data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+     "title": "computer programming",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2daec0e6-f0c1-43e8-8178-aedba99130ec",
+     "title": "establish data processes",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/31c69100-b612-4a61-8db5-fd314318854c",
+     "title": "execute analytical mathematical calculations",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/382c11ed-20d5-4ae7-b60e-15fec527fa6c",
+     "title": "apply statistical analysis techniques",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3a2d5b45-56e4-4f5a-a55a-4a4a65afdc43",
+     "title": "machine learning",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3e2ab38a-4519-4bef-b762-a8bf4836a775",
+     "title": "perform dimensionality reduction",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/45f1ae17-c20d-40fc-9307-7d33b6ca9213",
+     "title": "image recognition",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4754d9fe-dc3a-4f8f-8ea6-5dbcea3a21ca",
+     "title": "develop computer vision system",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/48db96bf-3314-45c6-bad8-fdb6e20e5639",
+     "title": "data engineering",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4a193795-fa63-414e-9f2e-bfdb3924571e",
+     "title": "handle data samples",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/50b100ea-74fd-4706-99db-3e4ca55e51b8",
+     "title": "perform data cleansing",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5b26f08b-88bc-45f0-b901-530d7786466b",
+     "title": "scientific computing",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/713fb616-118e-40bc-9366-4a69879a49d5",
+     "title": "implement data quality processes",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/737f8895-46df-4283-8f38-13f3f0fc3b77",
+     "title": "digital twin technology",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/797a4416-0b8d-44f3-8fcd-eb10bd0be6b4",
+     "title": "develop software prototype",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
+     "title": "statistics",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8b94aa1e-89c9-459d-b3b4-1dfab8dec2df",
+     "title": "use software libraries",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde",
+     "title": "integrated development environment software",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/945b8655-5577-4c3a-946a-842d4527afa8",
+     "title": "digital image processing",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a80fb090-63f4-4b05-83a5-2f090deb7757",
+     "title": "manage data collection systems",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c3e36d05-8ae8-447f-bb2b-6f9409f85389",
+     "title": "deliver visual presentation of data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c544a9f3-5945-4b54-afed-de0697852817",
+     "title": "report analysis results",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+     "title": "Python (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d9e5349e-8791-49c2-8ba4-839fdd1606c2",
+     "title": "define technical requirements",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e465a154-93f7-4973-9ce1-31659fe16dd2",
+     "title": "principles of artificial intelligence",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01",
+     "title": "data science",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f9670490-8aa4-4540-b121-d440a8294aab",
+     "title": "develop data processing applications",
+     "skillType": "skill"
+    }
+   ],
+   "optional_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/0760bfac-9a03-427a-ad84-ccd33a2f2ae8",
+     "title": "mathematical modelling",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0af062de-eb43-41e9-9b96-249e2cd22d26",
+     "title": "use markup languages",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2522a6ce-3202-4ac8-9f5b-b9cb5a3a83a1",
+     "title": "debug software",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/397da142-ab35-48fe-b154-7c38f447adfb",
+     "title": "digital systems",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4216e465-7baa-4884-a241-54b197bb9278",
+     "title": "perform data mining",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/485cdafb-3c7f-4104-ab1c-773e6131a39a",
+     "title": "conduct scholarly research",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/54c9c155-9293-4329-8ed2-2e76e8b519d4",
+     "title": "define data quality criteria",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/734b6025-0d14-499d-8e95-fdf512058e77",
+     "title": "image formation",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8316979b-df5a-4dc7-98ef-61ec6a10df84",
+     "title": "conduct quantitative research",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+     "title": "resource description framework query language",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586",
+     "title": "query languages",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/afda6ca0-7aa8-41ef-ba5e-8dc607839daf",
+     "title": "computer graphics",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ca71c597-51c2-4ead-a7b0-b108bce89caf",
+     "title": "cognitive computing",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/cfa2be0d-96d5-4017-a866-962efb9c5070",
+     "title": "signal processing",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d38871eb-b988-495e-8fca-345677b597a8",
+     "title": "state estimation",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e79a3803-dd53-46b0-906b-13e6d46ef687",
+     "title": "quantum computing",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ecc4552a-92c5-4222-b18d-faf5ac841080",
+     "title": "deep learning",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fa465db3-56e8-4b5d-a781-e2a313a4ed2d",
+     "title": "conduct qualitative research",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+     "title": "create data models",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fd33c66c-70c4-40e6-b87c-5495bd3bf26e",
+     "title": "design user interface",
+     "skillType": "skill"
+    }
+   ],
+   "version": "v1.2.1",
+   "retrieved_at": "2026-11-30T07:38:00.180Z",
+   "source_url": "https://ec.europa.eu/esco/api/resource/occupation?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2F1c5a45b9-440e-4726-b565-16a952abd341&language=en&selectedVersion=v1.2.1"
+  },
+  {
+   "scheme": "esco_occupation",
+   "uri": "http://data.europa.eu/esco/occupation/f2b15a0e-e65a-438a-affb-29b9d50b77d1",
+   "code": "2512.4",
+   "label": "software developer",
+   "alt_labels": [
+    "application developer",
+    "application programmer",
+    "application software developer",
+    "applications engineer",
+    "battery software developer",
+    "developer of software",
+    "electric vehicle software development engineer",
+    "programmer",
+    "soft developer",
+    "software developers",
+    "software engineer",
+    "software specialist",
+    "solutions developer"
+   ],
+   "description": "Software developers implement or program all kinds of software systems based on specifications and designs by using programming languages, tools, and platforms.",
+   "isco_groups": [
+    {
+     "uri": "http://data.europa.eu/esco/isco/C2512",
+     "code": "2512",
+     "title": "Software developers"
+    }
+   ],
+   "essential_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/04fe962b-4017-4eb7-9139-7d69b6922bc9",
+     "title": "use an application-specific interface",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0b0335f3-0aa1-491e-895e-81fc8774a300",
+     "title": "develop automated migration methods",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0e0c9c11-b39e-43cf-ba95-2fe646f5de64",
+     "title": "identify customer requirements",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/172020d1-e151-445b-8173-e2a5fb16fe51",
+     "title": "utilise computer-aided software engineering tools",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/209a5498-3449-4689-8ed9-bd08cab4fd78",
+     "title": "engineering principles",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+     "title": "computer programming",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2522a6ce-3202-4ac8-9f5b-b9cb5a3a83a1",
+     "title": "debug software",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2b7a79e5-84d8-4880-be66-3d9bb05bea17",
+     "title": "use software design patterns",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4fabca9a-7435-4f33-b1da-3cdb00340fdc",
+     "title": "perform scientific research",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/541561bc-510c-4a99-881c-2d8bf5a85462",
+     "title": "use technical drawing software",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/59ea80e1-463a-4dba-82c6-d0b6d577d532",
+     "title": "technical drawings",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6014921e-1d25-4039-adc2-04852d61880e",
+     "title": "ICT debugging tools",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6a899482-8bcf-40ca-ae67-579a1cc467ab",
+     "title": "manage engineering project",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388",
+     "title": "project management",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/72a74f69-5cf1-43c5-99b9-62a444578919",
+     "title": "engineering processes",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/797a4416-0b8d-44f3-8fcd-eb10bd0be6b4",
+     "title": "develop software prototype",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8b94aa1e-89c9-459d-b3b4-1dfab8dec2df",
+     "title": "use software libraries",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/901105f8-3a08-453e-b1dc-23619e317fd3",
+     "title": "create flowchart diagram",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde",
+     "title": "integrated development environment software",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f",
+     "title": "tools for software configuration management",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/be48353d-25c7-4f86-bea9-7b9e248fbc6e",
+     "title": "interpret technical requirements",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d9e5349e-8791-49c2-8ba4-839fdd1606c2",
+     "title": "define technical requirements",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f28617ad-afdd-4041-814c-216153a38998",
+     "title": "analyse software specifications",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f84a433f-34f1-4083-b0a3-24802623509c",
+     "title": "web services",
+     "skillType": "knowledge"
+    }
+   ],
+   "optional_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/000f1d3d-220f-4789-9c0a-cc742521fb02",
+     "title": "Haskell",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/013441c1-1f13-47e9-80c4-9a53e8e1bc05",
+     "title": "KDevelop",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/020918ef-4b55-47c1-8430-ab7b8f6a7377",
+     "title": "migrate existing data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/034c29fa-c3ba-45ea-b8f3-bf8e3705e386",
+     "title": "Erlang",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/04f1b938-d4d4-4cb1-a863-982af76b9d93",
+     "title": "SAS language",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0ccdfe98-f845-4598-84a1-3dca66e9d9a3",
+     "title": "Ruby (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0cd6dcf1-5778-42a5-b685-4d01ae4a4871",
+     "title": "Common Lisp",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0d168770-4d9c-4096-b048-a6577818d306",
+     "title": "Apache Maven",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0de61385-de6d-4146-ba32-1cc1bc102220",
+     "title": "Lisp",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0fb753a1-2ef2-4429-84d2-ecb2b24daf7a",
+     "title": "Apache Tomcat",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413",
+     "title": "Visual Basic",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1774bd31-8893-44cf-9498-7e3d95508419",
+     "title": "screen reader",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/17924c75-45f4-4593-afac-eea0d51f04b5",
+     "title": "defence standard procedures",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+     "title": "Java (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1de3942b-99d8-41e8-9ef0-fbc9e9f6307b",
+     "title": "Drupal",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/24c200e5-be20-4370-a137-ab53797f3a17",
+     "title": "software frameworks",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/25b291b5-8245-4d9d-b391-86a8a31d7109",
+     "title": "use concurrent programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2bde42ae-e776-41c1-9ded-b07b30bfe985",
+     "title": "Prolog (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+     "title": "use logic programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/300d432b-f457-4cd3-9cb1-1858c7d14954",
+     "title": "OpenEdge Advanced Business Language",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/38716afc-a93b-44ab-96cc-2ecf67edcf32",
+     "title": "do cloud refactoring",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3c2e6f38-42c1-46ec-b782-5854b2db330d",
+     "title": "blockchain openness",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7",
+     "title": "JavaScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/401eb8d8-6daa-4f8b-90ad-60afc71eb4f8",
+     "title": "Perl",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/42ed3bfb-1a01-4c8b-9758-fc6438865734",
+     "title": "Smalltalk (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+     "title": "PHP",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/438ff259-d086-4004-acda-1ec3e1631bc6",
+     "title": "software anomalies",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/449d119b-2d66-43a9-9230-7d27f16afbb6",
+     "title": "Xcode",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/47b9bbcf-356c-4782-83a4-7f5a1b2b51a3",
+     "title": "Assembly (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+     "title": "C#",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b",
+     "title": "R",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/52cf3037-ab53-4806-85ed-7fd21ea7f6a1",
+     "title": "Groovy",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/56a7f561-1d55-43c9-9cd7-36a0a9bc6c50",
+     "title": "ASP.NET",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5898d99a-62a4-4e10-a2e3-0d815ce44248",
+     "title": "cyber attack counter-measures",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/58d7a289-dafd-4363-833f-d1dc4140885e",
+     "title": "APL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+     "title": "SQL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+     "title": "use object-oriented programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5be3d306-6cf1-4b49-aa1d-01651dd4ba4c",
+     "title": "object-oriented modelling",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6417a4cc-6f61-4459-a114-761a7fa0279d",
+     "title": "Puppet (tools for software configuration management)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/65e58886-bd1e-4c5b-8ca5-8d9b353c8aa1",
+     "title": "data visualisation software",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/670f8eea-f25b-4c3f-97ef-a4729d4c63d6",
+     "title": "smart contract",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/69f0167e-75d9-46cf-847f-72a592880ebb",
+     "title": "STAF",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6b6a9252-2ed7-4862-a02f-1578f4a532ea",
+     "title": "Eclipse (integrated development environment software)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6d289e8b-2cc1-4eda-ab1f-ad1090ef98f0",
+     "title": "WordPress",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6f8a40d6-f9ce-43ec-a72f-d4213a53f3ed",
+     "title": "Ansible",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/71746a0b-e58d-4dc4-ad03-bd84082eae21",
+     "title": "collect customer feedback on applications",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/75f839c2-fd9a-4ad3-8921-6e734608568d",
+     "title": "use query languages",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c",
+     "title": "NoSQL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7814e88f-c133-4c3b-b27f-857afa145d42",
+     "title": "ICT security legislation",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7d10fcb2-b368-48ab-996b-7c9fafcf68ed",
+     "title": "use automatic programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8369c2d6-c100-4cf6-bd83-9668d8678433",
+     "title": "utilise machine learning",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8369ede5-4200-4a44-be2e-bc60ef959259",
+     "title": "Microsoft Visual C++",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68",
+     "title": "TypeScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e",
+     "title": "World Wide Web Consortium standards",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8764d4b1-e069-44f2-8baa-fb1eee1850ec",
+     "title": "Oracle Application Development Framework",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8c4c49d4-9708-433f-8ca7-bf2c5211ee49",
+     "title": "develop creative ideas",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8c88d336-c249-4537-b26e-d679a85c4b9b",
+     "title": "Ajax Framework",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9035afc4-5317-455d-ab60-f32e2ecc6bfc",
+     "title": "blockchain platforms",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/993b1e23-f2de-4bd8-b33f-f86dde1c8e9d",
+     "title": "CoffeeScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9973a5a2-7822-4161-99e9-95c781eb63f8",
+     "title": "Objective-C",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9b9de2a4-d8af-4a7b-933a-a8334ae60067",
+     "title": "JavaScript Framework",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a4d336a6-9ffd-402a-91cc-f359716ba4e0",
+     "title": "ML (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a4e31589-3632-4926-91d0-15b889c90b9b",
+     "title": "IBM WebSphere",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/af7ae54f-4649-4c16-87c7-59ba41d4d57f",
+     "title": "SPARK",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b4dc6e4f-dc7d-445f-8ce2-d7b9d225e282",
+     "title": "AJAX",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b633eb55-8f1f-4ae6-ab4c-2022ffe2cb7f",
+     "title": "C++",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ba1b0441-a6b8-4e57-8ccc-871012f63e42",
+     "title": "trading software",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/bb99af26-71ff-4dca-bde7-1eb1f6194426",
+     "title": "SAP R3",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/be80acfc-b6f2-4411-9b8d-b19d9cd2556a",
+     "title": "Swift (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c3a03c5a-c260-4c26-9b9a-873abb396f4d",
+     "title": "MATLAB",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c7451027-8249-405a-bb1b-342ff0f3fb3b",
+     "title": "Salt (tools for software configuration management)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+     "title": "Python (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d31fab87-2a7d-485c-b699-2901ca294b15",
+     "title": "use functional programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d56fc2b5-4b0a-4e7e-9bde-a33736f6ff18",
+     "title": "Scratch (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/dcdd5ddf-82a6-4ac3-8edc-d4b23cae9a88",
+     "title": "VBScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/def007fa-5fed-4a5f-91a2-b0d7e3db1be1",
+     "title": "COBOL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e8b89eb6-51e8-4c3a-babb-88b2e110376b",
+     "title": "Pascal (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/eb0e5615-1575-4a86-a1a2-7d39595033c5",
+     "title": "ABAP",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ed8de897-adbe-4f0e-b4d2-534953e64c72",
+     "title": "integrate system components",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f049d050-12da-4e40-813a-2b5eb6df6b51",
+     "title": "Internet of Things",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f47a1998-0beb-43be-9f46-380aa4d183da",
+     "title": "Jenkins (tools for software configuration management)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f5308e60-d763-4ead-be95-88c96fb3e02b",
+     "title": "adapt to changes in technological development plans",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fd33c66c-70c4-40e6-b87c-5495bd3bf26e",
+     "title": "design user interface",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ffddfc7c-a9dd-449f-9e96-882dc447c8b6",
+     "title": "Scala",
+     "skillType": "knowledge"
+    }
+   ],
+   "version": "v1.2.1",
+   "retrieved_at": "2026-11-30T07:38:00.182Z",
+   "source_url": "https://ec.europa.eu/esco/api/resource/occupation?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2Ff2b15a0e-e65a-438a-affb-29b9d50b77d1&language=en&selectedVersion=v1.2.1"
+  },
+  {
+   "scheme": "esco_occupation",
+   "uri": "http://data.europa.eu/esco/occupation/a7c1d23d-aeca-4bee-9a08-5993ed98b135",
+   "code": "2511.15",
+   "label": "ICT system developer",
+   "alt_labels": [
+    "ICT system developers",
+    "ICT systems developer",
+    "ICT systems developers",
+    "IT system developer",
+    "chief ICT system developer",
+    "component developer",
+    "system developer",
+    "system software developer",
+    "systems developer",
+    "systems programmer"
+   ],
+   "description": "ICT system developers maintain, audit and improve organisational support systems. They use existing or new technologies to meet particular needs. They test both hardware and software system components, diagnose and resolve system faults.",
+   "isco_groups": [
+    {
+     "uri": "http://data.europa.eu/esco/isco/C2511",
+     "code": "2511",
+     "title": "Systems analysts"
+    }
+   ],
+   "essential_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/020918ef-4b55-47c1-8430-ab7b8f6a7377",
+     "title": "migrate existing data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/04fe962b-4017-4eb7-9139-7d69b6922bc9",
+     "title": "use an application-specific interface",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0b0335f3-0aa1-491e-895e-81fc8774a300",
+     "title": "develop automated migration methods",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/20c920d4-7ff7-4676-ba61-3f04490d9416",
+     "title": "keep up with the latest information systems solutions",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+     "title": "computer programming",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2522a6ce-3202-4ac8-9f5b-b9cb5a3a83a1",
+     "title": "debug software",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2b7a79e5-84d8-4880-be66-3d9bb05bea17",
+     "title": "use software design patterns",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/397da142-ab35-48fe-b154-7c38f447adfb",
+     "title": "digital systems",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6014921e-1d25-4039-adc2-04852d61880e",
+     "title": "ICT debugging tools",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6fa1c2c0-a012-4ca0-9642-e01569ba322c",
+     "title": "ICT system integration",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/71746a0b-e58d-4dc4-ad03-bd84082eae21",
+     "title": "collect customer feedback on applications",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/797a4416-0b8d-44f3-8fcd-eb10bd0be6b4",
+     "title": "develop software prototype",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/85c11255-469f-41bd-a6d1-382bc4a87783",
+     "title": "interpret technical texts",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8b94aa1e-89c9-459d-b3b4-1dfab8dec2df",
+     "title": "use software libraries",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/901105f8-3a08-453e-b1dc-23619e317fd3",
+     "title": "create flowchart diagram",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde",
+     "title": "integrated development environment software",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f",
+     "title": "tools for software configuration management",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9e06bac6-6b91-48ca-8b7d-c1f48cdecd7c",
+     "title": "solve ICT system problems",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b105ec9b-0857-41d6-8d07-a83e58b73d90",
+     "title": "ICT system programming",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f28617ad-afdd-4041-814c-216153a38998",
+     "title": "analyse software specifications",
+     "skillType": "skill"
+    }
+   ],
+   "optional_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/000f1d3d-220f-4789-9c0a-cc742521fb02",
+     "title": "Haskell",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/013441c1-1f13-47e9-80c4-9a53e8e1bc05",
+     "title": "KDevelop",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/04f1b938-d4d4-4cb1-a863-982af76b9d93",
+     "title": "SAS language",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0a52bed5-fd29-45fb-aba6-e32bccfda1c1",
+     "title": "plan migration to cloud",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0ccdfe98-f845-4598-84a1-3dca66e9d9a3",
+     "title": "Ruby (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0cd6dcf1-5778-42a5-b685-4d01ae4a4871",
+     "title": "Common Lisp",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0d168770-4d9c-4096-b048-a6577818d306",
+     "title": "Apache Maven",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0de61385-de6d-4146-ba32-1cc1bc102220",
+     "title": "Lisp",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/11430d93-c835-48ed-8e70-285fa69c9ae6",
+     "title": "design cloud architecture",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413",
+     "title": "Visual Basic",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/172020d1-e151-445b-8173-e2a5fb16fe51",
+     "title": "utilise computer-aided software engineering tools",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/17924c75-45f4-4593-afac-eea0d51f04b5",
+     "title": "defence standard procedures",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+     "title": "Java (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/25b291b5-8245-4d9d-b391-86a8a31d7109",
+     "title": "use concurrent programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2bde42ae-e776-41c1-9ded-b07b30bfe985",
+     "title": "Prolog (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+     "title": "use logic programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/300d432b-f457-4cd3-9cb1-1858c7d14954",
+     "title": "OpenEdge Advanced Business Language",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3c2e6f38-42c1-46ec-b782-5854b2db330d",
+     "title": "blockchain openness",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7",
+     "title": "JavaScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/401eb8d8-6daa-4f8b-90ad-60afc71eb4f8",
+     "title": "Perl",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+     "title": "PHP",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/438ff259-d086-4004-acda-1ec3e1631bc6",
+     "title": "software anomalies",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/449d119b-2d66-43a9-9230-7d27f16afbb6",
+     "title": "Xcode",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/47b9bbcf-356c-4782-83a4-7f5a1b2b51a3",
+     "title": "Assembly (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+     "title": "C#",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/501537a7-9d63-491d-ae02-09f04767ff1e",
+     "title": "attack vectors",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b",
+     "title": "R",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/52cf3037-ab53-4806-85ed-7fd21ea7f6a1",
+     "title": "Groovy",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/56a7f561-1d55-43c9-9cd7-36a0a9bc6c50",
+     "title": "ASP.NET",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/58d7a289-dafd-4363-833f-d1dc4140885e",
+     "title": "APL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+     "title": "use object-oriented programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5be3d306-6cf1-4b49-aa1d-01651dd4ba4c",
+     "title": "object-oriented modelling",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6417a4cc-6f61-4459-a114-761a7fa0279d",
+     "title": "Puppet (tools for software configuration management)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/670f8eea-f25b-4c3f-97ef-a4729d4c63d6",
+     "title": "smart contract",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/69f0167e-75d9-46cf-847f-72a592880ebb",
+     "title": "STAF",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6b643893-0a1f-4f6c-83a1-e7eef75849b9",
+     "title": "develop with cloud services",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6b6a9252-2ed7-4862-a02f-1578f4a532ea",
+     "title": "Eclipse (integrated development environment software)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6c08403c-a5bb-4868-b8c2-b7d039c0e511",
+     "title": "design database scheme",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6f1edc19-191f-4ba5-a048-ee69aff05bab",
+     "title": "security engineering",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6f8a40d6-f9ce-43ec-a72f-d4213a53f3ed",
+     "title": "Ansible",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/75f839c2-fd9a-4ad3-8921-6e734608568d",
+     "title": "use query languages",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7814e88f-c133-4c3b-b27f-857afa145d42",
+     "title": "ICT security legislation",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7d10fcb2-b368-48ab-996b-7c9fafcf68ed",
+     "title": "use automatic programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8369ede5-4200-4a44-be2e-bc60ef959259",
+     "title": "Microsoft Visual C++",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/84f583f4-f32a-4202-9b92-e25f0c978410",
+     "title": "core banking software",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68",
+     "title": "TypeScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e",
+     "title": "World Wide Web Consortium standards",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8c4c49d4-9708-433f-8ca7-bf2c5211ee49",
+     "title": "develop creative ideas",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9035afc4-5317-455d-ab60-f32e2ecc6bfc",
+     "title": "blockchain platforms",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9190d87f-9792-42e0-bb7f-64294a656bcd",
+     "title": "monitor system performance",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9973a5a2-7822-4161-99e9-95c781eb63f8",
+     "title": "Objective-C",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a4d336a6-9ffd-402a-91cc-f359716ba4e0",
+     "title": "ML (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b4dc6e4f-dc7d-445f-8ce2-d7b9d225e282",
+     "title": "AJAX",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b633eb55-8f1f-4ae6-ab4c-2022ffe2cb7f",
+     "title": "C++",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/bb2b4485-2bad-402f-8517-44bf7d9afff4",
+     "title": "implement anti-virus software",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/bb99af26-71ff-4dca-bde7-1eb1f6194426",
+     "title": "SAP R3",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/be80acfc-b6f2-4411-9b8d-b19d9cd2556a",
+     "title": "Swift (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c3a03c5a-c260-4c26-9b9a-873abb396f4d",
+     "title": "MATLAB",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c7451027-8249-405a-bb1b-342ff0f3fb3b",
+     "title": "Salt (tools for software configuration management)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/cbe2c304-1e7d-489a-97d9-a7d3e37a9db6",
+     "title": "apply ICT systems theory",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+     "title": "Python (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/cdd8b6b2-2fd9-453c-8d62-8a1dc6efcd49",
+     "title": "systems theory",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ce8ae6ca-61d8-4174-b457-641de96cbff4",
+     "title": "automate cloud tasks",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d31fab87-2a7d-485c-b699-2901ca294b15",
+     "title": "use functional programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d56fc2b5-4b0a-4e7e-9bde-a33736f6ff18",
+     "title": "Scratch (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/dad7e408-162f-46a4-8567-db560e19e2fc",
+     "title": "identify ICT system weaknesses",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/dcdd5ddf-82a6-4ac3-8edc-d4b23cae9a88",
+     "title": "VBScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/def007fa-5fed-4a5f-91a2-b0d7e3db1be1",
+     "title": "COBOL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/dfff95c6-9758-4c04-a228-7eaa88dec6cd",
+     "title": "design for organisational complexity",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e8b89eb6-51e8-4c3a-babb-88b2e110376b",
+     "title": "Pascal (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ed8de897-adbe-4f0e-b4d2-534953e64c72",
+     "title": "integrate system components",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f049d050-12da-4e40-813a-2b5eb6df6b51",
+     "title": "Internet of Things",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f47a1998-0beb-43be-9f46-380aa4d183da",
+     "title": "Jenkins (tools for software configuration management)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f5308e60-d763-4ead-be95-88c96fb3e02b",
+     "title": "adapt to changes in technological development plans",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fae27053-8924-4bfd-b565-c9fe502044c9",
+     "title": "system design",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fd33c66c-70c4-40e6-b87c-5495bd3bf26e",
+     "title": "design user interface",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ffddfc7c-a9dd-449f-9e96-882dc447c8b6",
+     "title": "Scala",
+     "skillType": "knowledge"
+    }
+   ],
+   "version": "v1.2.1",
+   "retrieved_at": "2026-11-30T07:38:00.184Z",
+   "source_url": "https://ec.europa.eu/esco/api/resource/occupation?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2Fa7c1d23d-aeca-4bee-9a08-5993ed98b135&language=en&selectedVersion=v1.2.1"
+  },
+  {
+   "scheme": "esco_occupation",
+   "uri": "http://data.europa.eu/esco/occupation/b11e1742-5e28-4270-b081-b0193d85ee7d",
+   "code": "2521.3",
+   "label": "database developer",
+   "alt_labels": [
+    "data base developer",
+    "data base developers",
+    "database coder",
+    "database design specialist",
+    "database developers",
+    "database development engineer",
+    "database programmer"
+   ],
+   "description": "Database developers program, implement and coordinate changes to computer databases based on their expertise of database management systems.",
+   "isco_groups": [
+    {
+     "uri": "http://data.europa.eu/esco/isco/C2521",
+     "code": "2521",
+     "title": "Database designers and administrators"
+    }
+   ],
+   "essential_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/04fe962b-4017-4eb7-9139-7d69b6922bc9",
+     "title": "use an application-specific interface",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0e0c9c11-b39e-43cf-ba95-2fe646f5de64",
+     "title": "identify customer requirements",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4463a721-69f3-413d-8321-43e3af13a4f1",
+     "title": "use databases",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/64db87c7-2360-4e20-88d3-d222402e477c",
+     "title": "write database documentation",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/71746a0b-e58d-4dc4-ad03-bd84082eae21",
+     "title": "collect customer feedback on applications",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/85c11255-469f-41bd-a6d1-382bc4a87783",
+     "title": "interpret technical texts",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/86d2e2ea-1ba2-4aa6-b465-8a1f9abc81b8",
+     "title": "apply information security policies",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+     "title": "resource description framework query language",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9ba8fd27-275d-4bad-8c48-f668aa99a578",
+     "title": "balance database resources",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586",
+     "title": "query languages",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9d0d89be-bffa-4393-b6f6-8d05bea49051",
+     "title": "data extraction, transformation and loading tools",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9ef0f3a0-9ce2-4ef1-a987-0366b5cb2dbe",
+     "title": "database development tools",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a7f0fbe0-c546-4f30-8e41-34a58c64567e",
+     "title": "data storage",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+     "title": "database management systems",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c544a9f3-5945-4b54-afed-de0697852817",
+     "title": "report analysis results",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/cc7370dd-69fa-4c67-a96f-d4d135d38700",
+     "title": "data quality assessment",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/cf3e976d-2c3e-495c-a874-f9e8a66d3b48",
+     "title": "perform backups",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e207163b-7963-4c3e-9494-7a4bb000211b",
+     "title": "estimate duration of work",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e2fb1ee4-fbf9-4690-b677-3e6ff7cfdc48",
+     "title": "test ICT queries",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+     "title": "create data models",
+     "skillType": "skill"
+    }
+   ],
+   "optional_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/000f1d3d-220f-4789-9c0a-cc742521fb02",
+     "title": "Haskell",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/034c29fa-c3ba-45ea-b8f3-bf8e3705e386",
+     "title": "Erlang",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/03b9b491-fc9b-4868-914a-bf7cd47b5041",
+     "title": "create solutions to problems",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/04f1b938-d4d4-4cb1-a863-982af76b9d93",
+     "title": "SAS language",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0ccdfe98-f845-4598-84a1-3dca66e9d9a3",
+     "title": "Ruby (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0cd6dcf1-5778-42a5-b685-4d01ae4a4871",
+     "title": "Common Lisp",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0de61385-de6d-4146-ba32-1cc1bc102220",
+     "title": "Lisp",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0f00f63f-3ab4-4057-b92f-500584b51757",
+     "title": "Informatica PowerCenter",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413",
+     "title": "Visual Basic",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/14fdac88-6d4a-4e47-9df5-02c6d1e86fdd",
+     "title": "IBM InfoSphere DataStage",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1973c966-f236-40c9-b2d4-5d71a89019be",
+     "title": "use spreadsheets software",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+     "title": "Java (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1b7c716e-af95-4cda-a42f-6479c8b139f5",
+     "title": "MDX",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+     "title": "computer programming",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/23900e3d-06fa-424c-a5dc-c0ea42edde1e",
+     "title": "Oracle Warehouse Builder",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2b7a79e5-84d8-4880-be66-3d9bb05bea17",
+     "title": "use software design patterns",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2bde42ae-e776-41c1-9ded-b07b30bfe985",
+     "title": "Prolog (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/300d432b-f457-4cd3-9cb1-1858c7d14954",
+     "title": "OpenEdge Advanced Business Language",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/31c69100-b612-4a61-8db5-fd314318854c",
+     "title": "execute analytical mathematical calculations",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3af687cb-8c7a-46ea-a730-32dbaed040c6",
+     "title": "Oracle Data Integrator",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7",
+     "title": "JavaScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3cee858e-79e8-4a4b-b99f-93c7f735d58b",
+     "title": "DB2",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3d03c40c-1b83-4793-8902-2523f40af59e",
+     "title": "Microsoft Access",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3f4dab51-572b-4e2c-85ef-3b4c3f7094e1",
+     "title": "XQuery",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/401eb8d8-6daa-4f8b-90ad-60afc71eb4f8",
+     "title": "Perl",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/41bf7ede-fc84-4a57-8c89-b548d11b0ba1",
+     "title": "manage business knowledge",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4216e465-7baa-4884-a241-54b197bb9278",
+     "title": "perform data mining",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/42c3287f-5e50-4559-a2d1-2000c70e0aab",
+     "title": "Pentaho Data Integration",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/42ed3bfb-1a01-4c8b-9758-fc6438865734",
+     "title": "Smalltalk (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+     "title": "PHP",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/43ec6db6-33f7-449b-a566-5779a7e8997a",
+     "title": "OpenEdge Database",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/47b9bbcf-356c-4782-83a4-7f5a1b2b51a3",
+     "title": "Assembly (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/48db96bf-3314-45c6-bad8-fdb6e20e5639",
+     "title": "data engineering",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4959697d-3a24-4f46-af0c-b752318e6c54",
+     "title": "ObjectStore",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+     "title": "C#",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4da171e5-779c-4983-a76f-91c16751e99f",
+     "title": "MySQL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4e6d2538-a48e-48a7-8dad-14b067cfcb8b",
+     "title": "TripleStore",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b",
+     "title": "R",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/52cf3037-ab53-4806-85ed-7fd21ea7f6a1",
+     "title": "Groovy",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/56a7f561-1d55-43c9-9cd7-36a0a9bc6c50",
+     "title": "ASP.NET",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/58d7a289-dafd-4363-833f-d1dc4140885e",
+     "title": "APL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+     "title": "SQL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5da8018b-ae85-4cde-ad93-0394369018f3",
+     "title": "SPARQL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/611ed16b-99bf-4840-9cab-f55d1d286e0a",
+     "title": "store digital data and systems",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6d289e8b-2cc1-4eda-ab1f-ad1090ef98f0",
+     "title": "WordPress",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6f7512ab-d46d-402a-8c30-a8878d7c1f88",
+     "title": "SQL Server Integration Services",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/75f839c2-fd9a-4ad3-8921-6e734608568d",
+     "title": "use query languages",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7e1f9657-ab4e-407c-842f-b846197060e3",
+     "title": "execute ICT audits",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/81b082fb-9a00-4660-976a-10c985979100",
+     "title": "IBM InfoSphere Information Server",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/82de2df7-0d6c-42b1-94ac-b3e9a029e917",
+     "title": "use back-up and recovery tools",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8369ede5-4200-4a44-be2e-bc60ef959259",
+     "title": "Microsoft Visual C++",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/84251cb1-babf-4d17-a3cd-baa642c24c8d",
+     "title": "IBM Informix",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68",
+     "title": "TypeScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8764d4b1-e069-44f2-8baa-fb1eee1850ec",
+     "title": "Oracle Application Development Framework",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8c88d336-c249-4537-b26e-d679a85c4b9b",
+     "title": "Ajax Framework",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+     "title": "execute software tests",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/97bdd757-29d4-4126-92a6-07608825aa3b",
+     "title": "QlikView Expressor",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/993b1e23-f2de-4bd8-b33f-f86dde1c8e9d",
+     "title": "CoffeeScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9973a5a2-7822-4161-99e9-95c781eb63f8",
+     "title": "Objective-C",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9b9de2a4-d8af-4a7b-933a-a8334ae60067",
+     "title": "JavaScript Framework",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a4d336a6-9ffd-402a-91cc-f359716ba4e0",
+     "title": "ML (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a57a54b6-2f2e-43e4-9621-b52f4a63cb08",
+     "title": "LDAP",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a8d07b5a-c1a1-42c6-9d53-db9c7a2ca996",
+     "title": "PostgreSQL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b4dc6e4f-dc7d-445f-8ce2-d7b9d225e282",
+     "title": "AJAX",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b633eb55-8f1f-4ae6-ab4c-2022ffe2cb7f",
+     "title": "C++",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b769f524-0f25-44d7-8538-5c46710a040e",
+     "title": "manage digital documents",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b8eb2517-37d8-43e6-9856-9c29d5c51fde",
+     "title": "Filemaker (database management systems)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b9f16465-56a9-426b-a047-0f9f1f95ec92",
+     "title": "address problems critically",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/bb99af26-71ff-4dca-bde7-1eb1f6194426",
+     "title": "SAP R3",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/be80acfc-b6f2-4411-9b8d-b19d9cd2556a",
+     "title": "Swift (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c062bab3-3ea0-4291-9220-a2d8fef4bead",
+     "title": "SQL Server",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c3a03c5a-c260-4c26-9b9a-873abb396f4d",
+     "title": "MATLAB",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c5ed451b-ef39-47a3-aee7-8f5be0aa8431",
+     "title": "CA Datacom/DB",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c7d24594-0c11-4b27-9039-fe0bb903da8e",
+     "title": "LINQ",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+     "title": "Python (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d0c6d77e-cb25-4770-bf77-2073fc5f7523",
+     "title": "ICT infrastructure",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d3286405-49f8-4e8a-8046-a4376b4e7963",
+     "title": "manage cloud data and storage",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d56fc2b5-4b0a-4e7e-9bde-a33736f6ff18",
+     "title": "Scratch (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d9eaf831-9348-4330-a83e-b7c099cdc8f6",
+     "title": "Teradata Database",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/dcdd5ddf-82a6-4ac3-8edc-d4b23cae9a88",
+     "title": "VBScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/de9f85ba-e77f-48fd-8c66-f5ebaf32d655",
+     "title": "Oracle Relational Database",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/def007fa-5fed-4a5f-91a2-b0d7e3db1be1",
+     "title": "COBOL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e043aeeb-78f5-4049-afbf-12bba52225bc",
+     "title": "hardware architectures",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e5a6e1e0-1b07-4432-83ba-77d593b2cb47",
+     "title": "SAS Data Management",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e819cc1e-09d9-47f2-b418-93972852daef",
+     "title": "MarkLogic",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e8b89eb6-51e8-4c3a-babb-88b2e110376b",
+     "title": "Pascal (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ea412de3-9d7a-4943-8d8c-c6d3c7495d0e",
+     "title": "execute integration testing",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/eb0e5615-1575-4a86-a1a2-7d39595033c5",
+     "title": "ABAP",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ed8de897-adbe-4f0e-b4d2-534953e64c72",
+     "title": "integrate system components",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ee3b1553-2dc5-434b-8dcf-4ae3a40b3a48",
+     "title": "verify formal ICT specifications",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f597f772-24d3-4cec-813c-cf5a7027c794",
+     "title": "N1QL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f88002a8-6355-4d33-9496-285c166ff375",
+     "title": "ICT power consumption",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f8e3425c-fe44-4ffb-bafe-0e20d91dadf4",
+     "title": "SAP Data Services",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fdf15b35-9028-4acb-bfd2-43f00a015cd9",
+     "title": "use personal organization software",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fe1c2b32-7fe9-4668-affa-07ff658a68cf",
+     "title": "identify ICT security risks",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ffddfc7c-a9dd-449f-9e96-882dc447c8b6",
+     "title": "Scala",
+     "skillType": "knowledge"
+    }
+   ],
+   "version": "v1.2.1",
+   "retrieved_at": "2026-11-30T07:38:00.188Z",
+   "source_url": "https://ec.europa.eu/esco/api/resource/occupation?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2Fb11e1742-5e28-4270-b081-b0193d85ee7d&language=en&selectedVersion=v1.2.1"
+  },
+  {
+   "scheme": "esco_occupation",
+   "uri": "http://data.europa.eu/esco/occupation/c40a2919-48a9-40ea-b506-1f34f693496d",
+   "code": "2513.5",
+   "label": "web developer",
+   "alt_labels": [
+    "web application developer",
+    "web developers",
+    "web engineer",
+    "web programmer",
+    "web specialist"
+   ],
+   "description": "Web developers develop, implement and document web-accessible software based on the designs provided. They align the client's web presence with its business strategy, troubleshoot software problems and issues and look for ways to improve the application.",
+   "isco_groups": [
+    {
+     "uri": "http://data.europa.eu/esco/isco/C2513",
+     "code": "2513",
+     "title": "Web and multimedia developers"
+    }
+   ],
+   "essential_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/04fe962b-4017-4eb7-9139-7d69b6922bc9",
+     "title": "use an application-specific interface",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/071233c4-ad2b-4f50-b79f-768d2231163e",
+     "title": "domain name service",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0af062de-eb43-41e9-9b96-249e2cd22d26",
+     "title": "use markup languages",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/16a00c69-9c74-4c37-96d7-6301d285e5ce",
+     "title": "use e-services",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+     "title": "computer programming",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2522a6ce-3202-4ac8-9f5b-b9cb5a3a83a1",
+     "title": "debug software",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2b7a79e5-84d8-4880-be66-3d9bb05bea17",
+     "title": "use software design patterns",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2d6d4784-0992-48e7-b100-22d7229b3f0a",
+     "title": "translate requirements into visual design",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5fd5c985-eaaa-47aa-8314-62359c54505a",
+     "title": "develop digital content",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6014921e-1d25-4039-adc2-04852d61880e",
+     "title": "ICT debugging tools",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/69bbd53f-fbb0-4476-b4b2-ef7844464e28",
+     "title": "web programming",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/71746a0b-e58d-4dc4-ad03-bd84082eae21",
+     "title": "collect customer feedback on applications",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/797a4416-0b8d-44f3-8fcd-eb10bd0be6b4",
+     "title": "develop software prototype",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/85c11255-469f-41bd-a6d1-382bc4a87783",
+     "title": "interpret technical texts",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e",
+     "title": "World Wide Web Consortium standards",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8b94aa1e-89c9-459d-b3b4-1dfab8dec2df",
+     "title": "use software libraries",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/901105f8-3a08-453e-b1dc-23619e317fd3",
+     "title": "create flowchart diagram",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde",
+     "title": "integrated development environment software",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/93e65de1-923c-437e-aa5b-e6002967ce71",
+     "title": "web based collaborative platforms",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f",
+     "title": "tools for software configuration management",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794",
+     "title": "style sheet languages",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c4b1f326-224a-420a-b8b3-814a8f13b6cb",
+     "title": "implement front-end website design",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d2adb565-a865-424d-aeb5-9fbcbf2afe2a",
+     "title": "Joomla",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e74f4f21-8d45-412c-b5c3-652e6167ee32",
+     "title": "content development processes",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f28617ad-afdd-4041-814c-216153a38998",
+     "title": "analyse software specifications",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f84a433f-34f1-4083-b0a3-24802623509c",
+     "title": "web services",
+     "skillType": "knowledge"
+    }
+   ],
+   "optional_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/000f1d3d-220f-4789-9c0a-cc742521fb02",
+     "title": "Haskell",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/013441c1-1f13-47e9-80c4-9a53e8e1bc05",
+     "title": "KDevelop",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/020918ef-4b55-47c1-8430-ab7b8f6a7377",
+     "title": "migrate existing data",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/034c29fa-c3ba-45ea-b8f3-bf8e3705e386",
+     "title": "Erlang",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/04f1b938-d4d4-4cb1-a863-982af76b9d93",
+     "title": "SAS language",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0ccdfe98-f845-4598-84a1-3dca66e9d9a3",
+     "title": "Ruby (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0cd6dcf1-5778-42a5-b685-4d01ae4a4871",
+     "title": "Common Lisp",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0d168770-4d9c-4096-b048-a6577818d306",
+     "title": "Apache Maven",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0de61385-de6d-4146-ba32-1cc1bc102220",
+     "title": "Lisp",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1110c92f-3059-445a-9436-0f4200d365f5",
+     "title": "Sass",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413",
+     "title": "Visual Basic",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/172020d1-e151-445b-8173-e2a5fb16fe51",
+     "title": "utilise computer-aided software engineering tools",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+     "title": "Java (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/234aeb8d-56c3-4531-9193-1c5e6a8d16cb",
+     "title": "use presentation software",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/25b291b5-8245-4d9d-b391-86a8a31d7109",
+     "title": "use concurrent programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/26fa7a33-a426-4cd5-9792-33bf668612e1",
+     "title": "LESS",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/29154735-107a-4daa-a050-537f7707f34e",
+     "title": "conduct content quality assurance",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2bde42ae-e776-41c1-9ded-b07b30bfe985",
+     "title": "Prolog (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+     "title": "use logic programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/300d432b-f457-4cd3-9cb1-1858c7d14954",
+     "title": "OpenEdge Advanced Business Language",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7",
+     "title": "JavaScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/401eb8d8-6daa-4f8b-90ad-60afc71eb4f8",
+     "title": "Perl",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/42ed3bfb-1a01-4c8b-9758-fc6438865734",
+     "title": "Smalltalk (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+     "title": "PHP",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/438ff259-d086-4004-acda-1ec3e1631bc6",
+     "title": "software anomalies",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/449d119b-2d66-43a9-9230-7d27f16afbb6",
+     "title": "Xcode",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/47b9bbcf-356c-4782-83a4-7f5a1b2b51a3",
+     "title": "Assembly (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+     "title": "C#",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b",
+     "title": "R",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/52cf3037-ab53-4806-85ed-7fd21ea7f6a1",
+     "title": "Groovy",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/56a7f561-1d55-43c9-9cd7-36a0a9bc6c50",
+     "title": "ASP.NET",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/58d7a289-dafd-4363-833f-d1dc4140885e",
+     "title": "APL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+     "title": "use object-oriented programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5be3d306-6cf1-4b49-aa1d-01651dd4ba4c",
+     "title": "object-oriented modelling",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5c66ce3a-658d-43b1-9d8d-0f39be6c0f2e",
+     "title": "WebCMS",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6417a4cc-6f61-4459-a114-761a7fa0279d",
+     "title": "Puppet (tools for software configuration management)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/69f0167e-75d9-46cf-847f-72a592880ebb",
+     "title": "STAF",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6b6a9252-2ed7-4862-a02f-1578f4a532ea",
+     "title": "Eclipse (integrated development environment software)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6d289e8b-2cc1-4eda-ab1f-ad1090ef98f0",
+     "title": "WordPress",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6f8a40d6-f9ce-43ec-a72f-d4213a53f3ed",
+     "title": "Ansible",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/75f839c2-fd9a-4ad3-8921-6e734608568d",
+     "title": "use query languages",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7814e88f-c133-4c3b-b27f-857afa145d42",
+     "title": "ICT security legislation",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7d10fcb2-b368-48ab-996b-7c9fafcf68ed",
+     "title": "use automatic programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/81633a44-f1db-4a01-a940-804c6905e330",
+     "title": "use word processing software",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8369ede5-4200-4a44-be2e-bc60ef959259",
+     "title": "Microsoft Visual C++",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68",
+     "title": "TypeScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8785ccda-6f9f-4cf3-9033-fda10653d0be",
+     "title": "JSSS",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8c4c49d4-9708-433f-8ca7-bf2c5211ee49",
+     "title": "develop creative ideas",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/902fb91c-3113-4004-9b4f-79aa86b638b7",
+     "title": "web application security threats",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/993b1e23-f2de-4bd8-b33f-f86dde1c8e9d",
+     "title": "CoffeeScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9973a5a2-7822-4161-99e9-95c781eb63f8",
+     "title": "Objective-C",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9b9de2a4-d8af-4a7b-933a-a8334ae60067",
+     "title": "JavaScript Framework",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a4d336a6-9ffd-402a-91cc-f359716ba4e0",
+     "title": "ML (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a4e31589-3632-4926-91d0-15b889c90b9b",
+     "title": "IBM WebSphere",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/abdc7ac8-151f-40c6-bc1a-1e9b4b073290",
+     "title": "augmented reality",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/af7ae54f-4649-4c16-87c7-59ba41d4d57f",
+     "title": "SPARK",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b16bcbcb-1d3f-42b3-a6a5-b91348a72b70",
+     "title": "WildFly",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b4dc6e4f-dc7d-445f-8ce2-d7b9d225e282",
+     "title": "AJAX",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b633eb55-8f1f-4ae6-ab4c-2022ffe2cb7f",
+     "title": "C++",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/bb2b4485-2bad-402f-8517-44bf7d9afff4",
+     "title": "implement anti-virus software",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/bb99af26-71ff-4dca-bde7-1eb1f6194426",
+     "title": "SAP R3",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/be80acfc-b6f2-4411-9b8d-b19d9cd2556a",
+     "title": "Swift (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c3a03c5a-c260-4c26-9b9a-873abb396f4d",
+     "title": "MATLAB",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c7451027-8249-405a-bb1b-342ff0f3fb3b",
+     "title": "Salt (tools for software configuration management)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+     "title": "Python (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d31fab87-2a7d-485c-b699-2901ca294b15",
+     "title": "use functional programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d56fc2b5-4b0a-4e7e-9bde-a33736f6ff18",
+     "title": "Scratch (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/dcdd5ddf-82a6-4ac3-8edc-d4b23cae9a88",
+     "title": "VBScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/def007fa-5fed-4a5f-91a2-b0d7e3db1be1",
+     "title": "COBOL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777",
+     "title": "CSS",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e8b89eb6-51e8-4c3a-babb-88b2e110376b",
+     "title": "Pascal (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e8d9ce55-7bc3-4f09-8412-0a393d4b5b96",
+     "title": "compose description for web elements",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/eb0e5615-1575-4a86-a1a2-7d39595033c5",
+     "title": "ABAP",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f47a1998-0beb-43be-9f46-380aa4d183da",
+     "title": "Jenkins (tools for software configuration management)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f5308e60-d763-4ead-be95-88c96fb3e02b",
+     "title": "adapt to changes in technological development plans",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fd33c66c-70c4-40e6-b87c-5495bd3bf26e",
+     "title": "design user interface",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ffddfc7c-a9dd-449f-9e96-882dc447c8b6",
+     "title": "Scala",
+     "skillType": "knowledge"
+    }
+   ],
+   "version": "v1.2.1",
+   "retrieved_at": "2026-11-30T07:38:00.190Z",
+   "source_url": "https://ec.europa.eu/esco/api/resource/occupation?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2Fc40a2919-48a9-40ea-b506-1f34f693496d&language=en&selectedVersion=v1.2.1"
+  },
+  {
+   "scheme": "esco_occupation",
+   "uri": "http://data.europa.eu/esco/occupation/866c7813-2c03-47d7-9bdc-192cfbace57c",
+   "code": "2512.5",
+   "label": "user interface developer",
+   "alt_labels": [
+    "UI developer",
+    "UI developers",
+    "UI programmer",
+    "front end developer",
+    "user interface developers",
+    "user interface engineer"
+   ],
+   "description": "User interface developers implement, code, document and maintain the interface of a software system by using front-end development technologies.",
+   "isco_groups": [
+    {
+     "uri": "http://data.europa.eu/esco/isco/C2512",
+     "code": "2512",
+     "title": "Software developers"
+    }
+   ],
+   "essential_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/04fe962b-4017-4eb7-9139-7d69b6922bc9",
+     "title": "use an application-specific interface",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1019423b-3368-4f83-b24f-19e5fa23e816",
+     "title": "software UI design patterns",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+     "title": "computer programming",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2b7a79e5-84d8-4880-be66-3d9bb05bea17",
+     "title": "use software design patterns",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/69bbd53f-fbb0-4476-b4b2-ef7844464e28",
+     "title": "web programming",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7364cc39-b9c0-449f-9416-57723e2fd9c4",
+     "title": "use methodologies for user-centered design",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/797a4416-0b8d-44f3-8fcd-eb10bd0be6b4",
+     "title": "develop software prototype",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/85c11255-469f-41bd-a6d1-382bc4a87783",
+     "title": "interpret technical texts",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e",
+     "title": "World Wide Web Consortium standards",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8b94aa1e-89c9-459d-b3b4-1dfab8dec2df",
+     "title": "use software libraries",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde",
+     "title": "integrated development environment software",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a71577b2-7550-4222-88ee-dcbd2d881516",
+     "title": "graphics editor software",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794",
+     "title": "style sheet languages",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f058bf62-70d1-4f5e-be2a-8b26fac24a96",
+     "title": "design graphics",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f28617ad-afdd-4041-814c-216153a38998",
+     "title": "analyse software specifications",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fc4fcb4b-993f-4f2c-b158-c2171ec18ed8",
+     "title": "draw design sketches",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/fd33c66c-70c4-40e6-b87c-5495bd3bf26e",
+     "title": "design user interface",
+     "skillType": "skill"
+    }
+   ],
+   "optional_skills": [
+    {
+     "uri": "http://data.europa.eu/esco/skill/000f1d3d-220f-4789-9c0a-cc742521fb02",
+     "title": "Haskell",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/013441c1-1f13-47e9-80c4-9a53e8e1bc05",
+     "title": "KDevelop",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/034c29fa-c3ba-45ea-b8f3-bf8e3705e386",
+     "title": "Erlang",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/04f1b938-d4d4-4cb1-a863-982af76b9d93",
+     "title": "SAS language",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0af062de-eb43-41e9-9b96-249e2cd22d26",
+     "title": "use markup languages",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0ccdfe98-f845-4598-84a1-3dca66e9d9a3",
+     "title": "Ruby (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0cd6dcf1-5778-42a5-b685-4d01ae4a4871",
+     "title": "Common Lisp",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0d168770-4d9c-4096-b048-a6577818d306",
+     "title": "Apache Maven",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/0de61385-de6d-4146-ba32-1cc1bc102220",
+     "title": "Lisp",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1110c92f-3059-445a-9436-0f4200d365f5",
+     "title": "Sass",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/12274664-b642-4945-b88f-d7787dc3c9dd",
+     "title": "design interaction model",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413",
+     "title": "Visual Basic",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/14ced458-5f4b-495f-bd3d-9c240614bda0",
+     "title": "Adobe Photoshop",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/172020d1-e151-445b-8173-e2a5fb16fe51",
+     "title": "utilise computer-aided software engineering tools",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1774bd31-8893-44cf-9498-7e3d95508419",
+     "title": "screen reader",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+     "title": "Java (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/1de3942b-99d8-41e8-9ef0-fbc9e9f6307b",
+     "title": "Drupal",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2522a6ce-3202-4ac8-9f5b-b9cb5a3a83a1",
+     "title": "debug software",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/25b291b5-8245-4d9d-b391-86a8a31d7109",
+     "title": "use concurrent programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/26fa7a33-a426-4cd5-9792-33bf668612e1",
+     "title": "LESS",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/27b913f0-3c52-448b-ad27-fc6ef08fb326",
+     "title": "Adobe Illustrator",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2bde42ae-e776-41c1-9ded-b07b30bfe985",
+     "title": "Prolog (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+     "title": "use logic programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/300d432b-f457-4cd3-9cb1-1858c7d14954",
+     "title": "OpenEdge Advanced Business Language",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7",
+     "title": "JavaScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/401eb8d8-6daa-4f8b-90ad-60afc71eb4f8",
+     "title": "Perl",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/42ed3bfb-1a01-4c8b-9758-fc6438865734",
+     "title": "Smalltalk (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+     "title": "PHP",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/449d119b-2d66-43a9-9230-7d27f16afbb6",
+     "title": "Xcode",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/47b9bbcf-356c-4782-83a4-7f5a1b2b51a3",
+     "title": "Assembly (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4a466c62-db7d-4905-9a41-f23214810acb",
+     "title": "GIMP (graphics editor software)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+     "title": "C#",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b",
+     "title": "R",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/52cf3037-ab53-4806-85ed-7fd21ea7f6a1",
+     "title": "Groovy",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/56a7f561-1d55-43c9-9cd7-36a0a9bc6c50",
+     "title": "ASP.NET",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/58d7a289-dafd-4363-833f-d1dc4140885e",
+     "title": "APL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+     "title": "use object-oriented programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/5ef0c719-5bcb-49f8-b8eb-824388225333",
+     "title": "use scripting programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6014921e-1d25-4039-adc2-04852d61880e",
+     "title": "ICT debugging tools",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6417a4cc-6f61-4459-a114-761a7fa0279d",
+     "title": "Puppet (tools for software configuration management)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/69f0167e-75d9-46cf-847f-72a592880ebb",
+     "title": "STAF",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6b3afb82-c4ea-4f14-be54-a757fb762663",
+     "title": "Vagrant",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6b6a9252-2ed7-4862-a02f-1578f4a532ea",
+     "title": "Eclipse (integrated development environment software)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6d289e8b-2cc1-4eda-ab1f-ad1090ef98f0",
+     "title": "WordPress",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/6f8a40d6-f9ce-43ec-a72f-d4213a53f3ed",
+     "title": "Ansible",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/75f839c2-fd9a-4ad3-8921-6e734608568d",
+     "title": "use query languages",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c",
+     "title": "NoSQL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/7d10fcb2-b368-48ab-996b-7c9fafcf68ed",
+     "title": "use automatic programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8369ede5-4200-4a44-be2e-bc60ef959259",
+     "title": "Microsoft Visual C++",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/85038d57-1fdd-40de-b908-2c005545a8c3",
+     "title": "SketchBook Pro",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68",
+     "title": "TypeScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/86f7126d-97fd-4da5-be96-d1cf6ecd54e6",
+     "title": "Microsoft Visio",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8785ccda-6f9f-4cf3-9033-fda10653d0be",
+     "title": "JSSS",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/8c88d336-c249-4537-b26e-d679a85c4b9b",
+     "title": "Ajax Framework",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/901105f8-3a08-453e-b1dc-23619e317fd3",
+     "title": "create flowchart diagram",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9136cbf1-7916-4f1c-bc9a-0318ee1d6016",
+     "title": "human-computer interaction",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/94dd823c-148e-4614-a6e8-99249b16357d",
+     "title": "ICT project management",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/993b1e23-f2de-4bd8-b33f-f86dde1c8e9d",
+     "title": "CoffeeScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9973a5a2-7822-4161-99e9-95c781eb63f8",
+     "title": "Objective-C",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9b9de2a4-d8af-4a7b-933a-a8334ae60067",
+     "title": "JavaScript Framework",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f",
+     "title": "tools for software configuration management",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/a4d336a6-9ffd-402a-91cc-f359716ba4e0",
+     "title": "ML (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/abdc7ac8-151f-40c6-bc1a-1e9b4b073290",
+     "title": "augmented reality",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b0ac313d-de44-4344-ada6-76d2177b6d92",
+     "title": "Synfig",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b4dc6e4f-dc7d-445f-8ce2-d7b9d225e282",
+     "title": "AJAX",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/b633eb55-8f1f-4ae6-ab4c-2022ffe2cb7f",
+     "title": "C++",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/bb99af26-71ff-4dca-bde7-1eb1f6194426",
+     "title": "SAP R3",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/be80acfc-b6f2-4411-9b8d-b19d9cd2556a",
+     "title": "Swift (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c3a03c5a-c260-4c26-9b9a-873abb396f4d",
+     "title": "MATLAB",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/c7451027-8249-405a-bb1b-342ff0f3fb3b",
+     "title": "Salt (tools for software configuration management)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+     "title": "Python (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d31fab87-2a7d-485c-b699-2901ca294b15",
+     "title": "use functional programming",
+     "skillType": "skill"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/d56fc2b5-4b0a-4e7e-9bde-a33736f6ff18",
+     "title": "Scratch (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/dcdd5ddf-82a6-4ac3-8edc-d4b23cae9a88",
+     "title": "VBScript",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/de0be6e8-644c-4cc9-9c8d-925dd98dda56",
+     "title": "software interaction design",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/def007fa-5fed-4a5f-91a2-b0d7e3db1be1",
+     "title": "COBOL",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777",
+     "title": "CSS",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/e8b89eb6-51e8-4c3a-babb-88b2e110376b",
+     "title": "Pascal (computer programming)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/eb0e5615-1575-4a86-a1a2-7d39595033c5",
+     "title": "ABAP",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/f47a1998-0beb-43be-9f46-380aa4d183da",
+     "title": "Jenkins (tools for software configuration management)",
+     "skillType": "knowledge"
+    },
+    {
+     "uri": "http://data.europa.eu/esco/skill/ffddfc7c-a9dd-449f-9e96-882dc447c8b6",
+     "title": "Scala",
+     "skillType": "knowledge"
+    }
+   ],
+   "version": "v1.2.1",
+   "retrieved_at": "2026-11-30T07:38:00.193Z",
+   "source_url": "https://ec.europa.eu/esco/api/resource/occupation?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2F866c7813-2c03-47d7-9bdc-192cfbace57c&language=en&selectedVersion=v1.2.1"
+  }
+ ]
+}

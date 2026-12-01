@@ -6,10 +6,12 @@
  * flipping one toggle reproduces a well-known mistake. The grader uses those
  * variants only to write precise, deterministic diagnosis hints.
  */
+import "server-only";
 import { Dataset, Order, PREV_MONTH, TARGET_MONTH } from "./generate";
+import { T1_COLUMNS, T2_COLUMNS, T2_STRETCH_COLUMNS, type Cell, type Table } from "./columns";
 
-export type Cell = string | number | null;
-export interface Table { columns: string[]; rows: Cell[][] }
+export type { Cell, Table };
+export { T1_COLUMNS, T2_COLUMNS, T2_STRETCH_COLUMNS };
 
 const round2 = (x: number) => Math.round(x * 100) / 100;
 
@@ -34,7 +36,6 @@ export interface T1Opts {
 }
 export const T1_CORRECT: T1Opts = { dedup: true, excludeCancelled: true, keepNullCustomers: true, excludeNegative: true };
 
-export const T1_COLUMNS = ["order_id", "customer_id", "status", "created_at", "missing_customer"];
 
 /** T1: valid, de-duplicated orders. NULL customers are kept and flagged. */
 export function oracleT1(ds: Dataset, opts: Partial<T1Opts> = {}): Table {
@@ -73,8 +74,6 @@ export const T2_CORRECT: T2Opts = {
   discountGrain: "per_order",
 };
 
-export const T2_COLUMNS = ["category", "net_revenue"];
-export const T2_STRETCH_COLUMNS = ["prev_month_net_revenue", "mom_change"];
 
 /** Net revenue per category per month: items - discount - refunds, attributed to the order's month. */
 export function netRevenueByCategoryMonth(ds: Dataset, opts: Partial<T2Opts> = {}): Map<string, Map<string, number>> {

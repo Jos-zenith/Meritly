@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { nodeRunner } from "@/lib/grader/runner-node";
 import { gradeSqlTask, runVisible, visibleDataset } from "@/lib/grader/harness";
+import { gradable } from "@/lib/assessment/private/quickkart";
 import { gradeAuditWitnesses } from "@/lib/grader/audit-witness";
 import { guardSql } from "@/lib/grader/guard";
 import { compareTables } from "@/lib/grader/compare";
@@ -37,18 +38,18 @@ describe("compare", () => {
 
 describe("hidden-test grading (sql.js)", () => {
   it("reference T1 passes every hidden test", async () => {
-    const g = await gradeSqlTask(T1, REF_T1, SEED, nodeRunner);
-    expect(g.tests.map((t) => [t.id, t.status])).toEqual(T1.tests.map((t) => [t.id, "pass"]));
+    const g = await gradeSqlTask(gradable(T1.id), REF_T1, SEED, nodeRunner);
+    expect(g.tests.map((t) => [t.id, t.status])).toEqual(gradable(T1.id).tests.map((t) => [t.id, "pass"]));
     expect(g.competencies.every((c) => c.outcome === "passed")).toBe(true);
   });
 
   it("reference T2 (with stretch) passes every hidden test", async () => {
-    const g = await gradeSqlTask(T2, REF_T2_STRETCH, SEED, nodeRunner);
+    const g = await gradeSqlTask(gradable(T2.id), REF_T2_STRETCH, SEED, nodeRunner);
     for (const t of g.tests) expect([t.id, t.status, t.diagnosis_hint]).toEqual([t.id, "pass", null]);
   });
 
   it("a fan-out query fails exactly the fan-out trap test (plus the end-to-end test that contains every trap)", async () => {
-    const g = await gradeSqlTask(T2, PRIYA_T2, SEED, nodeRunner);
+    const g = await gradeSqlTask(gradable(T2.id), PRIYA_T2, SEED, nodeRunner);
     const failed = g.tests.filter((t) => t.status === "fail").map((t) => t.id).sort();
     expect(failed).toEqual(["t2_full", "t2_refund_fanout"]);
     const fan = g.tests.find((t) => t.id === "t2_refund_fanout")!;
@@ -62,21 +63,21 @@ describe("hidden-test grading (sql.js)", () => {
   });
 
   it("the fan-out query passes the visible seed (which has no multi-refund orders)", async () => {
-    const v = await runVisible(T2, PRIYA_T2, SEED, nodeRunner);
+    const v = await runVisible(gradable(T2.id), PRIYA_T2, SEED, nodeRunner);
     expect(v.check?.pass).toBe(true);
   });
 
   it("a hard-coded answer passes the visible seed but fails the hidden seeds", async () => {
     const exp = oracleT2(visibleDataset(SEED));
     const values = exp.rows.map((r) => `SELECT '${r[0]}' AS category, ${r[1]} AS net_revenue`).join(" UNION ALL ");
-    const v = await runVisible(T2, values, SEED, nodeRunner);
+    const v = await runVisible(gradable(T2.id), values, SEED, nodeRunner);
     expect(v.check?.pass).toBe(true);
-    const g = await gradeSqlTask(T2, values, SEED, nodeRunner);
+    const g = await gradeSqlTask(gradable(T2.id), values, SEED, nodeRunner);
     expect(g.passed).toBe(0);
   });
 
   it("DDL is rejected by the grader without running", async () => {
-    const g = await gradeSqlTask(T1, "DROP TABLE orders", SEED, nodeRunner);
+    const g = await gradeSqlTask(gradable(T1.id), "DROP TABLE orders", SEED, nodeRunner);
     expect(g.guard_error).toMatch(/SELECT or WITH/);
     expect(g.passed).toBe(0);
   });
@@ -84,7 +85,7 @@ describe("hidden-test grading (sql.js)", () => {
   it("a runaway cross join is stopped by the 2-second timeout", async () => {
     const q = "SELECT COUNT(*) FROM order_items a, order_items b, order_items c, order_items d, order_items e";
     const t0 = Date.now();
-    const g = await gradeSqlTask(T1, q, SEED, nodeRunner);
+    const g = await gradeSqlTask(gradable(T1.id), q, SEED, nodeRunner);
     expect(Date.now() - t0).toBeLessThan(6000);
     expect(g.tests[0].status).toBe("error");
     expect(g.tests[0].diagnosis_hint).toMatch(/time limit/);

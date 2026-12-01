@@ -17,7 +17,7 @@ export function RegenerateRoadmap({ readOnly }: { readOnly: boolean }) {
         router.refresh();
       }}>{busy ? "Re-planning…" : "Regenerate"}</Button>
       <span className="text-xs text-ink-soft">The plan also re-plans itself when new evidence arrives, your hours change, or a market rebuild moves a weight by more than 10 points.</span>
-      {err && <span className="text-sm text-orange-ink">{err}</span>}
+      {err && <span role="alert" className="text-sm text-orange-ink">{err}</span>}
     </div>
   );
 }

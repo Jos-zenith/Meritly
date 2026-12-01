@@ -1,0 +1,3310 @@
+{
+ "source": "https://dge.gov.in/sites/default/files/2024-05/National_Classification_of_Occupations_Vol_I-2015.pdf",
+ "sha256": "4543dede4ac9a8e6d7c5ea82914382c00e39755c778472e69f3186da4546d839",
+ "extractor": "nco2015-concordance@1.0.0",
+ "records": [
+  {
+   "scheme": "nco2015",
+   "code": "2",
+   "level": "division",
+   "title": "Professionals",
+   "parent_code": null,
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 57,
+    "printed_page": 45,
+    "line_y": 366
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "21",
+   "level": "sub_division",
+   "title": "Science and Engineering Professionals",
+   "parent_code": "2",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 57,
+    "printed_page": 45,
+    "line_y": 393
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "212",
+   "level": "group",
+   "title": "Mathematicians, Actuaries and Statisticians",
+   "parent_code": "21",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 59,
+    "printed_page": 47,
+    "line_y": 465
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 59 (printed 47)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2120",
+   "level": "family",
+   "title": "Mathematicians, Actuaries and Statisticians",
+   "parent_code": "212",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 59,
+    "printed_page": 47,
+    "line_y": 492
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 59 (printed 47)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2120.0100",
+   "level": "occupation",
+   "title": "Mathematician",
+   "parent_code": "2120",
+   "nco2004_codes": [
+    "2121.10"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 59,
+    "printed_page": 47,
+    "line_y": 519
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 59 (printed 47)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2120.0200",
+   "level": "occupation",
+   "title": "Actuary",
+   "parent_code": "2120",
+   "nco2004_codes": [
+    "2121.20"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 59,
+    "printed_page": 47,
+    "line_y": 546
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 59 (printed 47)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2120.0300",
+   "level": "occupation",
+   "title": "Statistician",
+   "parent_code": "2120",
+   "nco2004_codes": [
+    "2122.10"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 59,
+    "printed_page": 47,
+    "line_y": 573
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 59 (printed 47)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2120.0400",
+   "level": "occupation",
+   "title": "Statistician, Applied",
+   "parent_code": "2120",
+   "nco2004_codes": [
+    "2122.20"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 59,
+    "printed_page": 47,
+    "line_y": 600
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 59 (printed 47)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2120.0500",
+   "level": "occupation",
+   "title": "Operation Research Analyst",
+   "parent_code": "2120",
+   "nco2004_codes": [
+    "2122.30"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 59,
+    "printed_page": 47,
+    "line_y": 627
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 59 (printed 47)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2120.0501",
+   "level": "occupation",
+   "title": "Associate – Analytics",
+   "parent_code": "2120",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 59,
+    "printed_page": 47,
+    "line_y": 654
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 59 (printed 47)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2120.9900",
+   "level": "occupation",
+   "title": "Mathematicians, Actuaries and Statisticians, Other",
+   "parent_code": "2120",
+   "nco2004_codes": [
+    "2122.90"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 59,
+    "printed_page": 47,
+    "line_y": 681
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 59 (printed 47)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "24",
+   "level": "sub_division",
+   "title": "Business and Administrative Professionals",
+   "parent_code": "2",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 79,
+    "printed_page": 67,
+    "line_y": 138
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "242",
+   "level": "group",
+   "title": "Administration Professionals",
+   "parent_code": "24",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 79,
+    "printed_page": 67,
+    "line_y": 636
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2421",
+   "level": "family",
+   "title": "Management and Organization Analysts",
+   "parent_code": "242",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 79,
+    "printed_page": 67,
+    "line_y": 663
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2421.0101",
+   "level": "occupation",
+   "title": "Analyst – Research",
+   "parent_code": "2421",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 80,
+    "printed_page": 68,
+    "line_y": 111
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "25",
+   "level": "sub_division",
+   "title": "Information and Communication Technology Professionals",
+   "parent_code": "2",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 82,
+    "printed_page": 70,
+    "line_y": 492
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "251",
+   "level": "group",
+   "title": "Software and Application Developers, and Analysts",
+   "parent_code": "25",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 82,
+    "printed_page": 70,
+    "line_y": 534
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2511",
+   "level": "family",
+   "title": "System Analysts",
+   "parent_code": "251",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 82,
+    "printed_page": 70,
+    "line_y": 576
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2511.0100",
+   "level": "occupation",
+   "title": "System Analysts",
+   "parent_code": "2511",
+   "nco2004_codes": [
+    "2131.10"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 82,
+    "printed_page": 70,
+    "line_y": 603
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2511.0101",
+   "level": "occupation",
+   "title": "Deployment Engineer",
+   "parent_code": "2511",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 82,
+    "printed_page": 70,
+    "line_y": 630
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2511.0102",
+   "level": "occupation",
+   "title": "Engineer – Software Transition",
+   "parent_code": "2511",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 82,
+    "printed_page": 70,
+    "line_y": 657
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2511.0103",
+   "level": "occupation",
+   "title": "Engineer – Packaging",
+   "parent_code": "2511",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 111
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2511.0104",
+   "level": "occupation",
+   "title": "Engineer – Product Lifecycle Management (PLM)",
+   "parent_code": "2511",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 138
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2511.0105",
+   "level": "occupation",
+   "title": "Analyst",
+   "parent_code": "2511",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 165
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2511.0106",
+   "level": "occupation",
+   "title": "Support Engineer",
+   "parent_code": "2511",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 192
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2511.9900",
+   "level": "occupation",
+   "title": "System Analysts, Other",
+   "parent_code": "2511",
+   "nco2004_codes": [
+    "2131.90"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 219
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2512",
+   "level": "family",
+   "title": "Software Developers",
+   "parent_code": "251",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 246
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2512.0100",
+   "level": "occupation",
+   "title": "Computer Programmer/Software Engineer",
+   "parent_code": "2512",
+   "nco2004_codes": [
+    "2132.10"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 273
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2512.0201",
+   "level": "occupation",
+   "title": "Software Engineer",
+   "parent_code": "2512",
+   "nco2004_codes": [
+    "2132.20"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 300
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2512.0202",
+   "level": "occupation",
+   "title": "Test Engineer – Software",
+   "parent_code": "2512",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 327
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2512.0203",
+   "level": "occupation",
+   "title": "Design Engineer(Product Engineer)",
+   "parent_code": "2512",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 354
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2512.0204",
+   "level": "occupation",
+   "title": "Software Developer – Application Development",
+   "parent_code": "2512",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 381
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2512.0205",
+   "level": "occupation",
+   "title": "Junior Software Developer",
+   "parent_code": "2512",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 408
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2512.0206",
+   "level": "occupation",
+   "title": "Engineer Trainee – IT Services",
+   "parent_code": "2512",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 435
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2512.0207",
+   "level": "occupation",
+   "title": "Engineer Trainee – Engineering Analysis",
+   "parent_code": "2512",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 465
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2512.0300",
+   "level": "occupation",
+   "title": "Programmer Analyst",
+   "parent_code": "2512",
+   "nco2004_codes": [
+    "2132.30"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 492
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2512.0301",
+   "level": "occupation",
+   "title": "Software Developer – Product Development and Delivery",
+   "parent_code": "2512",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 519
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2512.0401",
+   "level": "occupation",
+   "title": "FPGA Design Engineer",
+   "parent_code": "2512",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 561
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2512.0501",
+   "level": "occupation",
+   "title": "Embedded Software Engineer",
+   "parent_code": "2512",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 588
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2512.0601",
+   "level": "occupation",
+   "title": "Design Engineer – Engineering Analysis",
+   "parent_code": "2512",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 615
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2512.0701",
+   "level": "occupation",
+   "title": "Application Maintenance Engineer",
+   "parent_code": "2512",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 642
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2512.0800",
+   "level": "occupation",
+   "title": "Programmer, Engineering and Scientific/System Programmer",
+   "parent_code": "2512",
+   "nco2004_codes": [
+    "2132.40"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 83,
+    "printed_page": 71,
+    "line_y": 669
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 83 (printed 71)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2513",
+   "level": "family",
+   "title": "Web and Multimedia Developers",
+   "parent_code": "251",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 111
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2513.0101",
+   "level": "occupation",
+   "title": "Web Developer",
+   "parent_code": "2513",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 138
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2513.0201",
+   "level": "occupation",
+   "title": "User Interface Developer",
+   "parent_code": "2513",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 165
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2513.0301",
+   "level": "occupation",
+   "title": "Media Developer – Product Development and Delivery",
+   "parent_code": "2513",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 192
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2513.0302",
+   "level": "occupation",
+   "title": "Media Developer – Application Development",
+   "parent_code": "2513",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 234
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2514",
+   "level": "family",
+   "title": "Applications Programmers",
+   "parent_code": "251",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 261
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2514.9900",
+   "level": "occupation",
+   "title": "Computer Programmers, Other",
+   "parent_code": "2514",
+   "nco2004_codes": [
+    "2132.90"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 288
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2519",
+   "level": "family",
+   "title": "Software and Application Developers and Analysts Not Elsewhere Classified",
+   "parent_code": "251",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 315
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2519.0100",
+   "level": "occupation",
+   "title": "System Programmer",
+   "parent_code": "2519",
+   "nco2004_codes": [
+    "2132.50"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 357
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2519.0300",
+   "level": "occupation",
+   "title": "Quality Assurance Analyst (Computers)",
+   "parent_code": "2519",
+   "nco2004_codes": [
+    "2139.10"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 384
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2519.0301",
+   "level": "occupation",
+   "title": "Quality Assurance Engineer – IT Services",
+   "parent_code": "2519",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 411
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2519.0302",
+   "level": "occupation",
+   "title": "Test Engineer – IT Services",
+   "parent_code": "2519",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 438
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2519.0401",
+   "level": "occupation",
+   "title": "Quality Assurance Engineer – Software Products",
+   "parent_code": "2519",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 465
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2519.0402",
+   "level": "occupation",
+   "title": "Test Engineer – Software Products",
+   "parent_code": "2519",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 492
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2519.0501",
+   "level": "occupation",
+   "title": "Quality Engineer",
+   "parent_code": "2519",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 519
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "252",
+   "level": "group",
+   "title": "Database and Network Professionals",
+   "parent_code": "25",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 546
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2521",
+   "level": "family",
+   "title": "Database designers and Administrators",
+   "parent_code": "252",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 573
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2521.0100",
+   "level": "occupation",
+   "title": "Database Design Analyst",
+   "parent_code": "2521",
+   "nco2004_codes": [
+    "2139.20"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 600
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2521.0202",
+   "level": "occupation",
+   "title": "Junior Data Associate",
+   "parent_code": "2521",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 630
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2522",
+   "level": "family",
+   "title": "Systems Administrators",
+   "parent_code": "252",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 657
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2522.0100",
+   "level": "occupation",
+   "title": "Database Administrator",
+   "parent_code": "2522",
+   "nco2004_codes": [
+    "2139.30"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 84,
+    "printed_page": 72,
+    "line_y": 684
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "agent_spot_checked",
+    "by": "Meritly intelligence agent (Claude)",
+    "at": "2026-11-30",
+    "note": "Compared with rendered PDF page 84 (printed 72)."
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2522.0201",
+   "level": "occupation",
+   "title": "Security Analyst",
+   "parent_code": "2522",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 85,
+    "printed_page": 73,
+    "line_y": 111
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2523",
+   "level": "family",
+   "title": "Computer Network Professionals",
+   "parent_code": "252",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 85,
+    "printed_page": 73,
+    "line_y": 138
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2523.0100",
+   "level": "occupation",
+   "title": "Data Communication Analyst/Network Administrator",
+   "parent_code": "2523",
+   "nco2004_codes": [
+    "2131.20"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 85,
+    "printed_page": 73,
+    "line_y": 165
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2523.0200",
+   "level": "occupation",
+   "title": "Computer System Hardware Analyst/Hardware Engineer",
+   "parent_code": "2523",
+   "nco2004_codes": [
+    "2139.40"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 85,
+    "printed_page": 73,
+    "line_y": 207
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2523.0301",
+   "level": "occupation",
+   "title": "Tester/Test Engineer – Hardware",
+   "parent_code": "2523",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 85,
+    "printed_page": 73,
+    "line_y": 249
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2523.0401",
+   "level": "occupation",
+   "title": "Design Engineer",
+   "parent_code": "2523",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 85,
+    "printed_page": 73,
+    "line_y": 276
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2523.0501",
+   "level": "occupation",
+   "title": "Hardware Engineer",
+   "parent_code": "2523",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 85,
+    "printed_page": 73,
+    "line_y": 303
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2523.9900",
+   "level": "occupation",
+   "title": "Computer Network Professionals, Other",
+   "parent_code": "2523",
+   "nco2004_codes": [
+    "2139.90"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 85,
+    "printed_page": 73,
+    "line_y": 330
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "2529",
+   "level": "family",
+   "title": "Database and Network Professionals Not Elsewhere Classified",
+   "parent_code": "252",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 85,
+    "printed_page": 73,
+    "line_y": 357
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3",
+   "level": "division",
+   "title": "Technicians and Associate Professionals",
+   "parent_code": null,
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 95,
+    "printed_page": 83,
+    "line_y": 108
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "33",
+   "level": "sub_division",
+   "title": "Business and Administration Associate Professionals",
+   "parent_code": "3",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 116,
+    "printed_page": 104,
+    "line_y": 522
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "331",
+   "level": "group",
+   "title": "Financial and Mathematical Associate Professionals",
+   "parent_code": "33",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 116,
+    "printed_page": 104,
+    "line_y": 564
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3314",
+   "level": "family",
+   "title": "Statistical, Mathematical and Related Associate Professionals",
+   "parent_code": "331",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 117,
+    "printed_page": 105,
+    "line_y": 327
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3314.0100",
+   "level": "occupation",
+   "title": "Economic Investigator",
+   "parent_code": "3314",
+   "nco2004_codes": [
+    "3433.10"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 117,
+    "printed_page": 105,
+    "line_y": 369
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3314.0200",
+   "level": "occupation",
+   "title": "Statistical Assistant",
+   "parent_code": "3314",
+   "nco2004_codes": [
+    "3433.20"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 117,
+    "printed_page": 105,
+    "line_y": 396
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3314.9900",
+   "level": "occupation",
+   "title": "Statistical, Mathematical and Related Associate Professionals, Other",
+   "parent_code": "3314",
+   "nco2004_codes": [
+    "3433.90"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 117,
+    "printed_page": 105,
+    "line_y": 423
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "35",
+   "level": "sub_division",
+   "title": "Information and Communications Technicians",
+   "parent_code": "3",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 125,
+    "printed_page": 113,
+    "line_y": 411
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "351",
+   "level": "group",
+   "title": "Information and Communication Technology Operations and User Support Technicians",
+   "parent_code": "35",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 125,
+    "printed_page": 113,
+    "line_y": 453
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3511",
+   "level": "family",
+   "title": "Information and Communication Technology Operations Technicians",
+   "parent_code": "351",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 125,
+    "printed_page": 113,
+    "line_y": 495
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3511.0101",
+   "level": "occupation",
+   "title": "Domestic Biometric Data Operator",
+   "parent_code": "3511",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 125,
+    "printed_page": 113,
+    "line_y": 537
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3512",
+   "level": "family",
+   "title": "Information and Communication Technology User Support Technicians",
+   "parent_code": "351",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 125,
+    "printed_page": 113,
+    "line_y": 564
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3512.0100",
+   "level": "occupation",
+   "title": "Data Recovery Planner/System Administrator",
+   "parent_code": "3512",
+   "nco2004_codes": [
+    "3121.35"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 125,
+    "printed_page": 113,
+    "line_y": 606
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3512.0101",
+   "level": "occupation",
+   "title": "Domestic IT Helpdesk Attendant",
+   "parent_code": "3512",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 125,
+    "printed_page": 113,
+    "line_y": 633
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3512.0200",
+   "level": "occupation",
+   "title": "Desktop Publishing Operator",
+   "parent_code": "3512",
+   "nco2004_codes": [
+    "3121.50"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 125,
+    "printed_page": 113,
+    "line_y": 660
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3512.0202",
+   "level": "occupation",
+   "title": "Associate— Desktop Publishing (DTP)",
+   "parent_code": "3512",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 126,
+    "printed_page": 114,
+    "line_y": 111
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3514.0300",
+   "level": "occupation",
+   "title": "Programming Assistant/Junior Software Engineer",
+   "parent_code": "3514",
+   "nco2004_codes": [
+    "3121.20"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 126,
+    "printed_page": 114,
+    "line_y": 138
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3512.0401",
+   "level": "occupation",
+   "title": "Disk Duplicator",
+   "parent_code": "3512",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 126,
+    "printed_page": 114,
+    "line_y": 165
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3512.0501",
+   "level": "occupation",
+   "title": "IT Co-Ordinator in School",
+   "parent_code": "3512",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 126,
+    "printed_page": 114,
+    "line_y": 192
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3512.0601",
+   "level": "occupation",
+   "title": "Associate – Clinical Data Management",
+   "parent_code": "3512",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 126,
+    "printed_page": 114,
+    "line_y": 219
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3512.0700",
+   "level": "occupation",
+   "title": "Medical Transcriptionist",
+   "parent_code": "3512",
+   "nco2004_codes": [
+    "3121.40"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 126,
+    "printed_page": 114,
+    "line_y": 246
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3512.0702",
+   "level": "occupation",
+   "title": "Associate – Medical Transcription",
+   "parent_code": "3512",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 126,
+    "printed_page": 114,
+    "line_y": 273
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3512.0801",
+   "level": "occupation",
+   "title": "Engineer – Technical Support",
+   "parent_code": "3512",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 126,
+    "printed_page": 114,
+    "line_y": 300
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3512.9900",
+   "level": "occupation",
+   "title": "Information and Communication Technology User Support Technicians, Other",
+   "parent_code": "3512",
+   "nco2004_codes": [
+    "3121.90"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 126,
+    "printed_page": 114,
+    "line_y": 327
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3513",
+   "level": "family",
+   "title": "Computer Network and Systems Technician",
+   "parent_code": "351",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 126,
+    "printed_page": 114,
+    "line_y": 369
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3513.0100",
+   "level": "occupation",
+   "title": "System Administration Assistant/Junior System Administrator",
+   "parent_code": "3513",
+   "nco2004_codes": [
+    "3121.10"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 126,
+    "printed_page": 114,
+    "line_y": 396
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3513.0200",
+   "level": "occupation",
+   "title": "Computer Security Specialist",
+   "parent_code": "3513",
+   "nco2004_codes": [
+    "3121.30"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 126,
+    "printed_page": 114,
+    "line_y": 438
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3513.0301",
+   "level": "occupation",
+   "title": "Infrastructure Engineer",
+   "parent_code": "3513",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 126,
+    "printed_page": 114,
+    "line_y": 465
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3513.9900",
+   "level": "occupation",
+   "title": "Computer Network and Systems Technician, Other",
+   "parent_code": "3513",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 126,
+    "printed_page": 114,
+    "line_y": 492
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3514",
+   "level": "family",
+   "title": "Web Technician",
+   "parent_code": "351",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 126,
+    "printed_page": 114,
+    "line_y": 534
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "352",
+   "level": "group",
+   "title": "Telecommunication and Broadcasting Technicians",
+   "parent_code": "35",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 126,
+    "printed_page": 114,
+    "line_y": 561
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521",
+   "level": "family",
+   "title": "Broadcasting and Audiovisual Technicians",
+   "parent_code": "352",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 126,
+    "printed_page": 114,
+    "line_y": 603
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.0100",
+   "level": "occupation",
+   "title": "Cinematographer",
+   "parent_code": "3521",
+   "nco2004_codes": [
+    "3131.10"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 126,
+    "printed_page": 114,
+    "line_y": 630
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.0200",
+   "level": "occupation",
+   "title": "Movie Cameraman",
+   "parent_code": "3521",
+   "nco2004_codes": [
+    "3131.15"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 126,
+    "printed_page": 114,
+    "line_y": 657
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.0300",
+   "level": "occupation",
+   "title": "Cameraman, Animation",
+   "parent_code": "3521",
+   "nco2004_codes": [
+    "3131.20"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 127,
+    "printed_page": 115,
+    "line_y": 111
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.0401",
+   "level": "occupation",
+   "title": "Sound Recording Equipment Operator/Sound Assistant",
+   "parent_code": "3521",
+   "nco2004_codes": [
+    "3131.40"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 127,
+    "printed_page": 115,
+    "line_y": 138
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.0501",
+   "level": "occupation",
+   "title": "Film Editor/Editor",
+   "parent_code": "3521",
+   "nco2004_codes": [
+    "3131.50"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 127,
+    "printed_page": 115,
+    "line_y": 180
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.0511",
+   "level": "occupation",
+   "title": "Sound Editor",
+   "parent_code": "3521",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 127,
+    "printed_page": 115,
+    "line_y": 207
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.0600",
+   "level": "occupation",
+   "title": "Supervisor, Broadcasting Audiovisual Projection and Sound Equipment Operations",
+   "parent_code": "3521",
+   "nco2004_codes": [
+    "3132.10"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 127,
+    "printed_page": 115,
+    "line_y": 234
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.0700",
+   "level": "occupation",
+   "title": "Television Broadcasting Station Operator",
+   "parent_code": "3521",
+   "nco2004_codes": [
+    "3132.20"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 127,
+    "printed_page": 115,
+    "line_y": 276
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.0800",
+   "level": "occupation",
+   "title": "Radio Operator, Broadcasting Station",
+   "parent_code": "3521",
+   "nco2004_codes": [
+    "3132.30"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 127,
+    "printed_page": 115,
+    "line_y": 303
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.0900",
+   "level": "occupation",
+   "title": "Cinematograph Operator",
+   "parent_code": "3521",
+   "nco2004_codes": [
+    "3132.40"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 127,
+    "printed_page": 115,
+    "line_y": 330
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.1000",
+   "level": "occupation",
+   "title": "Public Address Equipment Operator",
+   "parent_code": "3521",
+   "nco2004_codes": [
+    "3132.50"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 127,
+    "printed_page": 115,
+    "line_y": 357
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.1100",
+   "level": "occupation",
+   "title": "Station Officer, Overseas Communication",
+   "parent_code": "3521",
+   "nco2004_codes": [
+    "3132.55"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 127,
+    "printed_page": 115,
+    "line_y": 384
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.1200",
+   "level": "occupation",
+   "title": "Station Technical Assistant, Overseas Communication",
+   "parent_code": "3521",
+   "nco2004_codes": [
+    "3132.60"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 127,
+    "printed_page": 115,
+    "line_y": 411
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.1300",
+   "level": "occupation",
+   "title": "Wireless Operator",
+   "parent_code": "3521",
+   "nco2004_codes": [
+    "3132.65"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 127,
+    "printed_page": 115,
+    "line_y": 453
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.1400",
+   "level": "occupation",
+   "title": "Radio Operator, Ship",
+   "parent_code": "3521",
+   "nco2004_codes": [
+    "3132.70"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 127,
+    "printed_page": 115,
+    "line_y": 480
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.1500",
+   "level": "occupation",
+   "title": "Radio Operator, Aircraft",
+   "parent_code": "3521",
+   "nco2004_codes": [
+    "3132.75"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 127,
+    "printed_page": 115,
+    "line_y": 507
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.1600",
+   "level": "occupation",
+   "title": "Control Tower Operator, Aerodrome",
+   "parent_code": "3521",
+   "nco2004_codes": [
+    "3132.76"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 127,
+    "printed_page": 115,
+    "line_y": 534
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.1700",
+   "level": "occupation",
+   "title": "Radar Operator",
+   "parent_code": "3521",
+   "nco2004_codes": [
+    "3132.80"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 127,
+    "printed_page": 115,
+    "line_y": 561
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.2000",
+   "level": "occupation",
+   "title": "Signaller, Ship",
+   "parent_code": "3521",
+   "nco2004_codes": [
+    "3132.83"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 127,
+    "printed_page": 115,
+    "line_y": 588
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.2100",
+   "level": "occupation",
+   "title": "Light Keeper, Light House",
+   "parent_code": "3521",
+   "nco2004_codes": [
+    "3132.84"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 127,
+    "printed_page": 115,
+    "line_y": 615
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3521.9900",
+   "level": "occupation",
+   "title": "Broadcasting and Audiovisual Technicians, Other",
+   "parent_code": "3521",
+   "nco2004_codes": [
+    "3132.90"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 127,
+    "printed_page": 115,
+    "line_y": 642
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3522",
+   "level": "family",
+   "title": "Telecommunication Engineering Technicians",
+   "parent_code": "352",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 127,
+    "printed_page": 115,
+    "line_y": 669
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3522.0100",
+   "level": "occupation",
+   "title": "Telecommunication, Technician",
+   "parent_code": "3522",
+   "nco2004_codes": [
+    "3114.20"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 128,
+    "printed_page": 116,
+    "line_y": 111
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3522.0200",
+   "level": "occupation",
+   "title": "Line Inspector, Telephone",
+   "parent_code": "3522",
+   "nco2004_codes": [
+    "3114.30"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 128,
+    "printed_page": 116,
+    "line_y": 138
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3522.0300",
+   "level": "occupation",
+   "title": "Telephone Inspector",
+   "parent_code": "3522",
+   "nco2004_codes": [
+    "3114.40"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 128,
+    "printed_page": 116,
+    "line_y": 165
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3522.0400",
+   "level": "occupation",
+   "title": "Wireless Inspector Electronics",
+   "parent_code": "3522",
+   "nco2004_codes": [
+    "3114.50"
+   ],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 128,
+    "printed_page": 116,
+    "line_y": 192
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  },
+  {
+   "scheme": "nco2015",
+   "code": "3522.9900",
+   "level": "occupation",
+   "title": "Telecommunication Engineering Technicians, Other",
+   "parent_code": "3522",
+   "nco2004_codes": [],
+   "source": {
+    "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+    "pdf_page": 128,
+    "printed_page": 116,
+    "line_y": 219
+   },
+   "extraction": {
+    "method": "nco2015-concordance@1.0.0",
+    "confidence": "high",
+    "issues": []
+   },
+   "review": {
+    "status": "auto_extracted",
+    "by": null,
+    "at": null
+   }
+  }
+ ]
+}

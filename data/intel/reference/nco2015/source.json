@@ -1,0 +1,64 @@
+{
+ "document": "National Classification of Occupations – 2015, Volume I (Code Structure)",
+ "publisher": "Directorate General of Employment, Ministry of Labour & Employment, Government of India",
+ "url": "https://dge.gov.in/sites/default/files/2024-05/National_Classification_of_Occupations_Vol_I-2015.pdf",
+ "landing_page": "https://dge.gov.in/nco-2015",
+ "sha256": "4543dede4ac9a8e6d7c5ea82914382c00e39755c778472e69f3186da4546d839",
+ "bytes": 7115143,
+ "server_last_modified": "Fri, 10 May 2024 09:28:12 GMT",
+ "section": "Concordance Table (printed pages 33-238 = PDF pages 45-250)",
+ "pdf_pages": [
+  45,
+  250
+ ],
+ "terms": "dge.gov.in Terms & Conditions (fetched 30 Nov 2026) grant no explicit reuse licence; material is provided 'as is' and 'cannot be guaranteed ... [to be an] exact reproduction of officially adopted text'. Codes and titles are used as reference identifiers with attribution; the PDF is not redistributed.",
+ "other_volumes": [
+  "https://dge.gov.in/sites/default/files/2024-05/National_Classification_of_Occupations_Vol_II-A-2015.pdf",
+  "https://dge.gov.in/sites/default/files/2024-05/National_Classification_of_Occupations_Vol_II-B-2015.pdf"
+ ],
+ "retrieved_at": "2026-11-30T07:26:26.928Z",
+ "extractor": "nco2015-concordance@1.0.0",
+ "parse": {
+  "records_total": 4059,
+  "levels": {
+   "division": 9,
+   "sub_division": 40,
+   "group": 127,
+   "family": 436,
+   "occupation": 3447
+  },
+  "confidence": {
+   "high": 4032,
+   "medium": 24,
+   "low": 3
+  },
+  "warnings": [
+   "p45 y306: unattached line \"CONCORDANCE TABLE\"",
+   "p45 y330: unattached line \"OF\"",
+   "p45 y354: unattached line \"NCO 2015\"",
+   "p45 y378: unattached line \"With Occupational Titles and Equivalent NCO 2004 Codes\""
+  ]
+ },
+ "committed_subset": {
+  "rule": "ICT-relevant families and occupations (RELEVANT_PREFIXES in lib/intel/providers/nco.ts) plus their ancestors",
+  "records": 131,
+  "levels": {
+   "division": 2,
+   "sub_division": 5,
+   "group": 7,
+   "family": 18,
+   "occupation": 99
+  },
+  "confidence": {
+   "high": 131
+  }
+ },
+ "review": {
+  "spot_checked_printed_pages": [
+   47,
+   71,
+   72
+  ],
+  "human_verified": 0
+ }
+}

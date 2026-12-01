@@ -1,0 +1,48 @@
+{
+ "_fixture": "SCHEMA-DERIVED, NOT A REAL RESPONSE. Shapes follow Adzuna's OpenAPI spec (developer.adzuna.com/swagger/spec/test2.json, retrieved 2026-11-30). Companies, titles and numbers are invented placeholders; they are not job-market data.",
+ "page_template": {
+  "__CLASS__": "Adzuna::API::Response::JobSearchResults",
+  "count": 3,
+  "mean": 500000,
+  "results": []
+ },
+ "jobs": [
+  {
+   "__CLASS__": "Adzuna::API::Response::Job",
+   "id": "900000001",
+   "title": "Data Analyst",
+   "description": "Requirements: Strong SQL and Excel. Power BI is a plus. Freshers can apply. ...",
+   "created": "2026-11-20T10:00:00Z",
+   "redirect_url": "https://www.adzuna.in/details/900000001",
+   "adref": "test-adref-1",
+   "location": { "__CLASS__": "Adzuna::API::Response::Location", "display_name": "Bengaluru, Karnataka", "area": ["India", "Karnataka", "Bengaluru"] },
+   "category": { "__CLASS__": "Adzuna::API::Response::Category", "label": "IT Jobs", "tag": "it-jobs" },
+   "company": { "__CLASS__": "Adzuna::API::Response::Company", "display_name": "Placeholder Analytics Pvt Ltd" },
+   "salary_min": 400000,
+   "salary_max": 600000,
+   "salary_is_predicted": "1",
+   "contract_time": "full_time"
+  },
+  {
+   "__CLASS__": "Adzuna::API::Response::Job",
+   "id": "900000002",
+   "title": "Backend Developer",
+   "description": "Build REST APIs in Java and Spring Boot. 0-2 years of experience. ...",
+   "created": "2026-11-21T10:00:00Z",
+   "redirect_url": "https://www.adzuna.in/details/900000002",
+   "location": { "display_name": "Pune, Maharashtra", "area": ["India", "Maharashtra", "Pune"] },
+   "company": { "display_name": "Placeholder Systems" },
+   "salary_is_predicted": "0"
+  },
+  {
+   "__CLASS__": "Adzuna::API::Response::Job",
+   "id": "900000003",
+   "title": "Machine Learning Engineer",
+   "description": "Python, scikit-learn, model evaluation. ...",
+   "created": "2026-11-22T10:00:00Z",
+   "location": { "display_name": "Hyderabad", "area": ["India", "Telangana", "Hyderabad"] },
+   "company": { "display_name": "Placeholder AI" }
+  },
+  { "id": "900000004", "title": "Broken record without description or created" }
+ ]
+}

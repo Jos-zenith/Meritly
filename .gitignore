@@ -11,3 +11,10 @@ data/jd/raw/
 .data/
 test-results/
 playwright-report/
+
+
+# Labour-market intelligence: raw provider payloads (full JD text, source PDFs) and HTTP cache
+data/intel/raw/
+
+# Private architecture review with exploit details: never publish (see docs/README.md)
+docs/blueprint/

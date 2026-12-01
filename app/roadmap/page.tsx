@@ -4,9 +4,14 @@ import { getViewer, repoFor } from "@/lib/db";
 import { AiLabel, CardTitle, DetLabel, Notice, PageHeader, PillCard, Section, StaggerGrid, Tag, TagRow } from "@/components/ui/kit";
 import { RegenerateRoadmap } from "@/components/regenerate-roadmap";
 import { currentRoadmap } from "@/lib/services/actions";
+import { sourceInfo } from "@/lib/services/market";
+import { SourceLine } from "@/components/source-line";
+import { sourceText } from "@/lib/source-text";
+import type { Role } from "@/lib/market/types";
 import { itemStatus, PlanItem } from "@/lib/engine/roadmap";
 import { ROLE_LABELS } from "@/lib/market/types";
 import { fmtDate } from "@/lib/ui";
+import { taskHref } from "@/lib/ux/links";
 
 export const dynamic = "force-dynamic";
 
@@ -17,7 +22,6 @@ const STATUS: Record<string, { label: string; tone: "teal" | "amber" | "stale" |
   unverified: { label: "Self-reported", tone: "orange" },
 };
 
-const taskHref = (it: PlanItem) => it.library_id === "prep.viva" ? "/assess" : it.library_id === "prep.jd_match" ? "/market/data_analyst" : it.library_id === "prep.passport" ? "/profile" : it.task_id ? (it.task_id === "a1_revenue_audit" ? `/audit/${it.task_id}` : `/assess/${it.task_id}`) : null;
 
 export default async function RoadmapPage() {
   const viewer = await getViewer();
@@ -29,8 +33,10 @@ export default async function RoadmapPage() {
   const plan = row.plan;
   const ph = plan.phrasing ?? {};
   const weeks = [...new Set(plan.items.map((i) => i.week_start))].sort((a, b) => a - b);
-  const status = (it: PlanItem) => itemStatus(it, state.states, row.generated_at);
-  const first = plan.items.slice(0, 3);
+  const targets = new Map(state.readiness.requirements.map((r) => [r.requirement.competency, r.requirement.target_level as number]));
+  const status = (it: PlanItem) => itemStatus(it, state.states, row.generated_at, (c) => targets.get(c) ?? 2);
+  // Next three items that are not done yet (an item is done only when evidence shows it).
+  const first = plan.items.filter((i) => status(i) !== "done").slice(0, 3);
   const done = plan.items.filter((i) => status(i) === "done").length;
 
   return (
@@ -43,6 +49,7 @@ export default async function RoadmapPage() {
           {plan.phrasing_source === "llm" ? <AiLabel /> : <Tag tone="teal">Template phrasing</Tag>}
           <Tag tone="ink">Generated {fmtDate(row.generated_at)}</Tag>
         </div>
+        <SourceLine text={`"Appears in N of M JDs" below: ${sourceText(sourceInfo(plan.role as Role))}`} />
       </PageHeader>
 
       <div className="mb-12 grid gap-4">

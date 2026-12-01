@@ -47,6 +47,9 @@ export const CLEAN: Traps = {
 
 export const withTraps = (t: Partial<Traps>): Traps => ({ ...CLEAN, ...t });
 
+/** The visible dataset: every trap EXCEPT multi-row refunds (sample data rarely shows every edge case). Public. */
+export const VISIBLE_TRAPS: Traps = { ...ALL_TRAPS, refunds: "single" };
+
 export interface Customer { customer_id: number; name: string; city: string; signup_date: string }
 export interface Product { product_id: number; name: string; category: string; list_price: number }
 export interface Order { order_id: number; customer_id: number | null; status: string; created_at: string; discount: number | null }

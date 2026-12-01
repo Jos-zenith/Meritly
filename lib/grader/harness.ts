@@ -3,9 +3,14 @@
  * grades in Node (authoritative) and runs the visible check in the browser.
  */
 import { Dataset, generate, hiddenSeeds, SCHEMA, toTables } from "@/lib/tasks/quickkart/generate";
-import { HiddenTest, VISIBLE_TRAPS } from "@/lib/tasks/quickkart/hidden-tests";
-import type { Table } from "@/lib/tasks/quickkart/oracle";
+import "server-only";
+import { VISIBLE_TRAPS } from "@/lib/tasks/quickkart/generate";
+import type { HiddenTest } from "@/lib/tasks/quickkart/hidden-tests";
+import type { Table } from "@/lib/tasks/quickkart/columns";
 import type { SqlTask } from "@/lib/tasks/catalog";
+
+/** A public task plus its server-only hidden test suite (lib/assessment/suites). */
+export type GradableSqlTask = SqlTask & { tests: HiddenTest[]; suiteVersion: string };
 import { compareTables, mapColumns } from "./compare";
 import { guardSql } from "./guard";
 import { Cell, MAX_ROWS, SqlJob, SqlResult, SqlRunner } from "./types";
@@ -29,7 +34,10 @@ export interface TestResult {
   seeds: { seed: number; pass: boolean }[];
   expected_sample: Table | null;
   got_sample: { columns: string[]; rows: Cell[][] } | null;
+  /** student-safe: names the rule, never hidden data */
   diagnosis_hint: string | null;
+  /** RAW ONLY (server-side results table): numeric differences observed on a hidden dataset */
+  detail?: string | null;
   /** How the hint was produced: a known-mistake signature match, or the test's generic hint. */
   hint_source: "signature" | "test" | "error" | null;
 }
@@ -77,25 +85,29 @@ function describeDelta(got: { columns: string[]; rows: Cell[][] }, expected: Tab
   return parts.length ? parts.slice(0, 4).join("; ") + "." : null;
 }
 
-function diagnose(test: HiddenTest, ds: Dataset, res: SqlResult, expected: Table): { hint: string; source: TestResult["hint_source"] } {
-  if (!res.ok) return { hint: `SQL error: ${res.error}`, source: "error" };
+function diagnose(test: HiddenTest, ds: Dataset, res: SqlResult, expected: Table): { hint: string; source: TestResult["hint_source"]; detail: string | null } {
+  if (!res.ok) return { hint: `SQL error: ${res.error}`, source: "error", detail: null };
   const cmp = compareTables(res, expected);
   if (cmp.missingColumns.length) {
-    return { hint: `Missing column(s): ${cmp.missingColumns.join(", ")}. Expected columns: ${expected.columns.join(", ")}.`, source: "error" };
+    return { hint: `Missing column(s): ${cmp.missingColumns.join(", ")}. Expected columns: ${expected.columns.join(", ")}.`, source: "error", detail: null };
   }
   for (const m of test.mistakes) {
-    if (compareTables(res, m.table(ds)).pass) return { hint: m.hint, source: "signature" };
+    if (compareTables(res, m.table(ds)).pass) return { hint: m.hint, source: "signature", detail: describeDelta(res, expected) };
   }
   const nulls = cmp.projected.filter((r) => r.some((c) => c === null)).length;
   const nullHint = nulls && expected.rows.every((r) => r.every((c) => c !== null))
-    ? ` Your result has NULL in ${nulls} row(s), which usually means a NULL value was not handled (COALESCE).` : "";
-  const delta = describeDelta(res, expected);
-  return { hint: `${test.genericHint}${delta ? ` On a hidden dataset: ${delta}` : ""}${nullHint}`, source: "test" };
+    ? " Your result contains NULLs where a value is expected, which usually means a NULL was not handled (COALESCE)." : "";
+  // Student-facing hint never carries hidden-dataset values; the numeric delta goes to the raw record only.
+  return { hint: `${test.genericHint}${nullHint}`, source: "test", detail: describeDelta(res, expected) };
 }
 
 /** Authoritative grading: every hidden test on every hidden seed. */
-export async function gradeSqlTask(task: SqlTask, rawSql: string, variantSeed: number, runner: SqlRunner): Promise<SqlGrading> {
-  const seeds = hiddenSeeds(variantSeed);
+/**
+ * `opts.hiddenSeeds`: server-derived seeds for this attempt (lib/services/attempts.ts). Without it the
+ * legacy derivation from the variant seed is used (tests, offline tooling only).
+ */
+export async function gradeSqlTask(task: GradableSqlTask, rawSql: string, variantSeed: number, runner: SqlRunner, opts: { hiddenSeeds?: number[] } = {}): Promise<SqlGrading> {
+  const seeds = opts.hiddenSeeds ?? hiddenSeeds(variantSeed);
   const base = { kind: "sql" as const, task_id: task.id, variant_seed: variantSeed, hidden_seeds: seeds, engine_version: ENGINE_VERSION, graded_at: new Date().toISOString() };
   const g = guardSql(rawSql);
   if (!g.ok) {
@@ -135,6 +147,7 @@ export async function gradeSqlTask(task: SqlTask, rawSql: string, variantSeed: n
       got_sample: shown.r && shown.r.ok ? { columns: shown.r.columns, rows: sample(shown.r.rows) } : null,
       diagnosis_hint: d?.hint ?? null,
       hint_source: d?.source ?? null,
+      detail: d?.detail ?? null,
     };
   });
 
@@ -142,10 +155,10 @@ export async function gradeSqlTask(task: SqlTask, rawSql: string, variantSeed: n
   return { ...base, guard_error: null, tests, passed: scored.filter((t) => t.status === "pass").length, total: scored.length, competencies: competencyOutcomes(task, tests) };
 }
 
-const isOptional = (task: SqlTask, testId: string) => !!task.tests.find((t) => t.id === testId)?.requiresColumns;
+const isOptional = (task: GradableSqlTask, testId: string) => !!task.tests.find((t) => t.id === testId)?.requiresColumns;
 
 /** L2 rule input: a competency passes only if EVERY hidden test tagged with it passed. */
-export function competencyOutcomes(task: SqlTask, tests: TestResult[]): CompetencyOutcome[] {
+export function competencyOutcomes(task: GradableSqlTask, tests: TestResult[]): CompetencyOutcome[] {
   const comps = [...new Set(task.tests.flatMap((t) => t.competencies))];
   return comps.map((c) => {
     const tagged = tests.filter((t) => t.competencies.includes(c));
@@ -168,7 +181,7 @@ export function visibleDataset(variantSeed: number): Dataset {
 }
 
 /** Instant feedback on the visible seed only (never counts). */
-export async function runVisible(task: SqlTask, rawSql: string, variantSeed: number, runner: SqlRunner): Promise<VisibleRun> {
+export async function runVisible(task: GradableSqlTask, rawSql: string, variantSeed: number, runner: SqlRunner): Promise<VisibleRun> {
   const g = guardSql(rawSql);
   if (!g.ok) return { guard_error: g.error, result: null, check: null };
   const ds = visibleDataset(variantSeed);
@@ -179,4 +192,27 @@ export async function runVisible(task: SqlTask, rawSql: string, variantSeed: num
   const pass = compareTables(res, expected).pass;
   const hint = pass ? null : diagnose(fullTest, ds, res, expected).hint;
   return { guard_error: null, result: res, check: { pass, hint, expected_sample: { columns: expected.columns, rows: sample(expected.rows) } } };
+}
+
+/**
+ * What a student may see: no hidden-dataset rows, no hidden seeds, no numeric deltas.
+ * The full grading (with samples and details) is kept server-side in assessment_results.
+ */
+export function studentSafe(g: SqlGrading): SqlGrading {
+  return {
+    ...g,
+    hidden_seeds: [],
+    tests: g.tests.map(({ detail: _d, ...t }) => ({ ...t, seeds: t.seeds.map((x, i) => ({ seed: i + 1, pass: x.pass })), expected_sample: null, got_sample: null })),
+  };
+}
+
+/** The VISIBLE dataset as plain tables, generated on the server so browser and server agree. */
+export function visibleTables(variantSeed: number) {
+  return toTables(visibleDataset(variantSeed));
+}
+
+/** Expected output on the VISIBLE dataset (safe to show: the student can see that data). */
+export function visibleExpected(task: GradableSqlTask, variantSeed: number): Table {
+  const full = task.tests.find((t) => t.id.endsWith("_full"))!;
+  return full.oracle(visibleDataset(variantSeed));
 }

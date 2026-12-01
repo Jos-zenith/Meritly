@@ -1,0 +1,201 @@
+{
+ "_fixture": "Recorded from the live ESCO API on 2026-11-30 (selectedVersion=v1.2.1); non-English labels removed to keep the file small.",
+ "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F598de5b0-5b58-4ea7-8058-a4bc4d18c742&language=en&selectedVersion=v1.2.1",
+ "body": {
+  "className": "Skill",
+  "classId": "http://data.europa.eu/esco/model#Skill",
+  "uri": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+  "title": "SQL",
+  "referenceLanguage": [
+   "en"
+  ],
+  "preferredLabel": {
+   "en": "SQL"
+  },
+  "alternativeLabel": {
+   "en": [
+    "Informix 4GL/SQL",
+    "SEQUEL",
+    "Subquery"
+   ]
+  },
+  "description": {
+   "en": {
+    "literal": "The computer language SQL is a query language for retrieval of information from a database and of documents containing the needed information. It is developed by the American National Standards Institute and the International Organization for Standardization.",
+    "mimetype": "plain/text"
+   }
+  },
+  "status": "released",
+  "_links": {
+   "self": {
+    "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742&language=en",
+    "uri": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+    "title": "SQL"
+   },
+   "isTopConceptInScheme": [
+    {
+     "href": "https://ec.europa.eu/esco/api/resource/taxonomy?uri=http://data.europa.eu/esco/concept-scheme/6c930acd-c104-4ece-acf7-f44fd7333036&language=en",
+     "uri": "http://data.europa.eu/esco/concept-scheme/6c930acd-c104-4ece-acf7-f44fd7333036",
+     "title": "Digital"
+    }
+   ],
+   "isInScheme": [
+    {
+     "href": "https://ec.europa.eu/esco/api/resource/taxonomy?uri=http://data.europa.eu/esco/concept-scheme/member-skills&language=en",
+     "uri": "http://data.europa.eu/esco/concept-scheme/member-skills",
+     "title": "ESCO member skills"
+    },
+    {
+     "href": "https://ec.europa.eu/esco/api/resource/taxonomy?uri=http://data.europa.eu/esco/concept-scheme/6c930acd-c104-4ece-acf7-f44fd7333036&language=en",
+     "uri": "http://data.europa.eu/esco/concept-scheme/6c930acd-c104-4ece-acf7-f44fd7333036",
+     "title": "Digital"
+    },
+    {
+     "href": "https://ec.europa.eu/esco/api/resource/taxonomy?uri=http://data.europa.eu/esco/concept-scheme/skills&language=en",
+     "uri": "http://data.europa.eu/esco/concept-scheme/skills",
+     "title": "ESCO skills"
+    }
+   ],
+   "hasSkillType": [
+    {
+     "href": "https://ec.europa.eu/esco/api/resource/concept?uri=http://data.europa.eu/esco/skill-type/knowledge&language=en",
+     "uri": "http://data.europa.eu/esco/skill-type/knowledge",
+     "title": "knowledge"
+    }
+   ],
+   "hasReuseLevel": [
+    {
+     "href": "https://ec.europa.eu/esco/api/resource/concept?uri=http://data.europa.eu/esco/skill-reuse-level/sector-specific&language=en",
+     "uri": "http://data.europa.eu/esco/skill-reuse-level/sector-specific",
+     "title": "sector specific skills and competences",
+     "code": "Level 3"
+    }
+   ],
+   "broaderHierarchyConcept": [
+    {
+     "href": "https://ec.europa.eu/esco/api/resource/concept?uri=http://data.europa.eu/esco/isced-f/0613&language=en",
+     "uri": "http://data.europa.eu/esco/isced-f/0613",
+     "title": "software and applications development and analysis",
+     "code": "0613"
+    }
+   ],
+   "broaderSkill": [
+    {
+     "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586&language=en",
+     "uri": "http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586",
+     "title": "query languages",
+     "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+    }
+   ],
+   "isOptionalForOccupation": [
+    {
+     "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/b11e1742-5e28-4270-b081-b0193d85ee7d&language=en",
+     "uri": "http://data.europa.eu/esco/occupation/b11e1742-5e28-4270-b081-b0193d85ee7d",
+     "title": "database developer"
+    },
+    {
+     "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/e3229e40-f571-4b26-baca-29edc8fe313e&language=en",
+     "uri": "http://data.europa.eu/esco/occupation/e3229e40-f571-4b26-baca-29edc8fe313e",
+     "title": "computer scientist"
+    },
+    {
+     "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/f2b15a0e-e65a-438a-affb-29b9d50b77d1&language=en",
+     "uri": "http://data.europa.eu/esco/occupation/f2b15a0e-e65a-438a-affb-29b9d50b77d1",
+     "title": "software developer"
+    },
+    {
+     "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/bd272aee-adc9-4a06-a15c-a73b4b4a46a7&language=en",
+     "uri": "http://data.europa.eu/esco/occupation/bd272aee-adc9-4a06-a15c-a73b4b4a46a7",
+     "title": "ICT application developer"
+    }
+   ]
+  },
+  "_embedded": {
+   "ancestors": [
+    {
+     "title": "SQL",
+     "_links": {
+      "self": {
+       "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742&language=en",
+       "uri": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742"
+      }
+     },
+     "parents": [
+      "http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586",
+      "http://data.europa.eu/esco/isced-f/0613"
+     ]
+    },
+    {
+     "title": "query languages",
+     "_links": {
+      "self": {
+       "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586&language=en",
+       "uri": "http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586"
+      }
+     },
+     "parents": [
+      "http://data.europa.eu/esco/isced-f/0613"
+     ]
+    },
+    {
+     "title": "software and applications development and analysis",
+     "_links": {
+      "self": {
+       "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/isced-f/0613&language=en",
+       "uri": "http://data.europa.eu/esco/isced-f/0613"
+      }
+     },
+     "parents": [
+      "http://data.europa.eu/esco/isced-f/061"
+     ]
+    },
+    {
+     "title": "information and communication technologies (icts)",
+     "_links": {
+      "self": {
+       "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/isced-f/061&language=en",
+       "uri": "http://data.europa.eu/esco/isced-f/061"
+      }
+     },
+     "parents": [
+      "http://data.europa.eu/esco/isced-f/06"
+     ]
+    },
+    {
+     "title": "information and communication technologies (icts)",
+     "_links": {
+      "self": {
+       "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/isced-f/06&language=en",
+       "uri": "http://data.europa.eu/esco/isced-f/06"
+      }
+     },
+     "parents": [
+      "http://data.europa.eu/esco/skill/c46fcb45-5c14-4ffa-abed-5a43f104bb22"
+     ]
+    },
+    {
+     "title": "knowledge",
+     "_links": {
+      "self": {
+       "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/c46fcb45-5c14-4ffa-abed-5a43f104bb22&language=en",
+       "uri": "http://data.europa.eu/esco/skill/c46fcb45-5c14-4ffa-abed-5a43f104bb22"
+      }
+     },
+     "parents": []
+    },
+    {
+     "title": "software and applications development and analysis",
+     "_links": {
+      "self": {
+       "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/isced-f/0613&language=en",
+       "uri": "http://data.europa.eu/esco/isced-f/0613"
+      }
+     },
+     "parents": [
+      "http://data.europa.eu/esco/isced-f/061"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,25 +1,21 @@
 import { z } from "zod/v4";
-import { fail, handler, ok, requireProfile, verifySeed } from "@/lib/api";
-import { SQL_TASKS } from "@/lib/tasks/catalog";
-import { submitSql } from "@/lib/services/actions";
+import { handler, ok, requireProfile } from "@/lib/api";
+import { opsStore } from "@/lib/db";
+import { submitAttempt } from "@/lib/services/attempts";
 
 export const runtime = "nodejs";
 export const maxDuration = 60;
 
-const Body = z.object({ taskId: z.string(), sql: z.string().min(1).max(20000), seed: z.number().int(), sig: z.string(), projectId: z.string().optional() });
+const Body = z.object({ attemptId: z.string().uuid(), sql: z.string().min(1).max(20000) });
 
-/** Authoritative grading: hidden tests on 3 hidden seeds, server-side. Only this result counts. */
-export const POST = handler(Body, async ({ body, viewer, repo }) => {
-  const task = SQL_TASKS[body.taskId];
-  if (!task) return fail("Unknown task.", 404);
-  if (!verifySeed(viewer.userId!, body.seed, body.sig)) return fail("This attempt's dataset could not be verified. Reload the task to get a fresh one.", 400);
+/**
+ * POST /api/sql/submit  { attemptId, sql } -> { submissionId, replay }
+ * Authoritative grading on the attempt's hidden datasets. The attempt is the idempotency key:
+ * a replay returns the same submission; 409 while grading; 503 grading_delayed on an
+ * infrastructure fault (answer saved, retried by the worker).
+ */
+export const POST = handler(Body, async ({ body, viewer, repo, requestId }) => {
   await requireProfile(repo, viewer);
-  let meta: Record<string, unknown> = {};
-  if (body.projectId) {
-    const proj = await repo.getSubmission(body.projectId);
-    if (!proj || proj.user_id !== viewer.userId || proj.kind !== "project" || proj.variant_seed !== body.seed) return fail("Project not found.", 404);
-    meta = { project_id: proj.id, brief: (proj.meta as { brief?: unknown }).brief };
-  }
-  const sub = await submitSql(repo, viewer.userId!, task, body.sql, body.seed, { kind: body.projectId ? "project" : "sql", meta });
-  return ok({ submissionId: sub.id });
-});
+  const r = await submitAttempt(repo, opsStore(), viewer.userId!, body.attemptId, body.sql, { requestId });
+  return ok(r);
+}, { op: "sql.submit", rateLimit: { limit: 20 } });

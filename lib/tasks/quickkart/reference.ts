@@ -1,5 +1,5 @@
 /**
- * Fixture queries used by tests and the demo seed (scripts/seed-demo.ts).
+ * Fixture queries used by tests and the demo seed (scripts/demo/seed-demo.ts).
  * Never shown to users and never used for grading: the oracle is TypeScript.
  */
 

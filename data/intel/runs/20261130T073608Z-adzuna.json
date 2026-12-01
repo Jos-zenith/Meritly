@@ -1,0 +1,22 @@
+{
+ "run_id": "20261130T073608Z-adzuna",
+ "source": "adzuna",
+ "kind": "postings",
+ "started_at": "2026-11-30T07:36:08.465Z",
+ "versions": {},
+ "notes": [
+  "Register at https://developer.adzuna.com/signup. Commercial use needs a licence agreement with Adzuna."
+ ],
+ "status": "skipped_unconfigured",
+ "finished_at": "2026-11-30T07:36:08.466Z",
+ "params": {},
+ "counts": {},
+ "requests": {
+  "ok": 0,
+  "failed": 0,
+  "cache_hits": 0
+ },
+ "errors": [
+  "missing ADZUNA_APP_ID, ADZUNA_APP_KEY, ADZUNA_USAGE (trial_evaluation | personal_research | licensed)"
+ ]
+}

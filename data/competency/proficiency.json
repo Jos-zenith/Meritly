@@ -1,0 +1,481 @@
+{
+  "framework": "meritly-proficiency",
+  "version": "2026.11.30-1",
+  "owner": "Persona 06 (evidence & competency). Competency ids, labels and aliases are owned by data/competency/model.json (Persona 02) and are referenced, never redefined, here.",
+  "levels": {
+    "0": {
+      "name": "No accepted evidence",
+      "meaning": "Meritly holds no accepted evidence for this competency. This is NOT evidence of inability."
+    },
+    "1": {
+      "name": "Foundational demonstration",
+      "meaning": "Applied the competency correctly in a limited or guided setting: a foundation-level assessment, or an assessment that covers only a narrow slice of a broad competency."
+    },
+    "2": {
+      "name": "Independent application",
+      "meaning": "Solved a representative, intermediate-difficulty problem independently: every hidden check that tests the competency passed on every unseen dataset or session."
+    },
+    "3": {
+      "name": "Strong and transferable",
+      "meaning": "L2, and defended the same work in a viva covering edge cases and trade-offs, with the viva result accepted by a human reviewer."
+    }
+  },
+  "level_rules": {
+    "difficulty_caps": {
+      "foundation": 1,
+      "intermediate": 2,
+      "advanced": 2
+    },
+    "difficulty_caps_rationale": "A score cannot outrank the difficulty of the work: a foundation assessment can show at most foundational demonstration however high the score. L3 is never reachable from an assessment alone; it needs an accepted viva.",
+    "l3_requires": "an accepted viva on a submission that established L2 for the competency",
+    "independence": "Hidden-test evidence is independent by construction (server-issued attempt, unseen datasets). Hints used in the AI-output audit remove independence for that defect, which is why the audit produces a badge, not a level."
+  },
+  "freshness_classes": {
+    "fundamental": {
+      "reassess_after_days": 1095,
+      "rationale": "Reasoning about joins, grain, NULLs, validation and evaluation does not decay with tool releases. Evidence stays valid; after three years a reassessment is suggested, never forced."
+    },
+    "practice": {
+      "reassess_after_days": 730,
+      "rationale": "API and ML engineering practice shifts with common standards (e.g. authentication schemes, evaluation conventions). After two years a reassessment is suggested."
+    },
+    "tooling": {
+      "reassess_after_days": 548,
+      "rationale": "Product-specific tools (BI tools, cloud consoles) change visibly within 18 months."
+    },
+    "fast_moving": {
+      "reassess_after_days": 365,
+      "rationale": "LLM application development changes within a year."
+    }
+  },
+  "freshness_rule": "Age alone never removes a level. Past the class's reassessment age the competency is marked 'reassessment suggested' and its confidence is lowered one step; the level stays. Evidence from an assessment version marked evidence_valid=false is obsolete: it no longer supports a level and the competency needs reassessment.",
+  "conflict_rule": "A failure recorded AFTER the evidence that established the level, on an assessment of equal or higher difficulty for the same competency, is a conflict. One conflicting failure lowers confidence to low and flags the conflict; two or more conflicting failures with no newer pass mean the level is not currently supported (status needs_reassessment). Earlier failures followed by a pass are progress, not conflict.",
+  "confidence_rule": "high: two or more independent accepted demonstrations at the level (different submissions) and no conflict. medium: one accepted demonstration and no conflict. low: conflicting evidence, or past the reassessment age. AI-assessed evidence is provisional and never raises confidence until accepted by a reviewer.",
+  "evidence_sources": {
+    "sql": {
+      "kind": "deterministic_assessment",
+      "authoritative": true,
+      "validation": "Recorded by record_submission / record_submission_v2 from a server-graded attempt; outcome from hidden tests only."
+    },
+    "project": {
+      "kind": "deterministic_assessment",
+      "authoritative": true,
+      "validation": "Generated project graded by the same hidden-test harness on a fresh dataset."
+    },
+    "code": {
+      "kind": "deterministic_assessment",
+      "authoritative": true,
+      "validation": "Judge0-executed code graded by the pinned suite; provenance carries assessment, suite, dataset, grading versions and attempt."
+    },
+    "viva": {
+      "kind": "ai_assessed",
+      "authoritative": false,
+      "validation": "Deterministic pass rule over AI scores (Persona 05). Provisional until a reviewer accepts it; then it can confirm L3."
+    },
+    "writing": {
+      "kind": "ai_assessed",
+      "authoritative": false,
+      "validation": "AI rubric (T3). Provisional until a reviewer accepts it; then it can support at most L2."
+    },
+    "audit": {
+      "kind": "badge",
+      "authoritative": false,
+      "validation": "Deterministic witness datasets; contributes the AI-output-audit badge only, never a level."
+    },
+    "claim": {
+      "kind": "self_declared",
+      "authoritative": false,
+      "validation": "Context only. Never evidence."
+    },
+    "quiz": {
+      "kind": "deterministic_assessment",
+      "authoritative": true,
+      "validation": "Reserved; no quiz produces evidence today."
+    }
+  },
+  "assessment_caps": [
+    {
+      "assessment": "da.quickkart.clean",
+      "task_ids": [
+        "t1_clean"
+      ],
+      "difficulty": "foundation",
+      "competencies": {
+        "data_cleaning.dedup": 1,
+        "sql.null_handling": 1,
+        "business_logic.filters": 1,
+        "data_validation": 1
+      },
+      "rationale": "Single-table cleaning with explicit rules: foundational demonstration. L2 for de-duplication, NULL handling and filters comes from T2, which tests them inside multi-table aggregation."
+    },
+    {
+      "assessment": "da.quickkart.revenue",
+      "task_ids": [
+        "t2_revenue"
+      ],
+      "difficulty": "intermediate",
+      "competencies": {
+        "sql.joins": 2,
+        "sql.aggregation_grain": 2,
+        "sql.null_handling": 2,
+        "sql.aggregation": 2,
+        "data_cleaning.dedup": 2,
+        "business_logic.filters": 2,
+        "sql.window_functions": 2
+      },
+      "rationale": "Representative analyst task on messy multi-table data with trap-isolated hidden tests on three unseen datasets."
+    },
+    {
+      "assessment": "t3_explain",
+      "task_ids": [
+        "t3_explain"
+      ],
+      "difficulty": "intermediate",
+      "competencies": {
+        "communication.stakeholder": 2,
+        "problem_framing": 2
+      },
+      "rationale": "Written note to an ops lead grounded in the student's own numbers. AI-assessed: provisional until reviewed."
+    },
+    {
+      "assessment": "be.order_api",
+      "task_ids": [],
+      "difficulty": "intermediate",
+      "competencies": {
+        "rest_api": 2,
+        "api_security": 2,
+        "system_design": 1,
+        "python": 1
+      },
+      "rationale": "REST contract and authorisation are tested in depth (L2). Consistency cases cover idempotency and stock integrity of one service: a slice of system design (L1). One create-and-get case shows working Python, not Python proficiency in general (L1)."
+    },
+    {
+      "assessment": "ml.fraud_imbalanced",
+      "task_ids": [],
+      "difficulty": "intermediate",
+      "competencies": {
+        "ml.model_evaluation": 2,
+        "ml.feature_engineering": 2,
+        "machine_learning": 1,
+        "data_cleaning": 1,
+        "python": 1
+      },
+      "rationale": "Imbalanced-class evaluation and leakage avoidance are tested in depth (L2). Ranking quality on one dataset family, one missing-values probe and an output contract are narrow slices of broad competencies (L1)."
+    }
+  ],
+  "obsolete_versions": [],
+  "obsolete_versions_rationale": "Assessment versions whose evidence no longer satisfies current requirements (e.g. a suite later found to accept a wrong solution). Evidence from these versions stays in the ledger and history but no longer supports a level. Empty today.",
+  "competencies": {
+    "sql.joins": {
+      "freshness": "fundamental",
+      "behaviours": [
+        "Joins related tables on the correct keys",
+        "Chooses inner vs outer joins so that rows without matches are kept or dropped on purpose",
+        "Joins without introducing unintended duplication"
+      ],
+      "levels": {
+        "1": "Joins two tables correctly when the key and join type are given.",
+        "2": "Joins several tables on messy data without row loss or fan-out, unaided.",
+        "3": "Explains and defends join choices, including fan-out on one-to-many relationships and alternatives."
+      }
+    },
+    "sql.aggregation": {
+      "freshness": "fundamental",
+      "behaviours": [
+        "Aggregates with GROUP BY to the grain the question asks for",
+        "Applies business rules inside aggregates"
+      ],
+      "levels": {
+        "1": "Writes correct GROUP BY aggregates on one table.",
+        "2": "Produces correct business aggregates across joined, messy data.",
+        "3": "Defends aggregation choices and their edge cases."
+      }
+    },
+    "sql.aggregation_grain": {
+      "freshness": "fundamental",
+      "behaviours": [
+        "Keeps one row per entity at the intended grain",
+        "Aggregates child rows before joining them to parents"
+      ],
+      "levels": {
+        "1": "Recognises a grain problem when shown one.",
+        "2": "Avoids fan-out unaided when combining one-to-many tables.",
+        "3": "Explains how and why fan-out happens and alternative fixes."
+      }
+    },
+    "sql.null_handling": {
+      "freshness": "fundamental",
+      "behaviours": [
+        "Treats NULL deliberately in filters, joins and arithmetic",
+        "Uses COALESCE / IS NULL where the business rule requires it"
+      ],
+      "levels": {
+        "1": "Flags or filters NULL values in a single table.",
+        "2": "Handles NULLs correctly inside multi-table calculations.",
+        "3": "Explains NULL semantics (three-valued logic, NOT IN with NULLs) and their consequences."
+      }
+    },
+    "sql.window_functions": {
+      "freshness": "fundamental",
+      "behaviours": [
+        "Uses window functions (LAG, ROW_NUMBER, running totals) for period comparisons and ranking"
+      ],
+      "levels": {
+        "1": "Writes a window function from a worked example.",
+        "2": "Computes period-over-period figures correctly with window functions.",
+        "3": "Chooses between window functions and self-joins and explains the trade-off."
+      }
+    },
+    "data_cleaning.dedup": {
+      "freshness": "fundamental",
+      "behaviours": [
+        "Detects duplicated records",
+        "Removes duplicates without losing legitimate rows"
+      ],
+      "levels": {
+        "1": "Removes exact duplicates in one table.",
+        "2": "De-duplicates correctly within a multi-step calculation.",
+        "3": "Explains de-duplication choices (which copy to keep, near-duplicates)."
+      }
+    },
+    "data_validation": {
+      "freshness": "fundamental",
+      "behaviours": [
+        "Applies validity rules (e.g. negative prices are entry errors) before analysis",
+        "Flags rather than silently drops incomplete records when the rule says so"
+      ],
+      "levels": {
+        "1": "Applies stated validity rules to one table.",
+        "2": "Designs and applies validity checks across sources.",
+        "3": "Defends validation rules and their effect on results."
+      }
+    },
+    "business_logic.filters": {
+      "freshness": "fundamental",
+      "behaviours": [
+        "Turns business rules (exclude cancelled orders, a reporting month) into correct filters"
+      ],
+      "levels": {
+        "1": "Applies stated filters in a single-table query.",
+        "2": "Applies business rules correctly at the right step of a multi-table calculation.",
+        "3": "Explains how each rule changes the result and where it must be applied."
+      }
+    },
+    "communication.stakeholder": {
+      "freshness": "fundamental",
+      "behaviours": [
+        "Leads with the answer for a non-technical reader",
+        "Recommends a concrete action"
+      ],
+      "levels": {
+        "1": "States a finding in plain language.",
+        "2": "Writes a short, answer-first note with figures and a concrete recommendation.",
+        "3": "Tailors and defends communication for different stakeholders."
+      }
+    },
+    "problem_framing": {
+      "freshness": "fundamental",
+      "behaviours": [
+        "Names the driver of a change using the data",
+        "States limitations and assumptions"
+      ],
+      "levels": {
+        "1": "Restates the business question.",
+        "2": "Identifies the driver with supporting figures and a stated limitation.",
+        "3": "Frames competing explanations and how to test them."
+      }
+    },
+    "rest_api": {
+      "freshness": "practice",
+      "behaviours": [
+        "Implements endpoints to a contract (status codes, bodies, pagination)",
+        "Validates request payloads without side effects"
+      ],
+      "levels": {
+        "1": "Implements simple endpoints from a worked example.",
+        "2": "Implements a service that meets a full contract, including validation and pagination, on hidden sessions.",
+        "3": "Defends API design choices and edge cases."
+      }
+    },
+    "api_security": {
+      "freshness": "practice",
+      "behaviours": [
+        "Requires authentication on every endpoint",
+        "Enforces ownership: no access to other users' resources",
+        "Does not reveal the existence of others' resources"
+      ],
+      "levels": {
+        "1": "Adds authentication checks when told where.",
+        "2": "Enforces authentication and object-level authorisation across an API unaided.",
+        "3": "Explains authorisation threats (e.g. BOLA) and defences."
+      }
+    },
+    "system_design": {
+      "freshness": "practice",
+      "behaviours": [
+        "Keeps data consistent under retries and failures (idempotency, atomic reservations)"
+      ],
+      "levels": {
+        "1": "Implements idempotency and all-or-nothing updates in a single service.",
+        "2": "Designs consistency across components (not yet assessable).",
+        "3": "Defends consistency trade-offs at system scale (not yet assessable)."
+      }
+    },
+    "python": {
+      "freshness": "practice",
+      "behaviours": [
+        "Writes working Python programs that meet an input/output contract"
+      ],
+      "levels": {
+        "1": "Writes a working program for a well-specified task.",
+        "2": "Writes idiomatic, tested Python for open-ended problems (not yet assessable on its own).",
+        "3": "Not defined for this pathway set."
+      }
+    },
+    "ml.model_evaluation": {
+      "freshness": "practice",
+      "behaviours": [
+        "Evaluates classifiers with metrics suited to class imbalance",
+        "Chooses a decision threshold against a stated business constraint"
+      ],
+      "levels": {
+        "1": "Computes standard metrics from given predictions.",
+        "2": "Selects metrics and a threshold that meet a business constraint on unseen data.",
+        "3": "Defends evaluation and threshold choices and their failure modes."
+      }
+    },
+    "ml.feature_engineering": {
+      "freshness": "practice",
+      "behaviours": [
+        "Builds features available at prediction time",
+        "Avoids target leakage from post-event fields"
+      ],
+      "levels": {
+        "1": "Builds features from a given list.",
+        "2": "Excludes leaking features and builds valid features unaided, verified on perturbed data.",
+        "3": "Explains leakage risks and detection."
+      }
+    },
+    "machine_learning": {
+      "freshness": "practice",
+      "behaviours": [
+        "Trains models that rank and generalise on unseen samples"
+      ],
+      "levels": {
+        "1": "Trains a model that generalises on one problem family.",
+        "2": "Selects and validates models across problem types (not yet assessable).",
+        "3": "Not defined for this pathway set."
+      }
+    },
+    "data_cleaning": {
+      "freshness": "fundamental",
+      "behaviours": [
+        "Handles missing values deliberately"
+      ],
+      "levels": {
+        "1": "Handles missing values so a model keeps working on degraded data.",
+        "2": "Cleans and validates multi-source data (see the data_cleaning.* sub-competencies).",
+        "3": "Defends cleaning choices."
+      }
+    },
+    "excel": {
+      "freshness": "tooling",
+      "behaviours": [
+        "Builds lookups, pivots and checks in spreadsheets"
+      ],
+      "levels": {
+        "1": "Uses lookups and pivots.",
+        "2": "Builds a validated spreadsheet model.",
+        "3": "—"
+      }
+    },
+    "data_visualization": {
+      "freshness": "tooling",
+      "behaviours": [
+        "Builds charts and dashboards that answer a question correctly"
+      ],
+      "levels": {
+        "1": "Builds a correct chart for a given question.",
+        "2": "Builds and validates a dashboard for stakeholders.",
+        "3": "—"
+      }
+    },
+    "statistics": {
+      "freshness": "fundamental",
+      "behaviours": [
+        "Uses descriptive statistics and simple tests correctly"
+      ],
+      "levels": {
+        "1": "Computes and interprets descriptive statistics.",
+        "2": "Chooses and interprets tests (e.g. A/B) correctly.",
+        "3": "—"
+      }
+    },
+    "databases": {
+      "freshness": "practice",
+      "behaviours": [
+        "Designs relational schemas with keys and constraints"
+      ],
+      "levels": {
+        "1": "Creates tables with keys.",
+        "2": "Designs a normalised schema for a service.",
+        "3": "—"
+      }
+    },
+    "testing": {
+      "freshness": "practice",
+      "behaviours": [
+        "Writes automated tests for application behaviour"
+      ],
+      "levels": {
+        "1": "Writes unit tests for given functions.",
+        "2": "Tests a service's behaviour and edge cases.",
+        "3": "—"
+      }
+    },
+    "git": {
+      "freshness": "tooling",
+      "behaviours": [
+        "Uses branches, commits and pull requests"
+      ],
+      "levels": {
+        "1": "Commits and branches.",
+        "2": "Collaborates through pull requests and resolves conflicts.",
+        "3": "—"
+      }
+    },
+    "scikit_learn": {
+      "freshness": "practice",
+      "behaviours": [
+        "Builds pipelines and models with scikit-learn"
+      ],
+      "levels": {
+        "1": "Fits a model with scikit-learn.",
+        "2": "Builds a validated pipeline.",
+        "3": "—"
+      }
+    },
+    "pandas": {
+      "freshness": "practice",
+      "behaviours": [
+        "Transforms tabular data with pandas"
+      ],
+      "levels": {
+        "1": "Filters and aggregates a DataFrame.",
+        "2": "Builds a reliable data-processing pipeline.",
+        "3": "—"
+      }
+    },
+    "dsa": {
+      "freshness": "fundamental",
+      "behaviours": [
+        "Chooses data structures and algorithms with suitable complexity"
+      ],
+      "levels": {
+        "1": "Implements standard structures.",
+        "2": "Chooses structures for a problem's constraints.",
+        "3": "—"
+      }
+    }
+  }
+}

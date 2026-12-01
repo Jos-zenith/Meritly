@@ -7,7 +7,9 @@ import crypto from "node:crypto";
 import { nodeRunner } from "@/lib/grader/runner-node";
 import { gradeSqlTask, SqlGrading, visibleDataset } from "@/lib/grader/harness";
 import { gradeAuditWitnesses } from "@/lib/grader/audit-witness";
-import { rowsFromRubric, rowsFromSqlGrading, rowsFromViva } from "@/lib/engine/evidence";
+import { rowsFromRubric, rowsFromSqlGrading, rowsFromViva, rowsFromVivaOutcome } from "@/lib/engine/evidence";
+import { evaluateTurnV2, isV2, nextQuestionV2, vivaDone, vivaOutcome } from "@/lib/ai/viva/service";
+import { capFor } from "@/lib/evidence/model";
 import { schedule, replanReasons } from "@/lib/engine/roadmap";
 import type { Repo } from "@/lib/db/repo";
 import type { Profile, Submission, VivaSession, VivaTurn, RoadmapRow } from "@/lib/db/types";
@@ -16,6 +18,8 @@ import { t2VisibleOutput } from "./workspace";
 import { AI_QUERY, auditVerified, DEFECTS, defectFound } from "@/lib/tasks/audit";
 import { t3Facts } from "@/lib/tasks/t3-facts";
 import { LlmUnavailable, FRIENDLY } from "@/lib/llm/client";
+import { DomainError } from "@/lib/obs/log";
+import { gradable } from "@/lib/assessment/private/quickkart";
 import { judgeRubric, T3_CRITERIA, auditCriteria } from "@/lib/llm/prompts/rubric";
 import { wordCount } from "@/lib/llm/guards";
 import { phraseProject, phraseRoadmap, templatePhrase, PhraseItem } from "@/lib/llm/prompts/phrasing";
@@ -25,18 +29,24 @@ import { latestSnapshot, taxonomy } from "./market";
 import { userState } from "./state";
 import type { Viewer } from "@/lib/db";
 
-export class Forbidden extends Error {}
+/** @deprecated use DomainError("forbidden", ...); kept so existing imports keep compiling. */
+export class Forbidden extends DomainError { constructor(message: string) { super("forbidden", "forbidden", message); } }
 export const assertWritable = (v: Viewer) => { if (v.readOnly || !v.userId) throw new Forbidden("This is a read-only demo account. Start your own session to submit work."); };
 
 export const newSeed = () => crypto.randomInt(1, 2_000_000_000);
 
 // ------------------------------------------------------------------ SQL
 
+/**
+ * OFFLINE ONLY (seed script, tests): grade with the legacy seed-derived hidden datasets and record
+ * atomically. Student submissions go through lib/services/attempts.ts (server-issued attempts).
+ */
 export async function submitSql(repo: Repo, userId: string, task: SqlTask, sql: string, variantSeed: number, extra: { kind?: Submission["kind"]; meta?: Record<string, unknown> } = {}) {
-  const grading = await gradeSqlTask(task, sql, variantSeed, nodeRunner);
-  const sub = await repo.insertSubmission({ user_id: userId, task_id: task.id, kind: extra.kind ?? "sql", variant_seed: variantSeed, answer: sql, grading, meta: extra.meta ?? {} });
-  if (!grading.guard_error) await repo.appendEvidence(userId, rowsFromSqlGrading(sub.id, grading.competencies, grading.graded_at, extra.kind === "project" ? "project" : "sql"));
-  return sub;
+  const grading = await gradeSqlTask(gradable(task.id), sql, variantSeed, nodeRunner);
+  const kind = extra.kind ?? "sql";
+  const evidence = grading.guard_error ? [] : rowsFromSqlGrading("", grading.competencies, grading.graded_at, kind === "project" ? "project" : "sql");
+  const id = await repo.recordSubmission(userId, null, { user_id: userId, task_id: task.id, kind, variant_seed: variantSeed, answer: sql, grading, meta: extra.meta ?? {} }, evidence);
+  return (await repo.getSubmission(id))!;
 }
 
 // ------------------------------------------------------------------ T3 writing
@@ -80,7 +90,7 @@ export async function submitT3(repo: Repo, userId: string, text: string, t2Submi
     if (!(e instanceof LlmUnavailable)) throw e;
     grading = { ...base, status: "ai_unavailable", unavailable_reason: e.message };
   }
-  const sub = await repo.insertSubmission({ user_id: userId, task_id: T3.id, kind: "writing", variant_seed: t2.variant_seed, answer: text, grading, meta: { t2_submission: t2SubmissionId } });
+  let evidence: ReturnType<typeof rowsFromRubric> = [];
   if (grading.status === "graded" && grading.criteria) {
     const per = new Map<string, { score: number; max: number }>();
     for (const c of grading.criteria) {
@@ -89,9 +99,11 @@ export async function submitT3(repo: Repo, userId: string, text: string, t2Submi
       e.max += 2;
       per.set(c.competency, e);
     }
-    await repo.appendEvidence(userId, rowsFromRubric(sub.id, [...per].map(([competency, v]) => ({ competency, ...v })), grading.confidence === "low" ? "low" : "medium", grading.graded_at));
+    evidence = rowsFromRubric("", [...per].map(([competency, v]) => ({ competency, ...v })), grading.confidence === "low" ? "low" : "medium", grading.graded_at);
   }
-  return sub;
+  // Submission and evidence in one transaction.
+  const id = await repo.recordSubmission(userId, null, { user_id: userId, task_id: T3.id, kind: "writing", variant_seed: t2.variant_seed, answer: text, grading, meta: { t2_submission: t2SubmissionId } }, evidence);
+  return (await repo.getSubmission(id))!;
 }
 
 // ------------------------------------------------------------------ AI-output audit
@@ -157,14 +169,12 @@ export async function submitAudit(repo: Repo, userId: string, input: { sql: stri
     rule: "AI-verified requires all 3 defects fixed (witness datasets) and at least 2 found without a hint.",
     graded_at: new Date().toISOString(),
   };
-  const sub = await repo.insertSubmission({ user_id: userId, task_id: "a1_revenue_audit", kind: "audit", variant_seed: null, answer: input.sql, grading, meta: { marks: input.marks, hints_used: input.hints_used } });
-  if (verified) {
-    await repo.appendEvidence(userId, [...new Set(DEFECTS.flatMap((d) => d.competencies))].map((competency) => ({
-      competency, level: 0 as const, outcome: "verified" as const, ai_verified: true, source_submission: sub.id, source_kind: "audit" as const,
-      reason: `Audited an AI-written query: fixed ${DEFECTS.length}/3 defects (witness datasets), ${Object.values(unaided).filter(Boolean).length} found unaided`, confidence: "high" as const, assessed_at: grading.graded_at,
-    })));
-  }
-  return sub;
+  const evidence = verified ? [...new Set(DEFECTS.flatMap((d) => d.competencies))].map((competency) => ({
+    competency, level: 0 as const, outcome: "verified" as const, ai_verified: true, source_submission: null, source_kind: "audit" as const,
+    reason: `Audited an AI-written query: fixed ${DEFECTS.length}/3 defects (witness datasets), ${Object.values(unaided).filter(Boolean).length} found unaided`, confidence: "high" as const, assessed_at: grading.graded_at,
+  })) : [];
+  const id = await repo.recordSubmission(userId, null, { user_id: userId, task_id: "a1_revenue_audit", kind: "audit", variant_seed: null, answer: input.sql, grading, meta: { marks: input.marks, hints_used: input.hints_used } }, evidence);
+  return (await repo.getSubmission(id))!;
 }
 
 export { AI_QUERY };
@@ -204,8 +214,34 @@ export async function recordQuestion(repo: Repo, viva: VivaSession, sub: Submiss
   return turn;
 }
 
+/** viva@2: next adaptive question, or null when the viva is complete. Historical v1 vivas use recordQuestion. */
+export async function nextVivaQuestion(repo: Repo, viva: VivaSession, sub: Submission, sessionId: string | null): Promise<VivaTurn | null> {
+  const turn = await nextQuestionV2(sub, viva.turns, sessionId);
+  if (!turn) return null;
+  await repo.updateViva(viva.id, { turns: [...viva.turns, turn] });
+  return turn;
+}
+
 export async function answerViva(repo: Repo, userId: string, viva: VivaSession, answer: string, sessionId: string) {
   const sub = (await repo.getSubmission(viva.submission_id))!;
+  if (viva.turns.length && isV2(viva.turns)) {
+    const cur0 = viva.turns[viva.turns.length - 1];
+    if (!cur0 || cur0.answer) throw new Error("No open question.");
+    const cur = await evaluateTurnV2(sub, viva.turns, answer, sessionId);
+    const turns = [...viva.turns.slice(0, -1), cur];
+    if (!vivaDone(turns)) {
+      await repo.updateViva(viva.id, { turns });
+      return { turn: cur, result: null };
+    }
+    const outcome = vivaOutcome(turns);
+    let rows: ReturnType<typeof rowsFromVivaOutcome> = [];
+    if (!outcome.unavailable) {
+      rows = rowsFromVivaOutcome(await repo.listEvidence(userId), sub.id, outcome, new Date().toISOString());
+      outcome.granted = rows.map((r) => r.competency);
+    }
+    await repo.finishViva(userId, viva.id, turns, outcome, rows);
+    return { turn: cur, result: outcome };
+  }
   const turns = [...viva.turns];
   const cur = turns[turns.length - 1];
   if (!cur || cur.answer) throw new Error("No open question.");
@@ -224,14 +260,17 @@ export async function answerViva(repo: Repo, userId: string, viva: VivaSession, 
     const low = unavailable || scored.some((s) => s?.confidence === "low");
     const passed = !unavailable && total >= 12 && !low;
     result = { total, max: 18, passed, confidence: low ? "low" : "medium", needs_review: low, unavailable, label: "AI-assessed (uncalibrated beta)", rule: "Pass = total >= 12/18 with no low-confidence turn; gives L3 for competencies at L2 on this submission." };
+    let rows: ReturnType<typeof rowsFromViva> = [];
     if (!unavailable) {
       const ledger = await repo.listEvidence(userId);
-      const rows = rowsFromViva(ledger, sub.id, total, low ? "low" : "medium", new Date().toISOString());
-      await repo.appendEvidence(userId, rows);
+      rows = rowsFromViva(ledger, sub.id, total, low ? "low" : "medium", new Date().toISOString());
       (result as Record<string, unknown>).granted = rows.map((r) => r.competency);
     }
+    // Result and L3 evidence in one transaction; a repeated call is a no-op.
+    await repo.finishViva(userId, viva.id, turns, result, rows);
+  } else {
+    await repo.updateViva(viva.id, { turns });
   }
-  await repo.updateViva(viva.id, { turns, result });
   return { turn: cur, result };
 }
 
@@ -248,9 +287,11 @@ export async function currentRoadmap(repo: Repo, profile: Profile, opts: { force
   const needNew = !latest || opts.force || reasons.length > 0;
   if (!needNew || !opts.persist) return { row: latest, reasons: needNew ? reasons : [], state: st, stale: needNew && !opts.persist };
 
-  const plan = schedule({ gaps: st.gaps, taxonomy, hoursPerWeek: profile.hours_per_week, targetWeeks: profile.target_weeks });
+  const targets = new Map(st.readiness.requirements.map((r) => [r.requirement.competency, r.requirement.target_level as number]));
+  const plan = schedule({ gaps: st.gaps, taxonomy, hoursPerWeek: profile.hours_per_week, targetWeeks: profile.target_weeks, canReach: (taskId, c) => capFor(taskId, c) >= (targets.get(c) ?? 2) });
   const snap = latestSnapshot(st.role);
-  const items: PhraseItem[] = [...plan.items, ...plan.later].map((i) => ({ id: i.id, kind: i.kind, title: i.title, focus: i.focus, evidence_rule: i.evidence_rule, deliverable: i.deliverable, facts: i.facts }));
+  const observed = observedFailures(await repo.listEvidence(profile.id));
+  const items: PhraseItem[] = [...plan.items, ...plan.later].map((i) => ({ id: i.id, kind: i.kind, title: i.title, focus: i.focus, evidence_rule: i.evidence_rule, deliverable: i.deliverable, facts: i.facts.map((f, k) => ({ ...f, observed: f.state === "weakness" ? observed.get(i.targets[k] ?? "") ?? null : null })) }));
   let phrasing: Record<string, { title: string; why: string; deliverable: string }>;
   let source: "llm" | "template" = "template";
   try {
@@ -267,6 +308,23 @@ export async function currentRoadmap(repo: Repo, profile: Profile, opts: { force
   return { row, reasons, state: st, stale: false };
 }
 
+/**
+ * Observed behaviour per competency for recommendation reasons: the latest FAILED evidence row's
+ * deterministic reason (which hidden checks failed). Facts only; no AI involved.
+ */
+export function observedFailures(ledger: { competency: string; outcome: string; reason: string; assessed_at: string; source_kind: string }[]): Map<string, string> {
+  const out = new Map<string, string>();
+  const latest = [...ledger].sort((a, b) => b.assessed_at.localeCompare(a.assessed_at));
+  for (const r of latest) {
+    if (out.has(r.competency) || !["sql", "project", "code"].includes(r.source_kind)) continue;
+    if (r.outcome === "passed") { out.set(r.competency, ""); continue; }
+    const m = r.reason.match(/among:\s*(.+)$/);
+    if (r.outcome === "failed" && m) out.set(r.competency, `failed the hidden check(s): ${m[1].replace(/_/g, " ").slice(0, 120)}`);
+  }
+  for (const [k, v] of out) if (!v) out.delete(k);
+  return out;
+}
+
 export type { RoadmapRow };
 
 // ------------------------------------------------------------------ generated project
@@ -275,7 +333,7 @@ export async function generateProject(repo: Repo, profile: Profile, sessionId: s
   const st = await userState(repo, profile, "data_analyst");
   const target = st.gaps.find((g) => g.node.assessable && g.node.band === "High" && g.severity > 0.3) ?? st.gaps.find((g) => g.node.assessable && g.severity > 0);
   const comp = target?.node.id ?? "sql.aggregation_grain";
-  const task = Object.values(SQL_TASKS).find((t) => t.tests.some((x) => x.competencies.includes(comp))) ?? T2;
+  const task = Object.values(SQL_TASKS).find((t) => gradable(t.id).tests.some((x) => x.competencies.includes(comp))) ?? T2;
   const seed = newSeed();
   const ds = visibleDataset(seed);
   const summary = `${ds.orders.length} order rows, ${ds.order_items.length} items, ${ds.refunds.length} refunds across September-October 2026 (seed ${seed}).`;

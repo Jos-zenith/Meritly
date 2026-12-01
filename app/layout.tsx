@@ -4,6 +4,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import { getViewer } from "@/lib/db";
 import { ExitDemo } from "@/components/session-buttons";
+import { MainNav } from "@/components/main-nav";
 
 // Self-hosted (SIL OFL fonts from @fontsource) so builds never depend on a network font fetch.
 const display = localFont({ src: [{ path: "./fonts/bricolage-grotesque-latin-700-normal.woff2", weight: "700" }, { path: "./fonts/bricolage-grotesque-latin-800-normal.woff2", weight: "800" }], variable: "--font-bricolage", display: "swap" });
@@ -15,14 +16,6 @@ export const metadata: Metadata = {
   description: "Real job descriptions become graded work samples. See where you stand, what to do next, and what you have proved.",
 };
 
-const NAV = [
-  ["Discover", "/discover"],
-  ["Market", "/market/data_analyst"],
-  ["Assess", "/assess"],
-  ["Gaps", "/gaps"],
-  ["Roadmap", "/roadmap"],
-  ["Passport", "/passport/me"],
-] as const;
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const viewer = await getViewer();
@@ -40,18 +33,13 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             <span className="display text-2xl">Meritly</span>
             <span className="hidden border-l-[1.5px] border-line pl-3 text-xs font-medium tracking-wide text-ink-soft sm:inline">Aptitude meets applicability</span>
           </Link>
-          <nav aria-label="Main" className="-mx-1 flex max-w-full gap-1 overflow-x-auto text-sm font-medium">
-            {NAV.map(([label, href]) => (
-              <Link key={href} href={href} className="rounded-full px-3 py-1.5 text-ink-soft hover:bg-white hover:text-ink">{label}</Link>
-            ))}
-            <Link href="/profile" className="rounded-full border-[1.5px] border-ink px-3 py-1 text-ink hover:bg-white">Profile</Link>
-          </nav>
+          <MainNav />
         </header>
         <main className="mx-auto max-w-6xl px-5 pb-24 pt-12 md:px-8 md:pt-16">{children}</main>
         <footer className="mx-auto max-w-6xl px-5 pb-10 text-sm text-ink-soft md:px-8">
           <div className="flex flex-wrap items-center justify-between gap-3 border-t-[1.5px] border-line pt-6">
             <span><b className="text-ink">Meritly</b> · Aptitude meets applicability. Evidence, not claims: grading is deterministic, and AI is labelled wherever it is used.</span>
-            <Link href="/how-it-works" className="underline underline-offset-4">How scoring works</Link>
+            <Link href="/how-it-works" className="inline-flex min-h-6 items-center underline underline-offset-4">How scoring works</Link>
           </div>
         </footer>
       </body>

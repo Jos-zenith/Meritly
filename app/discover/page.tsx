@@ -2,7 +2,9 @@ import Link from "next/link";
 import { getViewer, repoFor } from "@/lib/db";
 import { AiLabel, ButtonLink, CardTitle, DetLabel, Notice, PageHeader, PillCard, Section, StaggerGrid, Tag, TagRow } from "@/components/ui/kit";
 import { TasteTasks } from "@/components/taste-tasks";
-import { jdsFor, latestSnapshot } from "@/lib/services/market";
+import { gapSegment, jdsFor, latestSnapshot, latestV2, sourceInfo } from "@/lib/services/market";
+import { sourceText } from "@/lib/source-text";
+import { SourceLine } from "@/components/source-line";
 import { ROLE_LABELS, ROLES, Role } from "@/lib/market/types";
 import { rankRoles, TASTE_BACKEND, TASTE_ML, TASTE_SQL } from "@/lib/tasks/taste";
 import { phraseTaste } from "@/lib/llm/prompts/phrasing";
@@ -35,19 +37,23 @@ export default async function Discover() {
     const snap = latestSnapshot(role);
     const jds = jdsFor(role);
     const salary = jds.map((j) => j.extraction.salary_text).filter((x): x is string => !!x && /\d/.test(x)).slice(0, 2);
-    const resp = jds.flatMap((j) => j.extraction.responsibilities.filter((x) => !isBlurb(x)).slice(0, 1)).filter((x) => x.length > 25 && x.length < 120).slice(0, 3);
-    return { role, snap, salary, resp, rank: ranked.find((r) => r.role === role)! };
+    const resp = jds.flatMap((j) => (j.extraction.responsibilities ?? []).filter((x) => !isBlurb(x)).slice(0, 1)).filter((x) => x.length > 25 && x.length < 120).slice(0, 3);
+    return { role, snap, v2: latestV2(role, gapSegment(role)), salary, resp, rank: ranked.find((r) => r.role === role)! };
   });
 
   return (
     <div>
       <PageHeader eyebrow="Discover career paths" title="Not sure yet? Try the work before you pick the role." lead="Three 4-minute taste tasks, one per role, graded by plain code. Your result and your interests rank the roles: 0.6 × how you did + 0.4 × interest match.">
-        <div className="flex flex-wrap gap-2"><DetLabel /><Tag tone="ink">Role cards built from scraped JDs</Tag></div>
+        <div className="flex flex-wrap gap-2"><DetLabel /><Tag tone="ink">Role cards built from collected postings (legacy scrape)</Tag></div>
       </PageHeader>
+
+      <Notice tone="amber" title="Taste tasks show initial fit, not proven aptitude" className="mb-14">
+        Each one is a single 4-minute sample: it tells you which kind of work you enjoyed and coped with today, nothing more. Results only rank roles on this page. They <b>never</b> add to your evidence ladder, gap map or passport; graded work samples do that.
+      </Notice>
 
       {tried > 0 && (
         <PillCard tone={ROLE_TONE[ranked[0].role]} size="md" className="mb-16 px-9 py-10">
-          <p className="eyebrow mb-2">Your ranking ({tried} of 3 taste tasks done)</p>
+          <p className="eyebrow mb-2">Your initial-fit ranking ({tried} of 3 taste tasks done) · not evidence of aptitude</p>
           <ol className="grid gap-3">
             {ranked.slice(0, 2).map((r, i) => (
               <li key={r.role}>
@@ -66,16 +72,18 @@ export default async function Discover() {
       )}
 
       <StaggerGrid cols={2}>
-        {cards.map(({ role, snap, salary, resp, rank }) => (
+        {cards.map(({ role, snap, v2, salary, resp, rank }) => (
           <PillCard key={role} tone={ROLE_TONE[role]} href={`/market/${role}`} className="flex min-h-[330px] flex-col items-center justify-between px-10 py-12 text-center">
             <div>
-              <CardTitle>{ROLE_LABELS[role]}</CardTitle>
-              <p className="mt-2 text-sm text-ink-soft">{snap?.jd_count ?? 0} fresher JDs · {fmtDate(snap?.date_range?.from)} – {fmtDate(snap?.date_range?.to)}</p>
+              <CardTitle as="h2">{ROLE_LABELS[role]}</CardTitle>
+              <p className="mt-2 text-sm text-ink-soft">n = {snap?.jd_count ?? 0} postings · posted {fmtDate(snap?.date_range?.from)} – {fmtDate(snap?.date_range?.to)}</p>
               {resp.length > 0 && <p className="mx-auto mt-3 max-w-[22rem] text-sm"><b>A day in the role:</b> {resp.join(" · ")}</p>}
               {salary.length > 0 && <p className="mt-2 text-xs text-ink-soft">Salary text in JDs: {salary.join(" | ")}</p>}
             </div>
             <div className="mt-5 grid gap-2">
-              <TagRow>{snap?.weights.slice(0, 4).map((w) => <Tag key={w.skill} tone={ROLE_TONE[role]}>{w.label}</Tag>)}</TagRow>
+              <SourceLine className="justify-center text-left" text={sourceText(sourceInfo(role))} />
+              <TagRow>{(v2?.displayable ? v2.competencies.slice(0, 4) : []).map((c) => <Tag key={c.id} tone={ROLE_TONE[role]} title={`${c.postings} of ${v2!.n} postings`}>{c.label} · {c.postings}/{v2!.n}</Tag>)}</TagRow>
+              {v2 && !v2.displayable && <p className="text-xs font-medium text-orange-ink">Too few postings ({v2.n}) to rank competencies for this role yet.</p>}
               <p className="text-xs text-ink-soft">{rank.performance === null ? (role === "frontend_fullstack" ? "No taste task yet" : "Taste task not tried") : `Your taste task: ${rank.performance}/100`} · interest match {rank.interest}%{role === "data_analyst" ? " · full graded pathway" : " · market map + roadmap"}</p>
             </div>
           </PillCard>

@@ -41,6 +41,12 @@ data/                taxonomy, committed structured JDs, market snapshots (raw s
 11. **Snapshot diff.** The two scrape rounds (same day, ~30 minutes apart) were built as two snapshots, so the diff on `/market` compares two real data batches, not a backfill.
 12. **Market data at runtime** comes from the committed files. `build-graph` also upserts to Supabase (`jds`, `market_snapshots`) when it is configured.
 13. **Cut items (per the brief's cut order):** L1 concept checks. Nothing grants L1 today; the state still exists in the engine.
+15. **Role classifier fix (pre-submission).** The title rules ended in ``, so stems such as "data scien" and "react" never matched "Scientist" or "REACTJS", and underscores blocked word boundaries. 33 in-scope postings had been filed as "other" (role total 113). After the fix the role total is 146 (DA 62, Backend 28, AI/ML 35, Frontend 21) and 9 genuinely out-of-scope postings remain. Tested in `tests/classify.test.ts`.
+16. **Salary text needs a pay keyword.** A currency amount alone no longer counts, and benefit and company-financial lines (gift, insurance, revenue, crore, bonus…) are rejected. This removed three false positives, including "anniversary gift of INR 1500". Tested in `tests/salary.test.ts`.
+17. **Provenance on every market number.** `sourceInfo(role)` → one line: source, retrieval date, n, posting window and extraction method. It is shown on the landing, market, discover, gaps, roadmap, passport and paste-a-JD views.
+18. **Taste tasks are labelled "initial fit, not evidence"** and never write to the ledger.
+19. **Demo journey.** `pnpm seed` runs Priya through: T1 pass → T2 fan-out fail → T3 (scored only with a key) → audit 2/3 → roadmap v1 → T2 retest on a new dataset (7/7) → roadmap v2, whose reason the engine computes → viva (only with a key). `/journey` renders this timeline from the stored records.
+20. **Live AI check.** `/how-it-works` → "Run a live AI check", or `pnpm ai:check`: one uncached FAST-tier extraction of a fixed sample JD, showing model, latency, tokens and how many skills the quote guard dropped.
 14. **Fonts** are self-hosted (`next/font/local`) because build-time Google Fonts fetching was flaky.
 
 ## LLM layer

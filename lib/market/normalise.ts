@@ -4,7 +4,7 @@
  */
 import type { RawPosting, RoleOrOther } from "./types";
 
-const SENIOR_TITLE = /\b(senior|sr\.?|lead|principal|staff|manager|head|director|architect|vp|vice president|chief|expert|specialist ii|iii|iv)\b/i;
+export const SENIOR_TITLE = /\b(senior|sr\.?|lead|principal|staff|manager|head|director|architect|vp|vice president|chief|expert|specialist ii|iii|iv)\b/i;
 
 /** Minimum years of experience stated in the text, or null when none is stated. */
 export function experienceMinYears(text: string): number | null {
@@ -33,19 +33,23 @@ export function isFresherLevel(p: Pick<RawPosting, "title" | "description_text">
   return { ok: true, reason: null };
 }
 
-const ROLE_RULES: [RoleOrOther, RegExp][] = [
-  ["ml_engineer", /\b(machine learning|ml\b|ai\/ml|ml\/ai|ai engineer|artificial intelligence|deep learning|data scien|computer vision|nlp|gen ?ai|llm|mlops)\b/i],
-  ["data_analyst", /\b(data analy|business analy|analytics|bi (developer|analyst)|business intelligence|mis (analyst|executive)|reporting analyst|insights analyst|power bi|sql analyst|data associate)/i],
-  ["frontend_fullstack", /\b(front[\s-]?end|full[\s-]?stack|react|angular|vue|ui developer|web developer|mern|mean stack)\b/i],
-  ["backend_dev", /\b(back[\s-]?end|java developer|node(\.?js)? developer|python developer|golang|api developer|spring|\.net developer|php developer|software engineer|software developer|sde)\b/i],
+export const ROLE_RULES: [RoleOrOther, RegExp][] = [
+  // No trailing \b: stems like "data scien" and "react" must match "scientist" and "reactjs".
+  ["ml_engineer", /\b(machine learning|ml\b|ai\/ml|ml\/ai|aiml|ai (?:engineer|developer|services|orchestration)|ai forward deployed|artificial intelligence|deep learning|data scien|data sceint|applied scientist|computer vision|nlp\b|gen ?ai|llm|mlops)/i],
+  ["data_analyst", /\b(data analy|business analy|analytics|bi (?:developer|analyst)|business intelligence|mis\b|management information system|reporting analyst|insights|metrics analyst|product analyst|power bi|sql analyst|data associate|d&a\b)|\banalyst\b.*\bdata\b|\bdata\b.*\banalyst\b/i],
+  ["frontend_fullstack", /\b(front[\s-]?end|full[\s-]?stack|react|angular|vue|ui developer|web developer|mern|mean stack)/i],
+  ["backend_dev", /\b(back[\s-]?end|java\b|node ?(?:\.?js)|python developer|golang|api developer|spring|\.net developer|php developer|software engineer|software developer|software dev(?:elopment)? engineer|sde\b|app dev|associate developer|associate engineer)/i],
 ];
 
-export function classifyRole(title: string, roleHint?: string): RoleOrOther {
+export function classifyRole(rawTitle: string, roleHint?: string): RoleOrOther {
+  const title = rawTitle.replace(/_/g, " ");
   for (const [role, re] of ROLE_RULES) if (re.test(title)) {
     // Generic "software engineer" titles go to the query's role when one was given.
     if (role === "backend_dev" && /software (engineer|developer)|sde/i.test(title) && roleHint && roleHint !== "backend_dev" && roleHint !== "data_analyst") return roleHint as RoleOrOther;
     return role;
   }
+  // A bare "Analyst" / "Associate Analyst" title found by a data-analyst query is treated as one.
+  if (roleHint === "data_analyst" && /^(?:junior |associate |trainee )?analyst\b/i.test(title.trim())) return "data_analyst";
   return "other";
 }
 
@@ -89,4 +93,4 @@ export function dedupe<T extends RawPosting>(postings: T[]): { kept: T[]; droppe
 }
 
 /** Company/intro blurbs that are not day-to-day responsibilities. */
-export const isBlurb = (s: string) => /\b(looking for|join (?:our|us|the)|we are (?:a|an|hiring|seeking)|is (?:a|an|one of)|opportunity for|about (?:us|the)|our (?:client|company|mission)|leading provider|we're hiring|you will be part of)\b/i.test(s);
+export const isBlurb = (s: string) => /\b(looking for|join (?:our|us|the)|we are (?:a|an|hiring|seeking)|is (?:a|an|one of)|opportunity for|about (?:us|the)|our (?:client|company|mission)|leading provider|we're hiring|you will be part of|(?:is|are) building|we build|founded in|headquartered)\b/i.test(s);

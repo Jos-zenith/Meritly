@@ -1,0 +1,28 @@
+{
+ "run_id": "20261130T073800Z-esco",
+ "source": "esco",
+ "kind": "reference",
+ "status": "success",
+ "started_at": "2026-11-30T07:38:00.146Z",
+ "finished_at": "2026-11-30T07:38:00.803Z",
+ "params": {
+  "version": "v1.2.1",
+  "occupations": 11
+ },
+ "counts": {
+  "occupations": 11,
+  "skills": 626,
+  "occupation_skill_links": 414,
+  "competency_queries": 109
+ },
+ "requests": {
+  "ok": 0,
+  "failed": 0,
+  "cache_hits": 746
+ },
+ "errors": [],
+ "versions": {
+  "esco": "v1.2.1"
+ },
+ "notes": []
+}

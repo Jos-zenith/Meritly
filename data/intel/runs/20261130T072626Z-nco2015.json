@@ -1,0 +1,30 @@
+{
+ "run_id": "20261130T072626Z-nco2015",
+ "source": "nco2015",
+ "kind": "reference",
+ "status": "success",
+ "started_at": "2026-11-30T07:26:26.928Z",
+ "finished_at": "2026-11-30T07:26:27.809Z",
+ "params": {
+  "pdf_pages": [
+   45,
+   250
+  ]
+ },
+ "counts": {
+  "records": 4059,
+  "committed": 131,
+  "low_confidence": 3,
+  "warnings": 4
+ },
+ "requests": {
+  "ok": 1,
+  "failed": 0,
+  "cache_hits": 0
+ },
+ "errors": [],
+ "versions": {
+  "nco_extractor": "nco2015-concordance@1.0.0"
+ },
+ "notes": []
+}

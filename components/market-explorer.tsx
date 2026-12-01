@@ -5,6 +5,7 @@ import { Button, CardTitle, FilterBar, PillCard, StaggerGrid, Tag, TagRow } from
 import type { SkillWeight } from "@/lib/engine/graph";
 import { cn, fmtDate, ROLE_TONE } from "@/lib/ui";
 import { isBlurb } from "@/lib/market/normalise";
+import { SourceLine } from "@/components/source-line";
 
 const ROLE_OPTS = [["data_analyst", "Data Analyst"], ["backend_dev", "Backend Developer"], ["ml_engineer", "AI/ML Engineer"], ["frontend_fullstack", "Frontend / Full Stack"]] as const;
 
@@ -12,7 +13,7 @@ interface JD { id: string; title: string; company: string; location: string; pos
 
 const TONES = ["teal", "amber", "ink", "orange", "purple"] as const;
 
-export function MarketExplorer({ role, weights, jds, jdCount }: { role: string; weights: SkillWeight[]; jds: JD[]; jdCount: number }) {
+export function MarketExplorer({ role, weights, jds, jdCount, source }: { role: string; weights: SkillWeight[]; jds: JD[]; jdCount: number; source: string }) {
   const router = useRouter();
   const [band, setBand] = useState<"all" | "High" | "Medium" | "Low">("all");
   const [open, setOpen] = useState<string | null>(null);
@@ -37,6 +38,7 @@ export function MarketExplorer({ role, weights, jds, jdCount }: { role: string; 
         </select>
       </FilterBar>
 
+      <SourceLine text={`Weights below: ${source}`} className="mb-4" />
       <section aria-label="Competency weights" className="mb-20 grid gap-2">
         {visible.map((w) => (
           <div key={w.skill} className="rounded-[28px] bg-white/70 px-5 py-3">
@@ -47,10 +49,10 @@ export function MarketExplorer({ role, weights, jds, jdCount }: { role: string; 
               </div>
               <span className="mono w-10 text-right font-medium">{w.weight}</span>
               <Tag tone={w.band === "High" ? "orange" : w.band === "Medium" ? "amber" : "stale"}>{w.band}</Tag>
-              <button className="text-sm text-ink-soft underline underline-offset-4" onClick={() => setOpen(open === w.skill ? null : w.skill)} aria-expanded={open === w.skill}>
+              <button className="inline-flex min-h-6 items-center text-sm text-ink-soft underline underline-offset-4" onClick={() => setOpen(open === w.skill ? null : w.skill)} aria-expanded={open === w.skill}>
                 in {w.support} of {jdCount} JDs · {w.required_count} required
               </button>
-              <button className="text-sm font-medium text-orange-ink underline underline-offset-4" onClick={() => { setSkillFilter(w.skill); setShown(6); document.getElementById("jds")?.scrollIntoView({ behavior: "smooth" }); }}>view JDs</button>
+              <button className="inline-flex min-h-6 items-center text-sm font-medium text-orange-ink underline underline-offset-4" onClick={() => { setSkillFilter(w.skill); setShown(6); document.getElementById("jds")?.scrollIntoView({ behavior: "smooth" }); }}>view JDs</button>
             </div>
             {open === w.skill && (
               <ul className="mt-3 grid gap-1 border-t border-line pt-3 text-sm">
@@ -69,6 +71,7 @@ export function MarketExplorer({ role, weights, jds, jdCount }: { role: string; 
           <h2 className="display text-[clamp(1.7rem,3.2vw,2.5rem)]">The JDs behind the numbers</h2>
           {skillFilter && <button className="tag tone-orange" onClick={() => setSkillFilter("")}>Showing JDs that mention {labels.get(skillFilter)} ✕</button>}
         </div>
+        <SourceLine text={`Showing ${Math.min(shown, jdList.length)} of ${jdList.length} JDs. ${source}`} className="-mt-6 mb-10" />
         <StaggerGrid>
           {jdList.slice(0, shown).map((j, i) => {
             const t = TONES[i % TONES.length];

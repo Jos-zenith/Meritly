@@ -1,0 +1,558 @@
+{
+ "schema": "meritly.market_snapshot_index/1",
+ "note": "Generated from the snapshot files. Snapshots are immutable; never edit them.",
+ "snapshots": [
+  {
+   "id": "ms2-backend_dev-all-in-20261129-10395c28e0",
+   "file": "ms2-backend_dev-all-in-20261129-10395c28e0.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "backend_dev",
+   "segment": "all",
+   "geography": "India",
+   "n": 83,
+   "displayable": true,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 83
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-backend_dev-all-in-20261129-b8defd7836",
+   "file": "ms2-backend_dev-all-in-20261129-b8defd7836.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "backend_dev",
+   "segment": "all",
+   "geography": "India",
+   "n": 49,
+   "displayable": true,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 49
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-backend_dev-entry_plausible-in-20261129-04d8fdf78d",
+   "file": "ms2-backend_dev-entry_plausible-in-20261129-04d8fdf78d.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "backend_dev",
+   "segment": "entry_plausible",
+   "geography": "India",
+   "n": 10,
+   "displayable": false,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 10
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-backend_dev-entry_plausible-in-20261129-42a5f5dfb7",
+   "file": "ms2-backend_dev-entry_plausible-in-20261129-42a5f5dfb7.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "backend_dev",
+   "segment": "entry_plausible",
+   "geography": "India",
+   "n": 30,
+   "displayable": true,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 30
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-backend_dev-entry-in-20261129-929e836e61",
+   "file": "ms2-backend_dev-entry-in-20261129-929e836e61.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "backend_dev",
+   "segment": "entry",
+   "geography": "India",
+   "n": 18,
+   "displayable": false,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 18
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-backend_dev-entry-in-20261129-f9f256902b",
+   "file": "ms2-backend_dev-entry-in-20261129-f9f256902b.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "backend_dev",
+   "segment": "entry",
+   "geography": "India",
+   "n": 3,
+   "displayable": false,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 3
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-data_analyst-all-in-20261129-1bf66c4852",
+   "file": "ms2-data_analyst-all-in-20261129-1bf66c4852.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "data_analyst",
+   "segment": "all",
+   "geography": "India",
+   "n": 70,
+   "displayable": true,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 70
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-data_analyst-all-in-20261129-7bb42343fe",
+   "file": "ms2-data_analyst-all-in-20261129-7bb42343fe.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "data_analyst",
+   "segment": "all",
+   "geography": "India",
+   "n": 106,
+   "displayable": true,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 106
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-data_analyst-entry_plausible-in-20261129-65aedca4ed",
+   "file": "ms2-data_analyst-entry_plausible-in-20261129-65aedca4ed.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "data_analyst",
+   "segment": "entry_plausible",
+   "geography": "India",
+   "n": 51,
+   "displayable": true,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 51
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-data_analyst-entry_plausible-in-20261129-6b1d008e6b",
+   "file": "ms2-data_analyst-entry_plausible-in-20261129-6b1d008e6b.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "data_analyst",
+   "segment": "entry_plausible",
+   "geography": "India",
+   "n": 22,
+   "displayable": true,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 22
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-data_analyst-entry-in-20261129-0477dbc080",
+   "file": "ms2-data_analyst-entry-in-20261129-0477dbc080.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "data_analyst",
+   "segment": "entry",
+   "geography": "India",
+   "n": 35,
+   "displayable": true,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 35
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-data_analyst-entry-in-20261129-25c66e0076",
+   "file": "ms2-data_analyst-entry-in-20261129-25c66e0076.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "data_analyst",
+   "segment": "entry",
+   "geography": "India",
+   "n": 18,
+   "displayable": false,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 18
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-frontend_fullstack-all-in-20261129-ce51620257",
+   "file": "ms2-frontend_fullstack-all-in-20261129-ce51620257.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "frontend_fullstack",
+   "segment": "all",
+   "geography": "India",
+   "n": 34,
+   "displayable": true,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 34
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-frontend_fullstack-all-in-20261129-f426897e63",
+   "file": "ms2-frontend_fullstack-all-in-20261129-f426897e63.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "frontend_fullstack",
+   "segment": "all",
+   "geography": "India",
+   "n": 46,
+   "displayable": true,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 46
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-frontend_fullstack-entry_plausible-in-20261129-8e4369829b",
+   "file": "ms2-frontend_fullstack-entry_plausible-in-20261129-8e4369829b.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "frontend_fullstack",
+   "segment": "entry_plausible",
+   "geography": "India",
+   "n": 11,
+   "displayable": false,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 11
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-frontend_fullstack-entry_plausible-in-20261129-fa14af66da",
+   "file": "ms2-frontend_fullstack-entry_plausible-in-20261129-fa14af66da.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "frontend_fullstack",
+   "segment": "entry_plausible",
+   "geography": "India",
+   "n": 15,
+   "displayable": false,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 15
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-frontend_fullstack-entry-in-20261129-06a607f3d1",
+   "file": "ms2-frontend_fullstack-entry-in-20261129-06a607f3d1.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "frontend_fullstack",
+   "segment": "entry",
+   "geography": "India",
+   "n": 6,
+   "displayable": false,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 6
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-frontend_fullstack-entry-in-20261129-b1f9fc2dc6",
+   "file": "ms2-frontend_fullstack-entry-in-20261129-b1f9fc2dc6.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "frontend_fullstack",
+   "segment": "entry",
+   "geography": "India",
+   "n": 9,
+   "displayable": false,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 9
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-ml_engineer-all-in-20261129-83899361a2",
+   "file": "ms2-ml_engineer-all-in-20261129-83899361a2.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "ml_engineer",
+   "segment": "all",
+   "geography": "India",
+   "n": 34,
+   "displayable": true,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 34
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-ml_engineer-all-in-20261129-da50542672",
+   "file": "ms2-ml_engineer-all-in-20261129-da50542672.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "ml_engineer",
+   "segment": "all",
+   "geography": "India",
+   "n": 64,
+   "displayable": true,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 64
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-ml_engineer-entry_plausible-in-20261129-5429a3b985",
+   "file": "ms2-ml_engineer-entry_plausible-in-20261129-5429a3b985.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "ml_engineer",
+   "segment": "entry_plausible",
+   "geography": "India",
+   "n": 34,
+   "displayable": true,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 34
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-ml_engineer-entry_plausible-in-20261129-cd2873579a",
+   "file": "ms2-ml_engineer-entry_plausible-in-20261129-cd2873579a.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "ml_engineer",
+   "segment": "entry_plausible",
+   "geography": "India",
+   "n": 7,
+   "displayable": false,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 7
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-ml_engineer-entry-in-20261129-4ff64c9b36",
+   "file": "ms2-ml_engineer-entry-in-20261129-4ff64c9b36.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "ml_engineer",
+   "segment": "entry",
+   "geography": "India",
+   "n": 26,
+   "displayable": true,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 26
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  },
+  {
+   "id": "ms2-ml_engineer-entry-in-20261129-e0a0a3c6cd",
+   "file": "ms2-ml_engineer-entry-in-20261129-e0a0a3c6cd.json",
+   "as_of": "2026-11-29T23:59:59Z",
+   "family": "ml_engineer",
+   "segment": "entry",
+   "geography": "India",
+   "n": 2,
+   "displayable": false,
+   "batches": [
+    "linkedin_legacy:linkedin-2026-11-29-r1",
+    "linkedin_legacy:linkedin-2026-11-29-r2"
+   ],
+   "licences": {
+    "unlicensed_scrape_legacy": 2
+   },
+   "versions": {
+    "extractor": "skill-rules@2.0.0",
+    "competency_model": "2026.11.30-1",
+    "demand": "demand-model@1.0.0"
+   },
+   "internal_only": false
+  }
+ ]
+}

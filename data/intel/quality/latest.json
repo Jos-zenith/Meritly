@@ -1,0 +1,286 @@
+{
+ "generated_from": {
+  "postings_file": "data/intel/postings/postings.jsonl",
+  "as_of": "2026-11-29",
+  "runs": 11
+ },
+ "data_classes": {
+  "unlicensed_scrape_legacy": {
+   "postings": 289,
+   "note": "Live source data collected by the 29 Nov 2026 LinkedIn scrape. Real postings, but the licence is not cleared."
+  }
+ },
+ "ingestion": {
+  "total_source_rows": 328,
+  "unique_postings": 289,
+  "valid": 278,
+  "duplicates": 11,
+  "rejected": 0,
+  "reobservations_merged": 39,
+  "rejected_reasons": {},
+  "duplicate_reasons": {
+   "near-duplicate text (Jaccard >= 0.85)": 11
+  }
+ },
+ "classification": {
+  "classified": 263,
+  "unclassified": 15,
+  "multi_family": 34,
+  "by_family": {
+   "data_analyst": {
+    "high": 96,
+    "medium": 10,
+    "low_excluded": 0
+   },
+   "backend_dev": {
+    "high": 44,
+    "medium": 39,
+    "low_excluded": 2
+   },
+   "ml_engineer": {
+    "high": 56,
+    "medium": 8,
+    "low_excluded": 1
+   },
+   "frontend_fullstack": {
+    "high": 35,
+    "medium": 11,
+    "low_excluded": 0
+   }
+  },
+  "unclassified_titles": [
+   "App Dev & Support Engineer I",
+   "Associate Technical Lead, Software Development",
+   "Associate – Deal Advisory – Deals Tech & Data Solutions (DTDS)",
+   "Cognitive Engineer",
+   "Digital-Staff",
+   "Emerging Artisan",
+   "Growth and Strategy Analyst",
+   "Junior Analyst",
+   "Senior Analyst",
+   "Software Development Engineer I, FinOps FP&A",
+   "Software Engineer",
+   "Software Engineer",
+   "Specialist Technology - ADL",
+   "Specialist, FAO",
+   "Women in AI Tech Talent Network: Open"
+  ]
+ },
+ "experience": {
+  "by_class": {
+   "unknown": 41,
+   "2_5": 87,
+   "0_2": 69,
+   "senior": 63,
+   "fresher": 17,
+   "internship": 1
+  },
+  "by_method": {
+   "none": 41,
+   "explicit_years": 212,
+   "title_rule": 16,
+   "explicit_phrase": 8,
+   "contract": 1
+  },
+  "with_notes": 51
+ },
+ "skills": {
+  "postings_with_skills": 278,
+  "extracted": 2886,
+  "counted": 2776,
+  "low_confidence_kept_not_counted": 110,
+  "by_validation": {
+   "unambiguous": 4328,
+   "context_validated": 298,
+   "pattern": 44
+  },
+  "rejected_ambiguous_mentions": {
+   "rest (rejected_context)": 5,
+   "cloud (rejected_context)": 1,
+   "reporting (rejected_context)": 12,
+   "excel (rejected_context)": 6,
+   "r (unresolved_ambiguous)": 8,
+   "classification (unresolved_ambiguous)": 2,
+   "json (unresolved_ambiguous)": 3,
+   "go (rejected_context)": 2,
+   "http (rejected_context)": 1,
+   "regression (rejected_context)": 1,
+   "http (unresolved_ambiguous)": 1,
+   "rest (unresolved_ambiguous)": 3,
+   "containers (unresolved_ambiguous)": 1
+  },
+  "unmapped_terms_top": [
+   {
+    "term": "analytical",
+    "postings": 18
+   },
+   {
+    "term": "ai",
+    "postings": 11
+   },
+   {
+    "term": "design",
+    "postings": 8
+   },
+   {
+    "term": "jwt",
+    "postings": 7
+   },
+   {
+    "term": "oracle",
+    "postings": 6
+   },
+   {
+    "term": "api gateway",
+    "postings": 5
+   },
+   {
+    "term": "debugging",
+    "postings": 5
+   },
+   {
+    "term": "designing",
+    "postings": 5
+   },
+   {
+    "term": "engineering",
+    "postings": 5
+   },
+   {
+    "term": "gradle",
+    "postings": 5
+   },
+   {
+    "term": "grafana",
+    "postings": 5
+   },
+   {
+    "term": "rabbitmq",
+    "postings": 5
+   },
+   {
+    "term": "agentic ai",
+    "postings": 4
+   },
+   {
+    "term": "business analytics",
+    "postings": 4
+   },
+   {
+    "term": "context api",
+    "postings": 4
+   },
+   {
+    "term": "maven",
+    "postings": 4
+   },
+   {
+    "term": "oauth2",
+    "postings": 4
+   },
+   {
+    "term": "product",
+    "postings": 4
+   },
+   {
+    "term": "qlikview",
+    "postings": 4
+   },
+   {
+    "term": "rds",
+    "postings": 4
+   },
+   {
+    "term": "software engineering",
+    "postings": 4
+   },
+   {
+    "term": "academic",
+    "postings": 3
+   },
+   {
+    "term": "api design",
+    "postings": 3
+   },
+   {
+    "term": "at paypal",
+    "postings": 3
+   },
+   {
+    "term": "authentication",
+    "postings": 3
+   },
+   {
+    "term": "build",
+    "postings": 3
+   },
+   {
+    "term": "curiosity",
+    "postings": 3
+   },
+   {
+    "term": "cypress",
+    "postings": 3
+   },
+   {
+    "term": "data analytics",
+    "postings": 3
+   },
+   {
+    "term": "ecs",
+    "postings": 3
+   }
+  ]
+ },
+ "fields": {
+  "description": {
+   "missing": 0,
+   "share": 0
+  },
+  "company": {
+   "missing": 0,
+   "share": 0
+  },
+  "location": {
+   "missing": 0,
+   "share": 0
+  },
+  "city": {
+   "missing": 9,
+   "share": 0.032
+  },
+  "posted_date": {
+   "missing": 0,
+   "share": 0
+  },
+  "salary": {
+   "missing": 271,
+   "share": 0.975
+  },
+  "experience_requirement": {
+   "missing": 41,
+   "share": 0.147
+  }
+ },
+ "flags": {
+  "missing_salary": 268,
+  "city_unresolved": 9,
+  "salary_unparsed": 3
+ },
+ "reference_matches": {
+  "esco": 111,
+  "nco2015": 127
+ },
+ "last_successful": {
+  "esco": "2026-11-30T07:38:00.803Z",
+  "nco2015": "2026-11-30T07:26:27.809Z",
+  "onet": null,
+  "adzuna": null,
+  "pipeline": "2026-11-30T08:20:49.384Z"
+ },
+ "failed_runs": [],
+ "unconfigured_sources": [
+  "adzuna",
+  "onet"
+ ]
+}

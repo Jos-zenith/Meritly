@@ -1,0 +1,77 @@
+{
+  "framework": "meritly-pathway-requirements",
+  "version": "2026.11.30-1",
+  "owner": "Persona 06. Requirements are curated entry-level expectations, reviewed against the canonical model's pathway relationships (model.json, Persona 02) and its external references (ESCO, NCO 2015). Market demand (Persona 02 snapshots) is a prioritisation signal only: rebuilding a market snapshot never changes a requirement.",
+  "criticality": {
+    "critical": "Entry-level work in the pathway cannot be done safely without it. Every in-scope critical requirement must be met for 'meets requirements'; no other strength can compensate.",
+    "important": "Expected of most entry-level hires; gaps are acceptable early on.",
+    "supporting": "Useful; shown, but never blocks readiness."
+  },
+  "readiness_rules": {
+    "version": "readiness@1",
+    "in_scope": "A requirement is in scope when Meritly has an assessment that can evidence it at the target level. Out-of-scope requirements are listed as such and never counted as met or unmet.",
+    "states": [
+      { "id": "not_assessed", "rule": "No accepted or provisional evidence for any in-scope requirement." },
+      { "id": "evidence_insufficient", "rule": "Evidence exists but none of it is accepted (only provisional or under review)." },
+      { "id": "building_foundations", "rule": "Fewer than half of in-scope critical requirements met." },
+      { "id": "developing_capability", "rule": "At least half of in-scope critical requirements met." },
+      { "id": "approaching", "rule": "All in-scope critical requirements met except one, or all met with low confidence on some, or important requirements below the meets threshold." },
+      { "id": "meets", "rule": "Every in-scope critical requirement met with at least medium confidence and none needing reassessment, and at least half of in-scope important requirements met." }
+    ],
+    "important_met_fraction_for_meets": 0.5,
+    "claim": "'Meets' means the available evidence satisfies Meritly's defined, in-scope requirements for this pathway at entry level. It is not a prediction of hiring, interview success or job placement."
+  },
+  "pathways": {
+    "data_analyst": {
+      "label": "Data Analyst (entry level)",
+      "status": "active",
+      "market_family": "data_analyst",
+      "requirements": [
+        { "competency": "sql.joins", "target_level": 2, "criticality": "critical", "rationale": "Analysts combine orders, items, customers and refunds daily; wrong joins silently corrupt every downstream number." },
+        { "competency": "sql.aggregation_grain", "target_level": 2, "criticality": "critical", "rationale": "Fan-out from one-to-many joins is the most common cause of inflated revenue figures." },
+        { "competency": "sql.null_handling", "target_level": 2, "criticality": "critical", "rationale": "NULLs in discounts, customers and refunds change totals and filters." },
+        { "competency": "business_logic.filters", "target_level": 2, "criticality": "critical", "rationale": "Business rules (cancelled orders, reporting periods) decide what a number means." },
+        { "competency": "data_cleaning.dedup", "target_level": 2, "criticality": "critical", "rationale": "Duplicated records double-count in every report." },
+        { "competency": "sql.aggregation", "target_level": 2, "criticality": "important", "rationale": "Business metrics are aggregates." },
+        { "competency": "data_validation", "target_level": 1, "criticality": "important", "rationale": "Entry-level analysts apply stated validity rules; designing checks comes later." },
+        { "competency": "communication.stakeholder", "target_level": 2, "criticality": "important", "rationale": "Findings must reach non-technical decision makers." },
+        { "competency": "problem_framing", "target_level": 1, "criticality": "important", "rationale": "Naming the driver of a change is the core of analysis." },
+        { "competency": "excel", "target_level": 1, "criticality": "important", "rationale": "Spreadsheets remain the shared language with business teams." },
+        { "competency": "data_visualization", "target_level": 1, "criticality": "important", "rationale": "Most analyst roles maintain dashboards." },
+        { "competency": "sql.window_functions", "target_level": 2, "criticality": "supporting", "rationale": "Period-over-period comparisons; often learned on the job." },
+        { "competency": "statistics", "target_level": 1, "criticality": "supporting", "rationale": "Descriptive statistics and simple tests." },
+        { "competency": "python", "target_level": 1, "criticality": "supporting", "rationale": "Increasingly common for cleaning, not required at entry level." }
+      ]
+    },
+    "backend_dev": {
+      "label": "Backend Developer (entry level)",
+      "status": "pilot",
+      "market_family": "backend_dev",
+      "requirements": [
+        { "competency": "rest_api", "target_level": 2, "criticality": "critical", "rationale": "Backend work is building and changing APIs to a contract." },
+        { "competency": "api_security", "target_level": 2, "criticality": "critical", "rationale": "Broken object-level authorisation is the most common API vulnerability; entry-level code must not introduce it." },
+        { "competency": "system_design", "target_level": 1, "criticality": "important", "rationale": "Idempotency and consistent updates within a service." },
+        { "competency": "python", "target_level": 1, "criticality": "important", "rationale": "One backend language at working level (Python is the language Meritly can assess today)." },
+        { "competency": "databases", "target_level": 2, "criticality": "important", "rationale": "Schema design and querying." },
+        { "competency": "testing", "target_level": 1, "criticality": "important", "rationale": "Changes ship with tests." },
+        { "competency": "git", "target_level": 1, "criticality": "supporting", "rationale": "Team workflow." },
+        { "competency": "dsa", "target_level": 1, "criticality": "supporting", "rationale": "Common in screening, less in daily work." }
+      ]
+    },
+    "ml_engineer": {
+      "label": "AI/ML Engineer (entry level)",
+      "status": "pilot",
+      "market_family": "ml_engineer",
+      "requirements": [
+        { "competency": "ml.model_evaluation", "target_level": 2, "criticality": "critical", "rationale": "Choosing metrics and thresholds decides whether a model is usable; accuracy on imbalanced data misleads." },
+        { "competency": "ml.feature_engineering", "target_level": 2, "criticality": "critical", "rationale": "Target leakage produces models that fail in production." },
+        { "competency": "machine_learning", "target_level": 1, "criticality": "important", "rationale": "Training models that generalise." },
+        { "competency": "data_cleaning", "target_level": 1, "criticality": "important", "rationale": "Real data has missing values." },
+        { "competency": "python", "target_level": 1, "criticality": "important", "rationale": "The working language of ML." },
+        { "competency": "statistics", "target_level": 1, "criticality": "important", "rationale": "Interpreting metrics and uncertainty." },
+        { "competency": "scikit_learn", "target_level": 1, "criticality": "supporting", "rationale": "Common library." },
+        { "competency": "pandas", "target_level": 1, "criticality": "supporting", "rationale": "Data preparation." }
+      ]
+    }
+  }
+}

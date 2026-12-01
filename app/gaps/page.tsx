@@ -1,15 +1,20 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { getViewer, repoFor } from "@/lib/db";
-import { ButtonLink, DetLabel, Notice, PageHeader, Section, Tag } from "@/components/ui/kit";
-import { GapExplorer, GapRow } from "@/components/gap-explorer";
+import { ButtonLink, DetLabel, Notice, PageHeader, PillCard, Section, Tag } from "@/components/ui/kit";
+import { RequirementTable } from "@/components/requirement-table";
+import { LevelLegend } from "@/components/level-legend";
 import { userState } from "@/lib/services/state";
-import { latestSnapshot } from "@/lib/services/market";
-import { ROLE_LABELS } from "@/lib/market/types";
-import { LIBRARY } from "@/lib/tasks/projects";
-import { fmtDate } from "@/lib/ui";
+import { sourceInfo } from "@/lib/services/market";
+import { SourceLine } from "@/components/source-line";
+import { sourceText } from "@/lib/source-text";
+import { PATHWAY_IDS, type ReadinessState } from "@/lib/evidence/pathway";
 
 export const dynamic = "force-dynamic";
+
+const STATE_TONE: Record<ReadinessState, "teal" | "amber" | "orange" | "ink" | "stale"> = {
+  meets: "teal", approaching: "teal", developing_capability: "amber", building_foundations: "orange", evidence_insufficient: "stale", not_assessed: "ink",
+};
 
 export default async function GapsPage() {
   const viewer = await getViewer();
@@ -18,70 +23,63 @@ export default async function GapsPage() {
   if (!profile) redirect("/onboarding");
   const st = await userState(repo, profile);
   const r = st.readiness;
-  const snap = latestSnapshot(st.role);
-
-  const rows: GapRow[] = st.gaps.map((g) => {
-    const best = g.state.evidence[0];
-    const task = LIBRARY.find((i) => i.kind === "evidence" && i.task_id && i.targets.includes(g.node.id));
-    return {
-      id: g.node.id, label: g.node.label, skill: g.node.skill_label, weight: g.node.weight, band: g.node.band, support: g.node.support,
-      assessable: g.node.assessable, state: g.state.state, level: g.state.level, stale: g.state.stale, ai_verified: g.state.ai_verified, claimed: g.state.claimed,
-      severity: g.severity, priority: g.gap_priority, last: g.state.last_assessed_at ? fmtDate(g.state.last_assessed_at) : null,
-      evidence_href: best?.source_submission ? `/results/${best.source_submission}` : null, evidence_reason: best?.reason ?? null,
-      task_href: task?.task_id ? (task.task_id === "a1_revenue_audit" ? `/audit/${task.task_id}` : `/assess/${task.task_id}`) : null,
-      needs_review: g.state.needs_review.length > 0,
-    };
-  });
 
   return (
     <div>
-      <PageHeader eyebrow={`Gap map · ${ROLE_LABELS[st.role]} · ${snap?.jd_count ?? 0} JDs`} title={
-        <span className="flex flex-wrap items-baseline gap-x-5 gap-y-2">
-          <a href="#breakdown" className="hover:underline">Demonstrated {r.demonstrated ?? "–"}</a><span className="text-line">·</span>
-          <a href="#breakdown" className="hover:underline">Coverage {r.coverage}%</a><span className="text-line">·</span>
-          <a href="#critical" className="text-orange-ink hover:underline">{r.critical_unassessed} critical unassessed</a>
-        </span>
-      } lead={<>Never a single “% job-ready”. <b>Demonstrated</b> is your weighted score over what has been assessed (L1 = 40, L2 = 75, L3 = 100, weakness = 0). <b>Coverage</b> is how much of the role&apos;s market weight you have any evidence for. Claimed skills count for nothing.</>}>
+      <PageHeader eyebrow={`Gap map · ${r.label}${r.pathway_status === "pilot" ? " · pilot pathway" : ""}`}
+        title={<span className="flex flex-wrap items-baseline gap-x-4"><span>{r.state_label}</span></span>}
+        lead={<>{r.counts.critical.met} of {r.counts.critical.in_scope} critical requirements met · {r.counts.important.met} of {r.counts.important.in_scope} important. No percentage: a strong result in one area can never hide a missing critical one, and no evidence is never treated as inability.</>}>
         <div className="flex flex-wrap gap-2">
           <DetLabel />
-          <Tag tone="ink">{r.assessed_count} of {r.total_count} competencies assessed</Tag>
-          <Tag tone={r.stale_count ? "stale" : "teal"}>Freshness {r.freshness ?? "–"}%{r.stale_count ? ` · ${r.stale_count} stale` : ""}</Tag>
-          <Tag tone="purple">{r.ai_verified_count} AI-verified ✓</Tag>
+          <Tag tone={STATE_TONE[r.state]} solid>{r.state_label}</Tag>
+          {r.out_of_scope.length > 0 && <Tag tone="stale">{r.out_of_scope.length} not yet assessable</Tag>}
         </div>
       </PageHeader>
 
-      {st.role !== "data_analyst" && (
-        <Notice tone="amber" title="Full assessment pathway coming" className="mb-12">
-          Meritly can grade Data Analyst competencies today. Your {ROLE_LABELS[st.role]} gap map below is honest about that: these skills stay <b>unassessed</b> rather than being guessed. Your <Link className="underline" href="/roadmap">roadmap</Link> is built from the market weights and taxonomy.
+      <div className="mb-12 grid gap-6 lg:grid-cols-[1.2fr_1fr]">
+        <PillCard tone="ink" size="sm" className="px-7 py-6 text-sm">
+          <p className="eyebrow mb-2">How this was decided</p>
+          <ul className="grid list-disc gap-1 pl-5">{r.explanation.map((x) => <li key={x}>{x}</li>)}</ul>
+          <p className="mt-3 text-xs text-ink-soft">{r.claim}</p>
+          <details className="mt-2 text-xs text-ink-soft"><summary className="cursor-pointer py-1 underline underline-offset-2">Technical details</summary><p className="mono mt-1">{Object.entries(r.versions).map(([k, v]) => `${k} ${v}`).join(" · ")} · computed {r.computed_at.slice(0, 16).replace("T", " ")} UTC</p></details>
+        </PillCard>
+        {r.next_action && (
+          <PillCard tone="orange" size="sm" className="px-7 py-6 text-sm">
+            <p className="eyebrow mb-2">Most useful next step</p>
+            <p className="card-title font-semibold">{r.next_action.action.title}</p>
+            <ul className="mt-2 list-disc pl-5">{r.next_action.action.steps.map((s) => <li key={s}>{s}</li>)}</ul>
+            <p className="mt-2 text-xs text-ink-soft"><b>Why first:</b> {r.next_action.reasons.slice(0, 3).join(" ")}</p>
+            {r.next_action.action.href && <div className="mt-3"><ButtonLink href={r.next_action.action.href}>Start</ButtonLink></div>}
+          </PillCard>
+        )}
+      </div>
+
+      {r.pathway_status === "pilot" && (
+        <Notice tone="amber" title="Pilot pathway" className="mb-10">
+          The {r.label} requirements and assessments are still being validated; read this as guidance. Requirements Meritly cannot assess yet are listed but never counted.
         </Notice>
       )}
 
-      <GapExplorer rows={rows} />
+      <Section title="Requirements" kicker="Curated entry-level requirements · open a row for the evidence and reasoning">
+        <LevelLegend className="mb-8" compact />
+        <RequirementTable result={r} />
+        <SourceLine className="mt-6" text={`Requirements are curated (pathways ${r.versions.pathways}); market demand is only a tie-breaker for priority. Market data: ${sourceText(sourceInfo(st.role as never))}`} />
+      </Section>
 
-      <Section title="Where the numbers come from" kicker="Breakdown" className="mt-20">
-        <div id="breakdown" className="overflow-x-auto rounded-[28px] bg-white p-2">
-          <table className="data-table">
-            <thead><tr><th>Competency</th><th>Weight</th><th>State</th><th>Score used</th><th>Weight × score</th><th>Evidence</th></tr></thead>
-            <tbody>
-              {r.breakdown.map((b) => {
-                const row = rows.find((x) => x.id === b.id)!;
-                return (
-                  <tr key={b.id} id={r.critical_unassessed_ids.includes(b.id) ? undefined : undefined}>
-                    <td className="font-medium">{row.label}</td>
-                    <td className="mono">{b.weight}</td>
-                    <td>{b.state}</td>
-                    <td className="mono">{b.score ?? "not assessed (excluded)"}</td>
-                    <td className="mono">{b.score === null ? "–" : b.weight * b.score}</td>
-                    <td>{row.evidence_href ? <Link className="underline" href={row.evidence_href}>artefact</Link> : row.task_href ? <Link className="underline" href={row.task_href}>assess</Link> : "—"}</td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
+      <Section title="Other pathways" kicker="Readiness is always pathway-specific">
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+          {PATHWAY_IDS.map((p) => {
+            const o = st.pathways[p];
+            return (
+              <PillCard key={p} tone={p === r.pathway ? "teal" : "ink"} size="sm" className="px-6 py-5 text-sm">
+                <p className="font-semibold">{o.label}{o.pathway_status === "pilot" ? " (pilot)" : ""}</p>
+                <Tag tone={STATE_TONE[o.state]} className="mt-2">{o.state_label}</Tag>
+                <p className="mt-2 text-ink-soft">{o.counts.critical.met} of {o.counts.critical.in_scope} critical met</p>
+              </PillCard>
+            );
+          })}
         </div>
-        <p id="critical" className="mt-4 text-sm text-ink-soft">
-          Critical unassessed (High weight, no evidence): {r.critical_unassessed_ids.map((id) => rows.find((x) => x.id === id)?.label).join(", ") || "none"}.
-        </p>
+        <p className="mt-4 text-sm text-ink-soft">Change your target pathway on your <Link className="underline" href="/profile">profile</Link>.</p>
       </Section>
 
       <div className="flex flex-wrap gap-4">

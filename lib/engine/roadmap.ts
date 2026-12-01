@@ -82,8 +82,10 @@ function findLearn(node: CompetencyNode): LibraryItem {
     ?? genericLearn(node.id, node.label);
 }
 
-function findEvidence(node: CompetencyNode): LibraryItem | null {
-  const cands = LIBRARY.filter((i) => i.kind === "evidence" && (i.targets.includes(node.id) || i.targets.includes(node.skill)) && !i.id.startsWith("ev.project"));
+/** canReach: whether a graded task can evidence the competency at its pathway target (evidence engine caps). */
+function findEvidence(node: CompetencyNode, canReach?: (taskId: string, competency: string) => boolean): LibraryItem | null {
+  const cands = LIBRARY.filter((i) => i.kind === "evidence" && (i.targets.includes(node.id) || i.targets.includes(node.skill)) && !i.id.startsWith("ev.project"))
+    .filter((i) => !canReach || !i.task_id || i.id === "ev.audit" || canReach(i.task_id, node.id));
   // Prefer items that grant a level (graded tasks), then the audit (badge only), then artefacts; then the smallest.
   const rank = (i: LibraryItem) => (i.verification === "graded" ? (i.id === "ev.audit" ? 1 : 0) : 2);
   return cands.sort((a, b) => rank(a) - rank(b) || a.est_hours - b.est_hours)[0] ?? null;
@@ -101,9 +103,11 @@ export interface ScheduleInput {
   taxonomy: Taxonomy;
   hoursPerWeek: number;
   targetWeeks?: number | null;
+  /** from the evidence engine: can this graded task evidence the competency at its target level? */
+  canReach?: (taskId: string, competency: string) => boolean;
 }
 
-export function schedule({ gaps, taxonomy, hoursPerWeek, targetWeeks = null }: ScheduleInput): Plan {
+export function schedule({ gaps, taxonomy, hoursPerWeek, targetWeeks = null, canReach }: ScheduleInput): Plan {
   const cap = Math.max(1, hoursPerWeek);
   const horizon = Math.min(MAX_WEEKS, targetWeeks ?? MAX_WEEKS);
   const ordered = orderGaps(gaps.filter((g) => g.severity > 0), taxonomy);
@@ -129,7 +133,7 @@ export function schedule({ gaps, taxonomy, hoursPerWeek, targetWeeks = null }: S
   };
   for (const g of ordered) {
     const st = g.state.state;
-    const ev = findEvidence(g.node);
+    const ev = findEvidence(g.node, canReach);
     if (st === "weakness") { add(findLearn(g.node), "learn", g); if (ev) add(ev, "retest", g); }
     else if (st === "unassessed") { add(findLearn(g.node), "learn", g); if (ev) add(ev, "evidence", g); }
     else if (st === "recalled") { if (ev) add(ev, "evidence", g); else add(findLearn(g.node), "learn", g); }
@@ -215,13 +219,16 @@ export function schedule({ gaps, taxonomy, hoursPerWeek, targetWeeks = null }: S
 
 export type ItemStatus = "done" | "in_progress" | "todo" | "unverified";
 
-/** Status from the live evidence state (never stored, always recomputed). */
-export function itemStatus(it: PlanItem, states: Map<string, CompetencyState>, generatedAt: string): ItemStatus {
+/**
+ * Status from the live evidence state (never stored, always recomputed). An item is done only when
+ * accepted evidence reaches each target's required level: finishing the activity alone never is.
+ */
+export function itemStatus(it: PlanItem, states: Map<string, CompetencyState>, generatedAt: string, targetLevel: (competency: string) => number = () => 2): ItemStatus {
   const ss = it.targets.map((t) => states.get(t)).filter(Boolean) as CompetencyState[];
   if (it.kind === "prep") return "todo";
   if (it.verification === "artefact") return "unverified";
-  const need = it.library_id === "prep.viva" ? 3 : 2;
-  if (ss.length && ss.every((s) => s.level >= need && !s.stale)) return "done";
+  const need = (c: string) => (it.library_id === "prep.viva" ? 3 : targetLevel(c));
+  if (ss.length && ss.every((s) => s.level >= need(s.competency) && !s.stale)) return "done";
   if (it.library_id === "ev.audit" && ss.length && ss.every((s) => s.ai_verified)) return "done";
   if (ss.some((s) => s.last_assessed_at && s.last_assessed_at > generatedAt)) return "in_progress";
   return "todo";

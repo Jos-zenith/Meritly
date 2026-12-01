@@ -5,12 +5,12 @@ import { Button, Tag } from "@/components/ui/kit";
 import { SqlEditor } from "@/components/sql-editor";
 import { ResultTable } from "@/components/result-table";
 import { browserRunner, warmBrowserRunner } from "@/lib/grader/runner-browser";
-import { runVisible, VisibleRun } from "@/lib/grader/harness";
-import { T2 } from "@/lib/tasks/catalog";
+import { runVisibleAgainst, type VisibleRun, type VisibleTables } from "@/lib/grader/visible";
+import type { Table } from "@/lib/tasks/quickkart/columns";
 import type { SchemaTable } from "@/components/sql-workspace";
 import { cn } from "@/lib/ui";
 
-export function AuditWorkspace({ aiQuery, hints, seed, schema, readOnly }: { aiQuery: string; hints: { id: string; hint: string }[]; seed: number; schema: SchemaTable[]; readOnly: boolean }) {
+export function AuditWorkspace({ aiQuery, hints, seed, schema, readOnly, visibleExpected, visibleTables }: { aiQuery: string; hints: { id: string; hint: string }[]; seed: number; schema: SchemaTable[]; readOnly: boolean; visibleExpected: Table; visibleTables: VisibleTables }) {
   const router = useRouter();
   const [marks, setMarks] = useState<number[]>([]);
   const [expl, setExpl] = useState<Record<number, string>>({});
@@ -26,8 +26,8 @@ export function AuditWorkspace({ aiQuery, hints, seed, schema, readOnly }: { aiQ
 
   return (
     <div className="grid gap-10">
-      <div className="grid gap-8 lg:grid-cols-2">
-        <section className="grid content-start gap-4">
+      <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
+        <section className="grid min-w-0 grid-cols-1 content-start *:min-w-0 gap-4">
           <SqlEditor label="AI-generated query (read-only)" value={aiQuery} readOnly markable marks={marks} onMarksChange={setMarks} height={520} />
           <div className="flex flex-wrap items-center gap-3 text-sm">
             <Tag tone="orange">{marks.length} line{marks.length === 1 ? "" : "s"} marked</Tag>
@@ -42,7 +42,7 @@ export function AuditWorkspace({ aiQuery, hints, seed, schema, readOnly }: { aiQ
           )}
         </section>
 
-        <section className="grid content-start gap-4">
+        <section className="grid min-w-0 grid-cols-1 content-start *:min-w-0 gap-4">
           <p className="eyebrow text-ink">Why is each marked line wrong? (one line each)</p>
           {!marks.length && <p className="rounded-[24px] border-[1.5px] border-dashed border-line p-6 text-sm text-ink-soft">Click a line number in the AI query to mark it.</p>}
           {marks.map((n) => (
@@ -55,9 +55,9 @@ export function AuditWorkspace({ aiQuery, hints, seed, schema, readOnly }: { aiQ
       </div>
 
       <section className="grid gap-4">
-        <SqlEditor label="Your corrected query" value={fix} onChange={setFix} height={420} onRun={async () => setRun(await runVisible(T2, fix, seed, browserRunner))} />
+        <SqlEditor label="Your corrected query" value={fix} onChange={setFix} height={420} onRun={async () => setRun(await runVisibleAgainst(visibleExpected, visibleTables, fix, browserRunner))} />
         <div className="flex flex-wrap items-center gap-3">
-          <Button variant="outline" onClick={async () => setRun(await runVisible(T2, fix, seed, browserRunner))}>Run (visible data)</Button>
+          <Button variant="outline" onClick={async () => setRun(await runVisibleAgainst(visibleExpected, visibleTables, fix, browserRunner))}>Run (visible data)</Button>
           <Button disabled={busy || readOnly} onClick={async () => {
             setBusy(true); setErr(null);
             const r = await fetch("/api/audit/submit", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ sql: fix, marks, explanations: Object.fromEntries(Object.entries(expl).map(([k, v]) => [k, v])), hints_used: hintsUsed }) }).then((x) => x.json()).catch(() => ({ ok: false, error: "Network error" }));
