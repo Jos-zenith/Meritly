@@ -4,8 +4,6 @@
 
 > ChatGPT can tell you you're ready. Meritly shows you whether you are.
 
-**Demo video:** _add link_ · **Live app:** _add URL_ · Built for the UnsaidTalks "AI-Powered Career Development Platform" challenge.
-
 ## Project Overview
 
 Students preparing for their first tech job get plenty of advice and almost no evidence. Entry-level job descriptions ask for specific, testable things: clean SQL on messy data, explaining a number to a stakeholder, spotting what an AI tool got wrong. Meritly tests exactly those things, grades the result in code, and turns each pass into evidence.
